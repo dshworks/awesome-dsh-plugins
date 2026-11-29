@@ -115431,21 +115431,21 @@
     {
       "name": "dsh-ollama-memory",
       "repo": "haichongck/dsh-ollama-memory",
-      "description": "两层长期记忆插件：核心记忆文件每轮注入系统提示 + 本地 SQLite 向量库（Ollama 嵌入）。类别权重、存入去重、作废取代、容量治理与过时检测，检索按相似度×时间衰减×类别权重排序。",
+      "description": "两层长期记忆插件：核心记忆文件每轮注入系统提示 + 本地 SQLite 向量库（Ollama 嵌入）。类别权重、存入去重、作废取代、容量治理与过时检测；检索按相似度×时间衰减×类别权重排序。v1.2 起内置指令文件体积哨兵（memory_budget 工具 + 超限每轮自动告警），盯住全局/工作区 AGENTS.md 与核心记忆的字节预算。",
       "category": "plugin",
       "official": false,
       "added": "2026-11-19",
-      "lastVerified": "2026-11-19",
-      "verifiedAgainst": "0.2.2-rc.2",
+      "lastVerified": "2026-11-29",
+      "verifiedAgainst": "0.2.2-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@haichongck/dsh-ollama-memory",
       "tags": [
-            "memory",
-            "capabilities"
+        "memory",
+        "capabilities"
       ],
-      "pushedAt": "2026-11-19"
-},
+      "pushedAt": "2026-11-29"
+    },
     {
       "name": "dsh-ollama-usage",
       "repo": "SeverusZh/dsh-ollama-usage",
