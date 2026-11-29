@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-11-28",
+  "checked": "2026-11-29",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1389,
+  "count": 1391,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -4918,6 +4918,12 @@
       "since": "2026-10-26"
     },
     {
+      "repo": "qq87636108/our-free-model-docker",
+      "npm": "dsh-our-free-model",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-11-29"
+    },
+    {
       "repo": "SpBs2004/dsh-paper-reader",
       "npm": "dsh-paper-reader",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -6740,12 +6746,6 @@
       "since": "2026-08-21"
     },
     {
-      "repo": "Luca4Don3/dsh-shell",
-      "npm": "dsh-shell",
-      "why": "published by nobody — the package states no repository and the repo does not claim the name",
-      "since": "2026-11-28"
-    },
-    {
       "repo": "x2802490130-prog/dsh-shield",
       "npm": "dsh-shield",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -7730,8 +7730,20 @@
     {
       "repo": "beijingwahw/dsh-usage-ledger",
       "npm": "dsh-usage-ledger",
-      "why": "no such package",
-      "since": "2026-08-21"
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2026-11-29"
+    },
+    {
+      "repo": "cp990207/dsh-usage-ledger",
+      "npm": "dsh-usage-ledger",
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2026-11-29"
+    },
+    {
+      "repo": "JJL-2060/dsh-usage-ledger",
+      "npm": "dsh-usage-ledger",
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2026-11-29"
     },
     {
       "repo": "NOirBRight/dsh-usage-monitor",
