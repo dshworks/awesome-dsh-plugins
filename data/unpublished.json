@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1395,
+  "count": 1401,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1108,6 +1108,24 @@
       "npm": "@whatsmore-nf/dsh-context-steward",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "saigonyangan/dsh-plugin-x6-core",
+      "npm": "@x6_ai/dsh-plugin-x6-core",
+      "why": "no such package",
+      "since": "2026-11-30"
+    },
+    {
+      "repo": "saigonyangan/x6-plugin-chat-enhance",
+      "npm": "@x6_ai/x6-plugin-chat-enhance",
+      "why": "no such package",
+      "since": "2026-11-30"
+    },
+    {
+      "repo": "saigonyangan/x6-plugin-file-explorer",
+      "npm": "@x6_ai/x6-plugin-file-explorer",
+      "why": "no such package",
+      "since": "2026-11-30"
     },
     {
       "repo": "xiaobaga281/dsh-session-manager",
@@ -3386,6 +3404,12 @@
       "npm": "dsh-hy-memory",
       "why": "published by echo-smith/dsh-hy-memory",
       "since": "2026-11-10"
+    },
+    {
+      "repo": "cheems135/dsh-qq-bridge",
+      "npm": "dsh-im-bridge",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-11-30"
     },
     {
       "repo": "jelech/dsh-im-gateway",
@@ -7173,6 +7197,12 @@
       "since": "2026-11-02"
     },
     {
+      "repo": "SpokAtom/dsh-status-lamp",
+      "npm": "dsh-status-lamp",
+      "why": "published by spokatom/dsh-plugins",
+      "since": "2026-11-30"
+    },
+    {
       "repo": "hj01857655/dsh-step-trace",
       "npm": "dsh-step-trace",
       "why": "published by hj01857655/dsh-plugins",
@@ -7828,6 +7858,13 @@
       "npm": "dsh-video-vision",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-07"
+    },
+    {
+      "repo": "Harm0ny-AI/DSH-Video2Agent",
+      "path": "packages/dsh-video2agent",
+      "npm": "dsh-video2agent",
+      "why": "published by harm0ny-ai/video2agent",
+      "since": "2026-11-30"
     },
     {
       "repo": "yepyeel/dsh-vision",
