@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1401,
+  "count": 1403,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -6262,6 +6262,12 @@
       "since": "2026-10-26"
     },
     {
+      "repo": "dsh-plugins-cn/dsh-remote-deck",
+      "npm": "dsh-remote-deck",
+      "why": "published by zetxtech/dsh-remote-deck",
+      "since": "2026-12-01"
+    },
+    {
       "repo": "Yari-tuber/dsh-remote-gateway",
       "npm": "dsh-remote-gateway",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -7292,6 +7298,12 @@
       "npm": "dsh-tailscale-sync",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "hairyf/dsh-taiwind",
+      "npm": "dsh-taiwind",
+      "why": "published by undsh/dsh-taiwind",
+      "since": "2026-12-01"
     },
     {
       "repo": "LeemanCheung/dsh-task-dag",
