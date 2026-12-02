@@ -4,7 +4,7 @@
 
 Subagents, workflows, cross-session coordination.
 
-3181 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+3182 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -2372,6 +2372,7 @@ Subagents, workflows, cross-session coordination.
 | dsh-loop-engine-allinone | 0 | [yaliklinty/dsh-loop-engine-allinone](https://github.com/yaliklinty/dsh-loop-engine-allinone) · [npm](https://www.npmjs.com/package/dsh-loop-engine-allinone) | Web-switchable agent loop engine selection for the DeepSeek Harness - out-of-tree plugin with a data-driven engine registry and a pluggable driver layer. | 0.2.1-rc.5 (2026-11-03) |
 | dsh-loop-guard-myremme | 0 | [MyRemme/dsh-loop-guard](https://github.com/MyRemme/dsh-loop-guard) | 多智能体监工：一个独立模型实时审阅推理文本与工具调用，检测死循环 / 空转 / 偷懒，并按 WARN / BLOCK / STOP 三档落地。 | 0.2.0-rc.2 (2026-10-05) |
 | dsh-loop-maci0 | 0 | [maci0/dsh-loop](https://github.com/maci0/dsh-loop) · [npm](https://www.npmjs.com/package/@maci0/dsh-loop) | /loop <rounds> <command> for DeepSeek Harness: repeat a command across agent turns; 0 loops forever, /loop stop ends it. | 0.2.2-rc.1 (2026-11-07) |
+| dsh-lovideo | - | [oceanz0312/dsh-lovideo](https://github.com/oceanz0312/dsh-lovideo) · [npm](https://www.npmjs.com/package/dsh-lovideo) | Create styled motion videos in DSH from one prompt: 117+ free styles (https://lovideo.ai), local Chrome+ffmpeg 16:9/9:16/3:4 render, offline TTS/BGM, and MP4/Jianying export. | unverified |
 | dsh-mac-notifications | 0 | [zhiquanchi/dsh-mac-notifications](https://github.com/zhiquanchi/dsh-mac-notifications) | Native macOS Notification Center alerts for DeepSeek Harness: agent questions, task completion, and task failures | 0.2.2-rc.1 (2026-11-16) |
 | dsh-macos-notifications | 0 | [ihodorchenko/dsh-macos-notifications](https://github.com/ihodorchenko/dsh-macos-notifications) | Native macOS Notification Center alerts for finished turns, approval requests, and agent questions. | 0.2.1-rc.5 (2026-11-02) |
 | dsh-maestro-runtime | 0 | [zhao-wuyan/dsh-maestro-runtime](https://github.com/zhao-wuyan/dsh-maestro-runtime) | DSH runtime adapter for maestro-flow: guard, workflow context, KG sync, delegate notifications, team heartbeat, and coordinator bridge. | 0.1.0-rc.8 (2026-08-20) |
