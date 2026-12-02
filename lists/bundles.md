@@ -4,7 +4,7 @@
 
 npm packages with a `dsh.bundle` manifest: composition layers a profile boots from.
 
-102 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+103 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@ npm packages with a `dsh.bundle` manifest: composition layers a profile boots fr
 | dsh-cost-meter | 1 | [Creakono/dsh-cost-meter](https://github.com/Creakono/dsh-cost-meter) | Appends an estimated token cost to the chat stats line in the DeepSeek Harness web GUI. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-deepseek-billing-xiaoxiao | 1 | [xiao-xiao-bai-ya/dsh-deepseek-billing](https://github.com/xiao-xiao-bai-ya/dsh-deepseek-billing) | Draggable DeepSeek balance overlay showing account balance, last-turn spend, and current-turn cost. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-dingtalk-xmanrui | 1 | [xmanrui/dsh-dingtalk](https://github.com/xmanrui/dsh-dingtalk) | DingTalk channel plugin with QR-code bot authorization for DeepSeek Harness. | 0.1.0-rc.8 (2026-08-20) |
+| dsh-evolution-veritaswiki | 1 | [veritaswiki/dsh-evolution](https://github.com/veritaswiki/dsh-evolution) | Closed-loop skill self-evolution for DSH: post-turn review, four code-level gates, SHA-256 ledger with single-entry rollback, Tidy groups, and a desktop/mobile workbench. | 0.2.2-rc.1 (2026-12-02) |
 | dsh-explorer | 1 | [ZrSiO4-y/dsh-explorer](https://github.com/ZrSiO4-y/dsh-explorer) | VS Code-style file explorer for the DeepSeek Harness web GUI with multi-tab preview and filename search. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-feishucard | 1 | [cmfok/dsh-feishucard](https://github.com/cmfok/dsh-feishucard) · [npm](https://www.npmjs.com/package/dsh-feishucard) | Feishu/Lark bridge for DeepSeek Harness with streaming reply cards, per-chat sessions, and official-SDK long connection. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-go-balance-show | 1 | [TheMyceliumOfAntan/dsh-go-balance-show](https://github.com/TheMyceliumOfAntan/dsh-go-balance-show) | OpenCode Go usage ring next to the send button, shown while an opencode-go model is selected. | 0.1.0-rc.8 (2026-08-20) |
