@@ -4,7 +4,7 @@
 
 Permission tiers, gates, redaction, protection.
 
-1145 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1144 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -515,7 +515,6 @@ Permission tiers, gates, redaction, protection.
 | reminder-dsh | 1 | [KeS1Ke/reminder-dsh](https://github.com/KeS1Ke/reminder-dsh) · [npm](https://www.npmjs.com/package/@kesike/reminder-dsh) | Windows completion and approval toasts, quick replies, and an optional taskbar badge for DeepSeek Harness · DSH 的 Windows 完成与审批通知、通知内回复和可选任务栏角标 | 0.2.2-rc.1 (2026-11-16) |
 | review-gate | 1 | [JohnXu22786/review-gate](https://github.com/JohnXu22786/review-gate) | A DeepSeek Harness (dsh) bundle that turns code review into a hard gate: deterministic severity rules, LLM-assisted findings, team approval quorum and a compliance audit trail. | 0.1.0-rc.8 (2026-08-20) |
 | secret-guard | 1 | [JohnXu22786/secret-guard](https://github.com/JohnXu22786/secret-guard) | A DeepSeek Harness (dsh) security plugin: blocks agents from reading or writing sensitive files (.env, credentials, key material), masks leaked secret-shaped values in tool results… | 0.1.0-rc.8 (2026-08-20) |
-| skill-evolution | 1 | [veritaswiki/skill-evolution](https://github.com/veritaswiki/skill-evolution) · [npm](https://www.npmjs.com/package/skill-evolution) | Closed-loop skill self-evolution plugin for DSH: post-turn review, Chinese briefing & mandatory directive fusion, 4-gate safety validation… | 0.2.2-rc.1 (2026-11-16) |
 | skill-security-guard | 1 | [rrrrrredy/skill-security-guard](https://github.com/rrrrrredy/skill-security-guard/tree/HEAD/integrations/deepseek-harness) · [npm](https://www.npmjs.com/package/dsh-skill-security-guard) | DeepSeek Harness community Bundle for the skill-security-guard static scanner | 0.1.0-rc.8 (2026-08-20) |
 | skills-summarize-audit-skill | 1 | [gtbwpkwjnb-alt/skills-summarize-audit-skill](https://github.com/gtbwpkwjnb-alt/skills-summarize-audit-skill) | DeepSeek Harness bundle that registers the skills-summarize-audit skill pack on ctx.skills. | 0.1.0-rc.8 (2026-08-24) |
 | stronger-dsh | 1 | [nothurry/stronger-dsh](https://github.com/nothurry/stronger-dsh) | DeepSeek Harness 界面、动效、技能、知识库、人设与执行前安全审查增强。 | 0.2.1-rc.5 (2026-11-02) |

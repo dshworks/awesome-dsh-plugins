@@ -632363,21 +632363,21 @@
       "pushedAt": "2026-12-01"
     },
     {
-      "name": "skill-evolution",
-      "repo": "veritaswiki/skill-evolution",
-      "description": "Closed-loop skill self-evolution plugin for DSH: post-turn review, Chinese briefing & mandatory directive fusion, 4-gate safety validation…",
-      "category": "plugin",
+      "name": "dsh-evolution-veritaswiki",
+      "repo": "veritaswiki/dsh-evolution",
+      "description": "Closed-loop skill self-evolution for DSH: post-turn review, four code-level gates, SHA-256 ledger with single-entry rollback, Tidy groups, and a desktop/mobile workbench.",
+      "category": "bundle",
       "official": false,
       "added": "2026-11-16",
-      "lastVerified": "2026-11-16",
+      "lastVerified": "2026-12-02",
       "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "npm": "skill-evolution",
       "stars": 1,
       "starsUpdated": "2026-12-02",
       "tags": [
-        "safety"
+        "memory",
+        "agents"
       ],
       "pushedAt": "2026-12-02"
     },
