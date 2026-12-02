@@ -701213,6 +701213,23 @@
         "observability"
       ],
       "pushedAt": "2026-11-16"
+    },
+    {
+      "name": "dsh-lovideo",
+      "repo": "oceanz0312/dsh-lovideo",
+      "description": "Create styled motion videos in DSH from one prompt: 117+ free styles (https://lovideo.ai), local Chrome+ffmpeg 16:9/9:16/3:4 render, offline TTS/BGM, and MP4/Jianying export.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-03",
+      "lastVerified": "2026-12-03",
+      "verifiedAgainst": "0.2.2-rc.3",
+      "status": "unverified",
+      "evidence": "package.json#dsh.bundle",
+      "npm": "dsh-lovideo",
+      "tags": [
+        "agents",
+        "capabilities"
+      ]
     }
   ]
 }
