@@ -431,6 +431,7 @@ Alerting the human: desktop, sound, even a phone call.
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
 | dsh-ensp-lizi600j | 306 | [lizi600jin/dsh-ensp](https://github.com/lizi600jin/dsh-ensp) · [npm](https://www.npmjs.com/package/dsh-ensp) | Automate Huawei eNSP labs: generate .topo files, start and stop devices, and push configuration one command at a time with per-command error reporting. | 0.2.2-rc.1 (2026-11-16) |
+| dsh-deepcanary | 182 | [Oscar-Williams/dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) · [npm](https://www.npmjs.com/package/dsh-deepcanary) | Native task inbox, real-time SSE notifications, timezone quiet hours, and metadata-only away-from-desk webhook escalation for DeepSeek Harness. | 0.2.2-rc.5 (2026-12-01) |
 | dsh-notify-me | 172 | [chromoany/dsh-notify-me](https://github.com/chromoany/dsh-notify-me) · [npm](https://www.npmjs.com/package/dsh-notify-me) | DSH 桌面消息提醒插件：模型需要你操作（审批/方案确认/提问的可操作提醒）或回复在后台完成时，系统通知+提示音+标签页标题提醒你；可在设置页开关并切换通知语言。Desktop notification & message alerts for DeepSeek Harness web — toasts, sounds and a tab-title marker when the agent | 0.1.7-rc.2 (2026-09-29) |
 | dsh-notification | 94 | [omdsh-dev/dsh-notification](https://github.com/omdsh-dev/dsh-notification) | Desktop notifications for turn completions, with per-outcome controls and include/exclude keyword rules | 0.1.0-rc.8 (2026-08-20) |
 | dsh-zju-assistant | 75 | [Anchorite-no/dsh-zju-assistant](https://github.com/Anchorite-no/dsh-zju-assistant/tree/HEAD/plugin/bundle) · [npm](https://www.npmjs.com/package/dsh-zju-assistant) | ZJU All-in-One Assistant：浙大学生的一站式校园助手，装进 DeepSeek Harness。课表、作业、通知、学习页、日程表，和已授权的选课、预约、交作业 | 0.2.1-rc.5 (2026-11-03) |
@@ -454,9 +455,8 @@ Alerting the human: desktop, sound, even a phone call.
 | dsh-github-ops-slowhiri | 10 | [slowhiring/dsh-github-ops](https://github.com/slowhiring/dsh-github-ops) | Let DSH operate your GitHub: create and manage repositories, read/write files, clone/commit/push real code, open PRs and issues, search — with the token kept in the credential store. | 0.2.2-rc.1 (2026-11-16) |
 | dsh-messager | 10 | [ly6170/dsh-messager](https://github.com/ly6170/dsh-messager) · [npm](https://www.npmjs.com/package/dsh-messager) | DeepSeek Harness 通知插件：会话交互/任务完成/出错时通过系统通知、浏览器通知、飞书机器人（webhook）推送提醒 | 0.1.0-rc.8 (2026-08-20) |
 | dsh-notify-sound-plus | 8 | [SciF-Lin/dsh-notify-sound-plus](https://github.com/SciF-Lin/dsh-notify-sound-plus) | DSH 提示音插件：任务完成 / 需要回答 / 需要授权 / 出错时用 Web Audio 实时合成提示音提醒，可在「通用设置」逐事件选音、上传自定义音频，对话左下角有临时静音喇叭；兼容 DeepSeek Harness 桌面端（Electron）与网页端。 | 0.2.0-rc.2 (2026-10-07) |
-| dsh-plugin-call-me | 8 | [radres/dsh-plugin-call-me](https://github.com/radres/dsh-plugin-call-me) | Your DeepSeek Harness agent rings your phone: it asks out loud, you answer out loud, and what you said steers the run. | 0.1.0-rc.8 (2026-08-20) |
 
-<sub>Showing the 25 most-starred of 718. **[all 718 →](lists/notifications.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 719. **[all 719 →](lists/notifications.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Usage & cost
 
@@ -501,7 +501,6 @@ Diagnostics, logs, audits, content-addressed proofs.
 | dsh-oil-ui | 285 | [oil-oil/dsh-oil-ui](https://github.com/oil-oil/dsh-oil-ui) | Oil UI 的 DeepSeek Harness 原生工具与 Skill 加载诊断插件 | 0.2.2-rc.1 (2026-11-16) |
 | dsh-status-rotator | 239 | [01Virex/dsh-status-rotator](https://github.com/01Virex/dsh-status-rotator) · [npm](https://www.npmjs.com/package/dsh-status-rotator) | Rotates the DSH chat turn-status label ("Deep diving...") through user-defined phrases every few seconds. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-research-report | 222 | [PerryLink/dsh-research-report](https://github.com/PerryLink/dsh-research-report) · [npm](https://www.npmjs.com/package/dsh-research-report) | Verifiable research-report engine for DeepSeek Harness: a content-addressed evidence ledger (claim ↔ snapshot binding, tamper-evident) plus versioned sealed reports where every claim carries a | 0.1.6-alpha.2 (2026-09-20) |
-| dsh-deepcanary | 182 | [Oscar-Williams/dsh-deepcanary](https://github.com/Oscar-Williams/dsh-deepcanary) · [npm](https://www.npmjs.com/package/dsh-deepcanary) | Local attention supervision for DeepSeek Harness: evidence-first signals, quiet notifications, and an actionable inbox. | 0.1.1-rc.2 (2026-09-01) |
 | dsh-reforge | 104 | [wang1299/dsh-reforge](https://github.com/wang1299/dsh-reforge) · [npm](https://www.npmjs.com/package/dsh-reforge) | Evidence-based experience learning for DeepSeek Harness | 0.2.1-rc.5 (2026-11-03) |
 | PrismFlowAgent | 99 | [justlovemaki/PrismFlowAgent](https://github.com/justlovemaki/PrismFlowAgent/tree/HEAD/integrations/dsh) | Native PrismFlow plugins and one-stop dashboard for DeepSeek Harness | 0.1.1-rc.2 (2026-09-04) |
 | dsh-runtime-log | 94 | [WforEvery/dsh-runtime-log](https://github.com/WforEvery/dsh-runtime-log) · [npm](https://www.npmjs.com/package/dsh-runtime-log) | Local Cordis WARN/ERROR persistence for DSH with bounded queue, rotation and cross-run retention. | 0.2.2-rc.1 (2026-11-16) |
@@ -523,8 +522,9 @@ Diagnostics, logs, audits, content-addressed proofs.
 | dsh-runtime-capabilities | 11 | [goatliamia/dsh-runtime](https://github.com/goatliamia/dsh-runtime/tree/HEAD/experiments/harness/plugin/dsh-runtime-experiment) | Isolated real-DSH runtime-exposure A/B experiment host bundle. No client, no SQLite, no default model-visible side effects; metrics go to EXP_RESULTS_DIR only. | 0.1.1-rc.2 (2026-09-01) |
 | dsh-browser-zsevenw | 10 | [ZSeven-W/dsh-browser](https://github.com/ZSeven-W/dsh-browser) · [npm](https://www.npmjs.com/package/@zseven-w/dsh-browser) | Headless-first managed Browser Use for DeepSeek Harness with isolated sessions, semantic refs, deterministic safety checks, and bounded evidence | 0.1.7-rc.2 (2026-09-29) |
 | dsh-comfyui-canvas | 10 | [wbin0001/dsh-comfyui-canvas](https://github.com/wbin0001/dsh-comfyui-canvas) · [npm](https://www.npmjs.com/package/dsh-comfyui-canvas) | Give DeepSeek Harness agents live control of your ComfyUI canvas (local or cloud): embed it as a split-screen tab, then read/edit/run workflows, debug errors, fetch output images, and batch-sweep | 0.1.1-rc.2 (2026-09-01) |
+| dsh-mall | 10 | [hoyyang/dsh-mall](https://github.com/hoyyang/dsh-mall) · [npm](https://www.npmjs.com/package/dsh-mall) | 全网最强 DeepSeek Harness 插件商场：全量收录 GitHub #dsh-plugin 生态插件，五维实用评分雷达图，智能搜索（AI 理解需求）、智能安装/更新/卸载（AI 装前审查+装后诊断）、一键批量更新、编辑精选与个性化推荐，自带 Skills 工具与 dsh-mall 技能，中英多语言界面。 | 0.1.1-rc.2 (2026-08-26) |
 
-<sub>Showing the 25 most-starred of 535. **[all 535 →](lists/observability-evidence.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 534. **[all 534 →](lists/observability-evidence.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Safety & approvals
 
