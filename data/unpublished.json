@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1399,
+  "count": 1403,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -634,6 +634,13 @@
       "npm": "@huanlin/dsh-plugin-device-info",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "Swcmb/dsh-toolkit",
+      "path": "packages/bili-bridge",
+      "npm": "@ianwusb/dsh-context-bili-bridge",
+      "why": "no such package",
+      "since": "2026-12-03"
     },
     {
       "repo": "IntellecXplore/IntellX-harness-plugins",
@@ -1352,6 +1359,12 @@
       "npm": "dsh-agent-desktop",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-05"
+    },
+    {
+      "repo": "Casper-Mars/dsh-agent-dev",
+      "npm": "dsh-agent-dev",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-03"
     },
     {
       "repo": "jax629321/dsh-agent-hub",
@@ -5150,6 +5163,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "1475505/miliastra-beyond-simulator",
+      "npm": "dsh-plugin-beyond-simulator",
+      "why": "published by duduk233/miliastra-beyond-simulator",
+      "since": "2026-12-03"
+    },
+    {
       "repo": "tonyd2wild/DeepSeek-Harness-Browser",
       "path": "plugin",
       "npm": "dsh-plugin-browser",
@@ -7334,6 +7353,12 @@
       "npm": "dsh-tavern",
       "why": "published by chen731215-dev/dsh-tavern-v2",
       "since": "2026-08-27"
+    },
+    {
+      "repo": "chen731215-dev/dsh-tavern-v2",
+      "npm": "dsh-tavern",
+      "why": "published by chen731215-dev/dsh-tavern-v3",
+      "since": "2026-12-03"
     },
     {
       "repo": "yeweiliang7063/dsh-tcm",
