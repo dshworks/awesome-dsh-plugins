@@ -233949,18 +233949,19 @@
     {
       "name": "dsh-deepcanary",
       "repo": "Oscar-Williams/dsh-deepcanary",
-      "description": "Local attention supervision for DeepSeek Harness: evidence-first signals, quiet notifications, and an actionable inbox.",
+      "description": "Native task inbox, real-time SSE notifications, timezone quiet hours, and metadata-only away-from-desk webhook escalation for DeepSeek Harness.",
       "category": "plugin",
       "official": false,
       "added": "2026-09-01",
-      "lastVerified": "2026-09-01",
-      "verifiedAgainst": "0.1.1-rc.2",
+      "lastVerified": "2026-12-01",
+      "verifiedAgainst": "0.2.2-rc.5",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "dsh-deepcanary",
       "stars": 182,
       "starsUpdated": "2026-12-02",
       "tags": [
+        "notifications",
         "observability"
       ],
       "pushedAt": "2026-12-01"
