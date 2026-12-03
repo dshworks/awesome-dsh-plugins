@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -701213,6 +701213,23 @@
         "observability"
       ],
       "pushedAt": "2026-11-16"
+    },
+    {
+      "name": "DSH-Mobile-Agent-Remote",
+      "repo": "GamePlayer-1001/DSH-Mobile-Agent-Remote",
+      "npm": "@dsh-mobile/mobile-remote",
+      "description": "Phone console for DeepSeek Harness: send tasks, watch progress, receive notifications and approve actions from an iPhone, iPad or Android device over the LAN, P2P or an optional relay.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-03",
+      "lastVerified": "2026-12-03",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "tags": [
+        "channels",
+        "notifications"
+      ]
     }
   ]
 }

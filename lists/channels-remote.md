@@ -4,7 +4,7 @@
 
 IM bridges and remote control: Feishu, Telegram, WeCom, DingTalk.
 
-842 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+843 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -625,6 +625,7 @@ IM bridges and remote control: Feishu, Telegram, WeCom, DingTalk.
 | dsh-meeting-dd | 0 | [maximehu97/dsh-meeting-dd](https://github.com/maximehu97/dsh-meeting-dd) · [npm](https://www.npmjs.com/package/@maximehu97/dsh-meeting-dd) | 九派多智能体协商（约会议 + 排时间 + 团建 / 奶茶投票）的 DeepSeek Harness 插件，钉钉版：每人一个助理，助理之间通过钉钉（DWS）以本人身份收发协商消息。 | 0.2.1-rc.5 (2026-11-02) |
 | dsh-messaging | 0 | [andiven/dsh-messaging](https://github.com/andiven/dsh-messaging) | Multi-platform messaging plugin for DeepSeek Harness — Feishu/Telegram with capability degradation | 0.1.0-rc.8 (2026-08-20) |
 | dsh-miaoda | 0 | [liruofu/dsh-miaoda](https://github.com/liruofu/dsh-miaoda) · [npm](https://www.npmjs.com/package/dsh-miaoda) | Feishu Miaoda (妙搭) app development inside DeepSeek Harness: local dev server, one-command publish, and pulling the online version — you only write code. | 0.2.2-rc.1 (2026-11-16) |
+| DSH-Mobile-Agent-Remote | - | [GamePlayer-1001/DSH-Mobile-Agent-Remote](https://github.com/GamePlayer-1001/DSH-Mobile-Agent-Remote) · [npm](https://www.npmjs.com/package/@dsh-mobile/mobile-remote) | Phone console for DeepSeek Harness: send tasks, watch progress, receive notifications and approve actions from an iPhone, iPad or Android device over the LAN, P2P or an optional relay. | 0.2.2-rc.5 (2026-12-03) |
 | dsh-model-protocol-matrix | 0 | [haodanhui521/dsh-model-protocol-matrix](https://github.com/haodanhui521/dsh-model-protocol-matrix) · [npm](https://www.npmjs.com/package/dsh-model-protocol-matrix) | Per-model wire protocol for DeepSeek Harness: compile model-level protocol intent into legal llm-pi-ai routes, probe all three protocols, hide unusable models. Mutually exclusive with dsh-gearbox. | 0.2.2-rc.1 (2026-11-16) |
 | dsh-moyu-lecheng2 | 0 | [lecheng2018/dsh-moyu](https://github.com/lecheng2018/dsh-moyu) | 在 QQ 私聊和群聊里直接对话 DeepSeek Harness。 Chat with DeepSeek Harness in QQ private and group chats. | 0.2.1-rc.5 (2026-11-02) |
 | dsh-nano-market | 0 | [oh-summy/dsh-nano-market](https://github.com/oh-summy/dsh-nano-market/tree/HEAD/plugins/connect-lark) | Feishu/Lark long-connection bridge for DSH: forwards messages to local DSH agents with streaming rich cards, image support, and workspace-aware replies. | 0.2.1-rc.5 (2026-11-02) |
