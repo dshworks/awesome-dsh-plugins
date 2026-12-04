@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1403,
+  "count": 1406,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1129,6 +1129,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "xaxka/dsh-share",
+      "npm": "@xixka/dsh-share",
+      "why": "no such package",
+      "since": "2026-12-04"
+    },
+    {
       "repo": "xsuas/dsh-balance-display",
       "npm": "@xsuas/dsh-balance-display",
       "why": "no such package",
@@ -1247,6 +1253,12 @@
       "npm": "bingbing",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-06"
+    },
+    {
+      "repo": "godchen520/collab-canvas",
+      "npm": "collab-canvas",
+      "why": "published by chenxy-dev/collab-canvas",
+      "since": "2026-12-04"
     },
     {
       "repo": "Elipese568/coloured-favicon",
@@ -4524,66 +4536,66 @@
       "since": "2026-11-03"
     },
     {
-      "repo": "autumnshiu009-ship-it/dsh-mobile-ui",
+      "repo": "shattradingle/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
       "why": "10 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "autumnshiu009-ship-it/dsh-mobile-ui",
+      "npm": "dsh-mobile-ui",
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "jackuh105/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "lan450/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "Perederey/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "SolarCrown57/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "yuanzhenqi/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "Underwater008/deepshell",
       "path": "packages/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "kaijia323/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "yiiii719/dsh-phone-bridge",
       "path": "packages/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
-    },
-    {
-      "repo": "shattradingle/dsh-mobile-ui",
-      "npm": "dsh-mobile-ui",
-      "why": "10 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-04"
     },
     {
       "repo": "hj01857655/dsh-model-arena",
@@ -8127,6 +8139,12 @@
       "npm": "dsh-web-preview-panel",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-10-05"
+    },
+    {
+      "repo": "godchen520/dsh-web-remote",
+      "npm": "dsh-web-remote",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-04"
     },
     {
       "repo": "1123762794/dsh-web-restart",
