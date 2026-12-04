@@ -220807,6 +220807,22 @@
       "pushedAt": "2026-09-20"
     },
     {
+      "name": "SkillScan",
+      "repo": "DuffyChenug/skillscan-dsh",
+      "description": "Save a useful reply as an editable DSH skill, scan an older chat for methods to keep, or review recurring workflows suggested locally. Supports English and Simplified Chinese.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-04",
+      "lastVerified": "2026-12-04",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle; cordis.patch.yml; public v0.4.1; linked bundle tested on macOS DSH 0.2.2-rc.5",
+      "tags": [
+        "memory",
+        "ui"
+      ]
+    },
+    {
       "name": "skk-gal-dsh",
       "repo": "PengboNB/skk-gal-dsh",
       "description": "Portable Skirk-themed GAL conversation view for DeepSeek Harness Web",
