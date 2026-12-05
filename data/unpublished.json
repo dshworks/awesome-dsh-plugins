@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1408,
+  "count": 1410,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -455,6 +455,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "webkubor/dsh-museav-assets",
+      "npm": "@dsh-plugins/dsh-museav-assets",
+      "why": "published by museav-ai/dsh-museav-assets",
+      "since": "2026-12-05"
+    },
+    {
       "repo": "webkubor/dsh-mirror",
       "npm": "@dsh-plugins/dsh-user-mirror",
       "why": "no such package",
@@ -722,6 +728,12 @@
       "npm": "@lamplitisles/kepos-speech",
       "why": "no such package",
       "since": "2026-10-26"
+    },
+    {
+      "repo": "moldkey/dsh-ops",
+      "npm": "@liangjiehappy/dsh-ops",
+      "why": "published by moldkey/dsh-ops-workbench",
+      "since": "2026-12-05"
     },
     {
       "repo": "linshule/dsh-balance",
