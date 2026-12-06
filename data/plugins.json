@@ -220809,14 +220809,14 @@
     {
       "name": "SkillScan",
       "repo": "DuffyChenug/skillscan-dsh",
-      "description": "Save a useful reply as an editable DSH skill, scan an older chat for methods to keep, or review recurring workflows suggested locally. Supports English and Simplified Chinese.",
+      "description": "Capture methods from completed chats, scan history or review recurring workflows locally. Optionally use AI to draft a skill, check required files and export a ZIP. English and Simplified Chinese.",
       "category": "bundle",
       "official": false,
       "added": "2026-12-04",
       "lastVerified": "2026-12-04",
       "verifiedAgainst": "0.2.2-rc.5",
       "status": "verified",
-      "evidence": "package.json#dsh.bundle; cordis.patch.yml; public v0.4.1; linked bundle tested on macOS DSH 0.2.2-rc.5",
+      "evidence": "package.json#dsh.bundle; cordis.patch.yml; public v0.5.0; linked bundle originally tested on macOS DSH 0.2.2-rc.5",
       "tags": [
         "memory",
         "ui"
