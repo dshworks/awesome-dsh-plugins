@@ -4,7 +4,7 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-05",
+  "checked": "2026-12-06",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
   "count": 1413,
   "packages": [
@@ -1988,14 +1988,14 @@
     {
       "repo": "Lunatic029/dsh-clash-proxy",
       "npm": "dsh-clash-proxy",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-11-02"
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "ll4514dvdvdb/dsh-clash-proxy",
       "npm": "dsh-clash-proxy",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-11-02"
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "x5427876/dsh-claude-subscription",
