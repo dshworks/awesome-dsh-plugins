@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-04",
+  "checked": "2026-12-06",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1406,
+  "count": 1415,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -26,6 +26,12 @@
       "npm": "@ajia1206/dsh-restart",
       "why": "published by ajia1206/dsh-plugins",
       "since": "2026-10-25"
+    },
+    {
+      "repo": "akslcw/dsh-negative-ledger",
+      "npm": "@akslcw/dsh-negative-ledger",
+      "why": "published by akslcw/negative-ledger",
+      "since": "2026-12-06"
     },
     {
       "repo": "mapan0424/deepseek-harness-insights",
@@ -455,6 +461,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "webkubor/dsh-museav-assets",
+      "npm": "@dsh-plugins/dsh-museav-assets",
+      "why": "published by museav-ai/dsh-museav-assets",
+      "since": "2026-12-05"
+    },
+    {
       "repo": "webkubor/dsh-mirror",
       "npm": "@dsh-plugins/dsh-user-mirror",
       "why": "no such package",
@@ -562,6 +574,12 @@
       "since": "2026-11-12"
     },
     {
+      "repo": "FTShare-Lab/dsh-plugin-acn",
+      "npm": "@ftai/dsh-plugin-acn",
+      "why": "published by nonconvex-tech/dsh-plugin-acn",
+      "since": "2026-12-06"
+    },
+    {
       "repo": "Saikel-Orado-Liu/dsh-archive-manager",
       "npm": "@gamegeek-saikel/dsh-archive-manager",
       "why": "published by gamegeek-saikel/dsh-archive-manager",
@@ -615,6 +633,12 @@
       "npm": "@hao0311/dsh-toolbox",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-29"
+    },
+    {
+      "repo": "having5548/dsh-backup",
+      "npm": "@having5548/dsh-backup",
+      "why": "published by ceruleancode/dsh-backup",
+      "since": "2026-12-04"
     },
     {
       "repo": "hiro-nikaitou/dsh-ocg-billing",
@@ -716,6 +740,12 @@
       "npm": "@lamplitisles/kepos-speech",
       "why": "no such package",
       "since": "2026-10-26"
+    },
+    {
+      "repo": "moldkey/dsh-ops",
+      "npm": "@liangjiehappy/dsh-ops",
+      "why": "published by moldkey/dsh-ops-workbench",
+      "since": "2026-12-05"
     },
     {
       "repo": "linshule/dsh-balance",
@@ -1035,12 +1065,6 @@
       "npm": "@rvaim/dsh-plugin-bridge",
       "why": "published by rvaim/dsh-plugin-bridge",
       "since": "2026-10-21"
-    },
-    {
-      "repo": "ShihaoShenCreator/dsh-project-agent-instructions",
-      "npm": "@shihaoshen/dsh-project-agent-instructions",
-      "why": "published by nobody — the package states no repository and the repo does not claim the name",
-      "since": "2026-11-28"
     },
     {
       "repo": "UABULAJIQL/dsh-gpt-remote-compaction",
@@ -1425,6 +1449,12 @@
       "npm": "dsh-agent-teams-meta",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-09-30"
+    },
+    {
+      "repo": "NingYuanLee/dsh-alibaba-mcp",
+      "npm": "dsh-alibaba-mcp",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-05"
     },
     {
       "repo": "RealAlexandreAI/dsh-all-search",
@@ -1970,14 +2000,14 @@
     {
       "repo": "Lunatic029/dsh-clash-proxy",
       "npm": "dsh-clash-proxy",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-11-02"
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "ll4514dvdvdb/dsh-clash-proxy",
       "npm": "dsh-clash-proxy",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-11-02"
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "x5427876/dsh-claude-subscription",
@@ -2129,6 +2159,12 @@
       "npm": "dsh-collab",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "wbin0001/dsh-comfyui-canvas",
+      "npm": "dsh-comfyui-canvas",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-04"
     },
     {
       "repo": "chu557/douyin-plugin-dsh-plugin",
@@ -2322,6 +2358,12 @@
       "npm": "dsh-context-triage",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-10-11"
+    },
+    {
+      "repo": "NingYuanLee/dsh-context7-mcp",
+      "npm": "dsh-context7-mcp",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-05"
     },
     {
       "repo": "lerwa2025-a11y/dsh-conversation-avatar",
@@ -3265,6 +3307,12 @@
       "npm": "dsh-guardian",
       "why": "4 listed repos declare this name and the package states no repository",
       "since": "2026-11-02"
+    },
+    {
+      "repo": "NingYuanLee/dsh-gui-auth-url",
+      "npm": "dsh-gui-auth-url",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-05"
     },
     {
       "repo": "DimitriLIAN/dsh-habits",
@@ -7373,6 +7421,12 @@
       "since": "2026-12-03"
     },
     {
+      "repo": "NingYuanLee/dsh-tavily-mcp",
+      "npm": "dsh-tavily-mcp",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-05"
+    },
+    {
       "repo": "yeweiliang7063/dsh-tcm",
       "npm": "dsh-tcm-xueli",
       "why": "published by yeweiliang7063/dsh-tcm-xueli",
@@ -7638,34 +7692,34 @@
       "since": "2026-09-29"
     },
     {
-      "repo": "hxy113/dsh-turn-notify",
-      "npm": "dsh-turn-notify",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-11-20"
-    },
-    {
       "repo": "Ruiming-cn/dsh-turn-notify",
       "npm": "dsh-turn-notify",
       "why": "5 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
     },
     {
+      "repo": "hxy113/dsh-turn-notify",
+      "npm": "dsh-turn-notify",
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
+    },
+    {
       "repo": "XEsx630/dsh-turn-notify",
       "npm": "dsh-turn-notify",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-11-20"
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "helloHupc/dsh-turn-notify",
       "npm": "dsh-turn-notify",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-11-20"
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "koolook123/dsh-turn-notify",
       "npm": "dsh-turn-notify",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-11-20"
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-06"
     },
     {
       "repo": "Rad-Weed/DSH-UI-Beautify",
