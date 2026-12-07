@@ -4,7 +4,7 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
   "count": 1415,
   "packages": [
@@ -867,6 +867,12 @@
       "npm": "@lvy-jsd/dsh-tool-manager",
       "why": "published by lvy-jsd/dsh-tool-manager",
       "since": "2026-11-03"
+    },
+    {
+      "repo": "Manbaout-08/dsh-purge",
+      "npm": "@manbaout-08/dsh-purge",
+      "why": "published by jackson-118/dsh-purge",
+      "since": "2026-12-07"
     },
     {
       "repo": "MAOLEIJIN/dsh-mattpocock-skills",
@@ -8142,12 +8148,6 @@
     },
     {
       "repo": "dn4hjtcr9s-del/dsh-wait-guard",
-      "npm": "dsh-wait-guard",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
-    },
-    {
-      "repo": "Lion-Li-git/dsh-wait-guard",
       "npm": "dsh-wait-guard",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
