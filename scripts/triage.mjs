@@ -226,7 +226,25 @@ const CONCURRENCY = 12;
 //     failed skill root is reported, so the frontmatter contract holds.
 //   Four first-party patch layers were added (DSH_FIRST_PARTY_PATCHES).
 // Rows proven before today are not re-dated.
-const DSH_VERSION = process.env.DSH_VERSION ?? "0.2.2-rc.1";
+//
+// 2026-12-07: stamped 0.2.2-rc.5 (npm `latest` and `next`, published
+// 2026-11-18, tag dsh-v0.2.2-rc.5 9c2670d3bc). Tag to tag against rc.1,
+// everything on the install path moved at rc.2 or not at all:
+//   plugin-compatibility.ts, compatibility-preflight.ts, profile.ts,
+//     profile-plugins.ts, client/modules, skill/skill and skill-filesystem:
+//     byte-identical, so peerRefusal() and the skill rule stand.
+//   bundle-platform.ts: `dsh.bundle.platforms` also accepts "wsl"; ported in
+//     platformRefusal() below.
+//   plugin-manager: updates learned Git-pinned copies, an update's install
+//     must be the package and version it asked for, and a non-boolean
+//     `dsh.bundle.listedByDefault` became a listing diagnostic instead of a
+//     load error. A first install is decided as before: no `dsh.bundle`, no
+//     bundle (index.ts:1085, operations.ts:109).
+//   One first-party patch layer added (deepseek-chat-import); agent-team-
+//     profile left the tree and stays listed, as schedule-bundle did.
+// Rows proven before today are not re-dated; rejections the rc.1 gate wrote
+// are re-decided.
+const DSH_VERSION = process.env.DSH_VERSION ?? "0.2.2-rc.5";
 if (!semver.valid(DSH_VERSION)) throw new Error(`DSH_VERSION ${JSON.stringify(DSH_VERSION)} is not a semantic version`);
 
 const read = (rel) => JSON.parse(readFileSync(join(ROOT, rel), "utf8"));
@@ -339,11 +357,13 @@ async function blurbs(repos) {
 const SKIP_PATH = /(^|\/)(node_modules|dist|build|out|vendor|\.git|coverage|fixtures?|examples?|tests?|__tests__)\//;
 // dsh's own patch layers, read off the dsh-v0.2.0-rc.2 tree (test fixtures
 // left out; SKIP_PATH drops those already), plus the nine that
-// dsh-v0.2.1-rc.2 added (2026-10-19) and the four dsh-v0.2.2-rc.1 added
-// (cua, forge, liveshare, personalized-recommendations; 2026-11-07). The two
+// dsh-v0.2.1-rc.2 added (2026-10-19), the four dsh-v0.2.2-rc.1 added
+// (cua, forge, liveshare, personalized-recommendations; 2026-11-07) and the one
+// dsh-v0.2.2-rc.5 added (deepseek-chat-import; 2026-12-07). The two
 // under packages/preset/agent-preset/skills/.../templates/ are templates for
 // authors to copy, like the fixtures, and stay out. schedule-bundle is gone from 0.2.1 and
-// stays listed: forks of the older tree still carry it. `vendoredFrom` taught the
+// stays listed: forks of the older tree still carry it, as they carry
+// agent-team-profile, gone from 0.2.2-rc.2. `vendoredFrom` taught the
 // package.json lane that a copy of dsh's file is dsh's proof, not the
 // copier's. The deep lanes never learned it: a fork of dsh carries
 // `packages/bundle/base/cordis.patch.yml`, the patch lane took the first patch
@@ -371,6 +391,7 @@ const DSH_FIRST_PARTY_PATCHES = [
   "packages/experimental/badge-skill-bundle/cordis.patch.yml",
   "packages/experimental/cot-translation-bundle/cordis.patch.yml",
   "packages/experimental/cua-bundle/cordis.patch.yml",
+  "packages/experimental/deepseek-chat-import/cordis.patch.yml",
   "packages/experimental/forge-bundle/cordis.patch.yml",
   "packages/experimental/inspector/cordis.patch.yml",
   "packages/experimental/inspector-profile/cordis.patch.yml",
@@ -585,24 +606,28 @@ function peerRefusal(pkg, runtime = DSH_VERSION) {
 
 // From 0.2.2-alpha.2 (deepseek-harness c7b6fba276) a bundle may declare
 // `dsh.bundle.platforms`, a nonempty list of Node platform names; absent means
-// every host. `assertBundlePlatform` in packages/boot/app-boot/src/
-// bundle-platform.ts (dsh-v0.2.2-rc.1) is ported here. A valid list that
-// leaves the host out installs and stays inactive on that host only
-// (plugin-manager operations.ts:536, "bundle activation rejected"), so a
-// Windows-only bundle is a real plugin on Windows and is admitted: this
-// registry stamps a dsh version, not a host, and a row has no field for one.
+// every host. From 0.2.2-rc.2 (bundle-platform.ts 216b1db29e) a name may also
+// be "wsl", which admits a Linux host that is WSL. `assertBundlePlatform` in
+// packages/boot/app-boot/src/bundle-platform.ts (dsh-v0.2.2-rc.5) is ported
+// here. A valid list that leaves the host out installs and stays inactive on
+// that host only (plugin-manager operations.ts:570, "bundle activation
+// rejected"), so a Windows-only bundle is a real plugin on Windows and is
+// admitted: this registry stamps a dsh version, not a host, and a row has no
+// field for one.
 // A malformed list -- not an array, empty, or a name Node does not use, such
 // as "windows" -- throws on every host: reconcile rethrows it, profile startup
 // skips the bundle, selectBundle refuses it. That is a refusal, like a
 // non-object `engines`.
 const PLATFORMS_SINCE = "0.2.2-alpha.2";
+const WSL_SINCE = "0.2.2-rc.2";
 const NODE_PLATFORMS = ["aix", "android", "darwin", "freebsd", "haiku", "linux", "openbsd", "sunos", "win32", "cygwin", "netbsd"];
 
 function platformRefusal(pkg, runtime = DSH_VERSION) {
   const platforms = pkg?.dsh?.bundle?.platforms;
   if (platforms === undefined || semver.lt(runtime, PLATFORMS_SINCE)) return null;
+  const wsl = semver.gte(runtime, WSL_SINCE);
   const valid = Array.isArray(platforms) && platforms.length > 0
-    && platforms.every((p) => typeof p === "string" && NODE_PLATFORMS.includes(p));
+    && platforms.every((p) => typeof p === "string" && (NODE_PLATFORMS.includes(p) || (wsl && p === "wsl")));
   return valid ? null : { "dsh.bundle.platforms": platforms };
 }
 
@@ -656,7 +681,7 @@ const embedsHarness = (pkg) => pkg?.private === true && depsOf(pkg).some(([, d])
 // person who can fix it, and the fix is one range.
 const refusalReason = (evidence, refused) => Object.hasOwn(refused, "dsh.bundle.platforms")
   ? `dsh ${DSH_VERSION} refuses to activate it on any host: ${evidence.replace(/#.*/, "")} `
-    + `${JSON.stringify(refused)} is not a nonempty list of Node platform names `
+    + `${JSON.stringify(refused)} is not a nonempty list of Node platform names${semver.gte(DSH_VERSION, WSL_SINCE) ? " or wsl" : ""} `
     + "(packages/boot/app-boot/src/bundle-platform.ts)"
   : `dsh ${DSH_VERSION} refuses to install it: ${evidence.replace(/#.*/, "")} `
   + `${Object.keys(refused).some((k) => k.startsWith("engines")) ? "" : "peerDependencies "}`

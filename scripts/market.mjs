@@ -121,6 +121,10 @@ const text = (v) => (typeof v === "string" && v.trim() !== "" ? v : undefined);
 // dsh-v0.2.2-rc.1 (npm `latest`): the generator gained one rule, a version
 // whose manifest says `"private": true` is never listed (isPrivate below); the
 // validator moved only its version string. Line numbers below are rc.1's.
+// Re-read 2026-12-07 at dsh-v0.2.2-rc.5 (npm `latest`): packages.ts is
+// byte-identical; the generator gained optional `sortKeys` metrics (npm
+// downloads, GitHub stars), not ported, since an index without them is valid;
+// the validator now also accepts null metadata fields, so it is pinned at rc.5.
 //
 // apps/plugin-market-generator/src/packages.ts:61-65
 function isBundle(manifest) {

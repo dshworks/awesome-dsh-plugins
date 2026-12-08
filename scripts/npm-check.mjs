@@ -117,7 +117,14 @@ async function packument(name) {
         signal: AbortSignal.timeout(20000),
       });
       if (res.status === 404) return { state: "missing" };
-      if (res.ok) return { state: "published", doc: await res.json() };
+      if (res.ok) {
+        const doc = await res.json();
+        // A fully unpublished package still answers 200, with a stub that
+        // carries `time.unpublished` and no versions. Its install line 404s
+        // like a missing package's (market.mjs already skips it).
+        if (!doc?.versions || Object.keys(doc.versions).length === 0) return { state: "unpublished" };
+        return { state: "published", doc };
+      }
       if (res.status === 429 || res.status >= 500) {
         await sleep(1500 * (attempt + 1));
         continue;
@@ -130,8 +137,8 @@ async function packument(name) {
   return { state: "unknown" };
 }
 
-// Four states, and the last one matters most. A 404 and a foreign owner are
-// both answers. A timeout is not, and treating it as one would strip a live
+// Five states, and the last one matters most. A 404, a package whose every
+// version is unpublished, and a foreign owner are all answers. A timeout is not, and treating it as one would strip a live
 // package off an entry because the network hiccuped — the same failure that let
 // `--prove` erase 59 rows of confirmed-dead markings in one run. `unknown`
 // means leave everything exactly as it is.
@@ -359,7 +366,7 @@ if (ADOPT) {
 }
 
 const strip = results.filter(
-  (r) => r.from === "registry" && (r.state === "missing" || r.state === "foreign"));
+  (r) => r.from === "registry" && (r.state === "missing" || r.state === "unpublished" || r.state === "foreign"));
 const restore = results.filter(
   (r) => r.from === "unpublished" && (r.state === "published" || r.state === "renamed"));
 const unknown = results.filter((r) => r.state === "unknown");
@@ -432,6 +439,7 @@ const stillParked = [
   ...(unpublishedFile.packages ?? []).filter((p) => !restoredKeys.has(`${p.repo}#${p.path ?? ""}`)),
   ...strip.map((r) => {
     const why = r.state === "missing" ? "no such package"
+      : r.state === "unpublished" ? "every version unpublished"
       : r.state === "contested" ? `${r.claimants} listed repos declare this name and the package states no repository`
         : `published by ${r.owner}`;
     return {
@@ -448,6 +456,7 @@ const count = (state) => strip.filter((r) => r.state === state).length;
 console.error(
   `npm-check: ${results.filter((r) => r.state === "published").length} kept, ` +
   `${count("missing")} stripped (no such package), ` +
+  `${count("unpublished")} stripped (every version unpublished), ` +
   `${count("foreign")} stripped (published by someone else), ` +
   `${count("contested")} stripped (contested), ` +
   `${restore.length} restored (${restore.filter((r) => r.to).length} under a new name), ` +

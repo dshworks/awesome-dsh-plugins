@@ -92,6 +92,7 @@ const read = (rel) => JSON.parse(readFileSync(join(ROOT, rel), "utf8"));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function gh(path) {
+  let lastStatus = "no answer";
   for (let attempt = 0; attempt < 5; attempt++) {
     let res;
     try {
@@ -108,12 +109,19 @@ async function gh(path) {
       continue;
     }
     if (res.status === 403 || res.status === 429) {
-      // search is 30/min; wait for the window rather than losing the sweep
+      // search is 30/min; wait for the window rather than losing the sweep.
+      // A secondary limit says how long in `retry-after` (seconds) and leaves
+      // x-ratelimit-reset on the primary window, so reading only the reset
+      // retried on the 5 s floor inside it.
+      lastStatus = res.status;
+      const retryAfter = Number(res.headers.get("retry-after") ?? 0) * 1000;
       const reset = Number(res.headers.get("x-ratelimit-reset") ?? 0) * 1000;
-      await sleep(Math.min(Math.max(5000, reset - Date.now() + 2000), 70000));
+      const wait = retryAfter > 0 ? retryAfter + 1000 : reset - Date.now() + 2000;
+      await sleep(Math.min(Math.max(5000, wait), 70000));
       continue;
     }
     if (res.status >= 500) {
+      lastStatus = res.status;
       // A bare 502 on a deep search page is GitHub having a moment, not an
       // answer. Treated as fatal, one of them threw away the plugins sweep
       // twice on 2026-10-06, 26 minutes of search budget each time.
@@ -135,7 +143,7 @@ async function gh(path) {
     else await sleep(1100);
     return data;
   }
-  throw new Error(`GitHub ${path}: gave up after retries`);
+  throw new Error(`GitHub ${path}: gave up after retries (last: HTTP ${lastStatus})`);
 }
 
 // --- spam gate -------------------------------------------------------------
