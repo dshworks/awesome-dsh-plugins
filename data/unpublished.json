@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-07",
+  "checked": "2026-12-08",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1415,
+  "count": 1416,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -2298,6 +2298,12 @@
       "npm": "dsh-config-sync-plugin",
       "why": "published by qcwygm/dsh-config-sync-plugin",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "seacoral1223/dsh-connect-dumate",
+      "npm": "dsh-connect-dumate",
+      "why": "published by danniod/dsh-connect-dumate",
+      "since": "2026-12-08"
     },
     {
       "repo": "Isanti2016/dsh-console",
