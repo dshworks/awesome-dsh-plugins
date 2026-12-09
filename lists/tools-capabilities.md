@@ -4,7 +4,7 @@
 
 New things the model can do: search, browser, files, databases, devices, media.
 
-10689 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+10690 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -4437,6 +4437,7 @@ New things the model can do: search, browser, files, databases, devices, media.
 | asteme | 0 | [asteme/asteme](https://github.com/asteme/asteme/tree/HEAD/packages/dsh-asteme) · [npm](https://www.npmjs.com/package/dsh-asteme) | Asteme: someone to talk to who keeps its own notebook about you and puts it right itself. Every line rests on words you said, and nobody has to tend it. | 0.2.2-rc.5 (2026-12-08) |
 | Aura | 0 | [Ck-epsilon/Aura](https://github.com/Ck-epsilon/Aura/tree/HEAD/aura-cardea) · [npm](https://www.npmjs.com/package/aura-cardea) | AuraCardea — folds one Turn's intermediate chat rows (tool calls, reasoning, context injections, retries) into one line per kind, with live status, success/failure counts… | 0.2.1-rc.5 (2026-11-02) |
 | aura-dsh | 0 | [clawdwan/aura-dsh](https://github.com/clawdwan/aura-dsh) | Aura 通用展示层插件（候选2 静态 cordis 插件包）：host 半 aura_render 工具 + browser 半 tool.call.toolview 渲染器（5 组件） | 0.1.1-rc.2 (2026-09-04) |
+| AutoWaterSimu Lite | - | [endearqb/AutoWaterSimu-lite](https://github.com/endearqb/AutoWaterSimu-lite) | Draw wastewater treatment flowsheets, edit UDM reaction models and simulate the open-loop BSM1 example locally with NumPy and SciPy. | 0.2.2-rc.2 (2026-12-09) |
 | backlog-triage | 0 | [ChenneyZhuang/backlog-triage](https://github.com/ChenneyZhuang/backlog-triage) | Triage a scattered backlog into a bounded queue of decisions: every item gets a disposition (now / next / scheduled / waiting / reference / drop) with a stated reason… | 0.1.7-rc.2 (2026-09-29) |
 | backupper | 0 | [axelfreeman/backupper](https://github.com/axelfreeman/backupper) | Set up free, encrypted, deduplicated backups of remote Linux servers, pulled from a Windows PC with Restic — tar-over-SSH streaming, zero software installed server-side, with size verification against | 0.1.7-rc.2 (2026-09-29) |
 | bazi-personal-report | 0 | [Ariazy/bazi-personal-report](https://github.com/Ariazy/bazi-personal-report) · [npm](https://www.npmjs.com/package/dsh-bazi-report) | 八字命盘报告：排盘、白话报告、PDF 导出、逐年追问（DeepSeek Harness 插件） | 0.2.2-rc.5 (2026-12-08) |
