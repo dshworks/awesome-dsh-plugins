@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -852866,6 +852866,22 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "AutoWaterSimu Lite",
+      "repo": "endearqb/AutoWaterSimu-lite",
+      "description": "Draw wastewater treatment flowsheets, edit UDM reaction models and simulate the open-loop BSM1 example locally with NumPy and SciPy.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-09",
+      "lastVerified": "2026-12-09",
+      "verifiedAgainst": "0.2.2-rc.2",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "tags": [
+        "capabilities",
+        "ui"
+      ]
     }
   ]
 }
