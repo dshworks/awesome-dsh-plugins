@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-08",
+  "checked": "2026-12-09",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1582,
+  "count": 1584,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1616,6 +1616,12 @@
       "npm": "dsh-api-designer",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-24"
+    },
+    {
+      "repo": "hrsong/dsh-api-master",
+      "npm": "dsh-api-master",
+      "why": "every version unpublished",
+      "since": "2026-12-09"
     },
     {
       "repo": "zhaohzXo/dsh-appearance",
@@ -9332,6 +9338,12 @@
       "npm": "dsh-xiaohongshu-viral-note",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "xiaomanla2026/dsh-xiaoman-sing-qq",
+      "npm": "dsh-xiaoman-cover-qq",
+      "why": "published by xiaomanla2026/dsh-xiaoman-cover-qq",
+      "since": "2026-12-09"
     },
     {
       "repo": "kangjinghang/dsh-xueqiu",
