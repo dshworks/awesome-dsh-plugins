@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -852866,6 +852866,22 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "dsh-agent-teams (inorilzy)",
+      "repo": "inorilzy/dsh-agent-teams",
+      "description": "Agent Teams for DeepSeek Harness: local Git worktrees and a dependency-aware rolling ticket scheduler",
+      "category": "bundle",
+      "added": "2026-12-09",
+      "lastVerified": "2026-12-09",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "install": "In DeepSeek Harness, open Plugins > Add Plugin and paste https://github.com/inorilzy/dsh-agent-teams/releases/download/v0.22.7/dsh-agent-teams-0.22.7.tgz",
+      "tags": [
+        "agents",
+        "ui"
+      ]
     }
   ]
 }
