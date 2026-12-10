@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1584,
+  "count": 1585,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1816,12 +1816,6 @@
       "npm": "dsh-backup",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
-    },
-    {
-      "repo": "xiaoxin3309/dsh-backup-rescue",
-      "npm": "dsh-backup-rescue",
-      "why": "published by nobody — the package states no repository and the repo does not claim the name",
-      "since": "2026-11-16"
     },
     {
       "repo": "zhangjianyu1006156/dsh-balance-display",
@@ -7040,6 +7034,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "Lee2277-t/dsh-repo-audit",
+      "npm": "dsh-repo-audit",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-10"
+    },
+    {
       "repo": "1250589385/dsh-rescue-guard",
       "npm": "dsh-rescue-guard",
       "why": "published by raysnows/dsh-rescue-guard",
@@ -9054,6 +9054,12 @@
       "npm": "dsh-vscode-bridge",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "A-2788553793/dsh-wait",
+      "npm": "dsh-wait",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-10"
     },
     {
       "repo": "dn4hjtcr9s-del/dsh-wait-guard",
