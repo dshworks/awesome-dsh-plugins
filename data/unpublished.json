@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1585,
+  "count": 1592,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1080,6 +1080,13 @@
       "since": "2026-10-21"
     },
     {
+      "repo": "SparkElf/dsh-plugins-plus",
+      "path": "packages/mobile-bridge",
+      "npm": "@sparkelf/dsh-mobile-bridge",
+      "why": "published by sparkelf/deepseek-harness-plus",
+      "since": "2026-12-11"
+    },
+    {
       "repo": "UABULAJIQL/dsh-gpt-remote-compaction",
       "npm": "@sqnb/dsh-gpt-remote-compaction",
       "why": "no such package",
@@ -1618,12 +1625,6 @@
       "since": "2026-11-24"
     },
     {
-      "repo": "hrsong/dsh-api-master",
-      "npm": "dsh-api-master",
-      "why": "every version unpublished",
-      "since": "2026-12-09"
-    },
-    {
       "repo": "zhaohzXo/dsh-appearance",
       "npm": "dsh-appearance",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -2149,6 +2150,18 @@
       "npm": "dsh-claude-subscription",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-09-30"
+    },
+    {
+      "repo": "nminhha229-dev/dsh-CLI-Anything",
+      "npm": "dsh-cli-anything",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-11"
+    },
+    {
+      "repo": "ufoyangyang/dsh-cli-anything",
+      "npm": "dsh-cli-anything",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-11"
     },
     {
       "repo": "lcgash/dsh-cli-mode",
@@ -3122,6 +3135,12 @@
       "since": "2026-10-26"
     },
     {
+      "repo": "Goose-Gusi/dsh-enter-remap",
+      "npm": "dsh-enter-remap",
+      "why": "every version unpublished",
+      "since": "2026-12-11"
+    },
+    {
       "repo": "wuykjl/dsh-equip-engine",
       "npm": "dsh-equip-engine",
       "why": "no such package",
@@ -3521,6 +3540,12 @@
       "npm": "dsh-glm-quota",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "lingsmallcode/dshgo-purge",
+      "npm": "dsh-go-unrestricted",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-11"
     },
     {
       "repo": "1052326311/dsh-goal-quiescence",
@@ -4058,6 +4083,12 @@
       "npm": "dsh-lan-pair",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-07"
+    },
+    {
+      "repo": "mariGoIds/dsh-lan-proxy",
+      "npm": "dsh-lan-proxy",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-11"
     },
     {
       "repo": "1731988818/dsh-lan-remote",
@@ -8341,6 +8372,12 @@
       "since": "2026-09-30"
     },
     {
+      "repo": "lzymellk/dsh-term",
+      "npm": "dsh-term",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-11"
+    },
+    {
       "repo": "ZgblKylin/dsh-terminal",
       "npm": "dsh-terminal",
       "why": "published by giiiiiithub/terminal",
@@ -8375,6 +8412,12 @@
       "npm": "dsh-text-diff",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "xiang9916/dsh-text-preset",
+      "npm": "dsh-text-preset",
+      "why": "every version unpublished",
+      "since": "2026-12-11"
     },
     {
       "repo": "lingtima/dsh-think-chinese",
