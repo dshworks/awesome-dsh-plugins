@@ -1,0 +1,363 @@
+# Scheduled ecosystem discovery with a single reused triage PR.
+#
+# Anti-PR-spam design: one fixed branch, rebuilt from fresh main every run,
+# force-pushed, and the existing open PR is retitled instead of opening a
+# duplicate. Zero candidates found means zero pushes and zero PR churn.
+# Candidates only ever land in data/candidates.json; promotion into
+# data/plugins.json is a separate, human-reviewed PR.
+#
+# The org name is not hardcoded here: github.repository already carries it,
+# and the scripts read it from package.json "registry".
+#
+# Setup: repo Settings > Actions > General must have "Allow GitHub Actions to
+# create and approve pull requests" enabled, or the pr create step fails.
+
+name: watch
+
+on:
+  schedule:
+    # Four times a day. The dsh-plugin topic took ~400 new repositories a day
+    # through mid-August; a daily sweep leaves the queue a day stale by design.
+    - cron: "17 2,8,14,20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  # A failed scheduled run is a red square on a page nobody opens. The sweep
+  # says so in an issue instead.
+  issues: write
+
+env:
+  DISCOVERY_BRANCH: bot/discovery
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    # Search is 30 calls/min and the sweep pages every topic in full, so its
+    # runtime grows with the ecosystem: 28 min on 2026-10-03, 31 on 10-05,
+    # with topic:dsh-plugin at 17.8k repos. Sized for that growth; past 75 it
+    # is stuck, not slow.
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Discover candidates
+        id: discover
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          node scripts/discover.mjs 2>&1 | tee /tmp/discover.log
+          # Coverage goes into the PR body: a sweep that read part of a topic
+          # and a topic that went quiet produce the same candidate count, and
+          # only one of them is fine.
+          grep -E '^discover: (topic:|[0-9]+ .*over the)' /tmp/discover.log > /tmp/coverage.txt || true
+
+      # discover.mjs exits non-zero when the topic sweep itself failed, because
+      # a run that could not read the ecosystem and a quiet ecosystem produce
+      # the same empty queue. Nobody watches the Actions tab on a schedule, so
+      # the red square gets a voice: one reused issue, reopened rather than
+      # duplicated, closed by hand once a sweep lands clean again.
+      - name: Say so when the sweep could not read the ecosystem
+        if: failure() && steps.discover.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TITLE="watch: the discovery sweep could not read the ecosystem"
+          BODY="The scheduled sweep failed on $(date -u +%F' '%T) UTC. The queue and
+          \`data/coverage.json\` are unchanged, which means this run has **no opinion**
+          about the ecosystem — it does not mean the ecosystem is quiet.
+
+          \`\`\`
+          $(tail -20 /tmp/discover.log 2>/dev/null || echo 'no log captured')
+          \`\`\`
+
+          [Run log](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID})
+
+          Usually a GitHub search rate limit; an exhaustive sweep is ~110 search
+          calls against a 30/min budget. Close this once a sweep lands clean."
+          EXISTING=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open \
+            --search "$TITLE in:title" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --repo "$GITHUB_REPOSITORY" --body "$BODY"
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY"
+          fi
+
+      # Read every queued repo and say what it is, without writing anything.
+      # A queue of bare slugs is work nobody does; a queue that already says
+      # "61 of these prove an install path, here is the file for each" is a
+      # review. Applying it stays a maintainer's command on purpose — the
+      # machine reads, the human admits.
+      - name: Triage the queue (report only)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          # The prover ports dsh's peer gate with the semver release dsh pins.
+          # Non-fatal like the report itself: a failed install surfaces as the
+          # prover's import error in the PR body, not as a skipped publish.
+          npm install --no-audit --no-fund || true
+          node scripts/triage.mjs --dry-run 2>&1 | tail -3 | tee /tmp/triage.txt || true
+
+      - name: Validate
+        run: node scripts/validate.mjs
+
+      # coverage.json is a measurement, not a queue, and it is what the README
+      # prints as its headline. It belongs on main for the same reason
+      # stars/pushedAt do: a fact about the outside world, checked rather than
+      # judged. It used to be staged nowhere -- the sweep measured the topic
+      # universe, wrote the file, and the next step committed only
+      # candidates.json, so the measurement was thrown away on every run. The
+      # denominator froze at whatever a human last committed by hand while
+      # triage.mjs kept advancing the numerator, and the published figure
+      # ratcheted toward a fake 100%. Staging it onto the triage branch would
+      # not fix it either: that branch is rebuilt from main, not merged.
+      - name: Publish to the reused triage PR
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/candidates.json; then
+            echo "no new candidates; leaving the queue and any open PR untouched"
+            exit 0
+          fi
+
+          COUNT=$(node -p "JSON.parse(require('fs').readFileSync('data/candidates.json','utf8')).candidates.length")
+          TITLE="discovery: ${COUNT} candidate(s) awaiting triage ($(date -u +%F))"
+          BODY=$(cat <<EOF
+          Automated sweep of every dsh discovery topic, npm, and GitHub code search.
+
+          Coverage this run — each topic swept exhaustively, past GitHub's
+          1000-result search cap, by slicing on creation date and star count:
+
+          \`\`\`
+          $(cat /tmp/coverage.txt)
+          \`\`\`
+
+          What reading them found — \`scripts/triage.mjs --dry-run\`, which
+          fetches each repo's own files and looks for an install path:
+
+          \`\`\`
+          $(cat /tmp/triage.txt)
+          \`\`\`
+
+          To apply that verdict, on a branch off main:
+
+          \`\`\`sh
+          npm install && npm run renames && npm run triage && npm run render && npm run validate
+          \`\`\`
+
+          \`renames\` goes first: a listed repo that was renamed is queued here
+          under its new name, and triage only skips it once the listed row
+          carries that name.
+
+          It writes the provable ones into \`data/plugins.json\` with the file
+          each install path was proven in, the unprovable ones into
+          \`data/rejected.json\` with a reason and a \`recheckAfter\` date, and
+          leaves in the queue only what a machine should not decide: theme
+          routing and the close calls. This branch is rebuilt from main and
+          force-pushed on every run, so merge or close whenever; the next run
+          reopens or refreshes it.
+          EOF
+          )
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$DISCOVERY_BRANCH"
+          git add data/candidates.json
+          git commit -m "discovery: refresh candidate queue"
+          git push --force origin "$DISCOVERY_BRANCH"
+
+          PR=$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$DISCOVERY_BRANCH" \
+            --state open --json number --jq '.[0].number // empty')
+          if [ -n "$PR" ]; then
+            gh pr edit "$PR" --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY"
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --head "$DISCOVERY_BRANCH" \
+              --base main --title "$TITLE" --body "$BODY"
+          fi
+
+      # Runs after the triage PR, and gated on the sweep rather than on the
+      # step before it. Ordering it first cost a scheduled run: when this step
+      # failed, `Publish to the reused triage PR` was skipped, the discovery PR
+      # went stale, and a coverage problem silently became a discovery outage.
+      # The two outputs are independent and are published independently.
+      - name: Publish the measurement to main
+        if: steps.discover.outcome == 'success'
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/coverage.json; then
+            echo "topic universe unchanged since the last sweep"
+            exit 0
+          fi
+
+          # The sweep produces two files for two different places: the queue,
+          # already published to the triage branch by the step above, and this
+          # measurement, which belongs on main. Save it before the branch
+          # juggling below moves the tree out from under it.
+          cp data/coverage.json "$RUNNER_TEMP/coverage.json"
+
+          # Set here, not inherited. The step above does configure an identity,
+          # but only after its own `exit 0` for "no new candidates" -- and a
+          # sweep that queues nothing while measuring a bigger universe is
+          # precisely the run this step exists for. Borrowing that identity
+          # would fail exactly when it matters: "Author identity unknown".
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # README, lists/ and docs/ are GENERATED. The stars job re-renders
+          # and pushes them to main four times a day, and this sweep takes tens
+          # of minutes, so main routinely moves mid-run. Rebasing our render
+          # onto theirs asks git to textually merge two independent outputs of
+          # the same generator over files neither side hand-edited -- it
+          # conflicts, and a conflict there means nothing.
+          #
+          # So: take main's tree wholesale, replay the one datum we actually
+          # own, and regenerate from it. Re-render, never re-merge.
+          # -f -B main: the step before this one leaves HEAD on the discovery
+          # branch, and `reset --hard` there would move *that* branch instead.
+          for attempt in 1 2 3; do
+            git fetch --quiet origin main
+            git checkout --quiet -f -B main origin/main
+            cp "$RUNNER_TEMP/coverage.json" data/coverage.json
+            node scripts/render.mjs
+            node scripts/validate.mjs
+            git add -A -- data/coverage.json README.md lists docs
+            if git diff --cached --quiet; then
+              echo "main already carries this measurement"
+              break
+            fi
+            git commit -m "coverage: the sweep re-measured the topic universe"
+            if git push origin main; then
+              echo "measurement published on attempt $attempt"
+              break
+            fi
+            echo "main moved under us; re-rendering onto it (attempt $attempt)"
+            if [ "$attempt" = 3 ]; then
+              echo "could not publish the measurement after 3 attempts"
+              exit 1
+            fi
+          done
+
+  # Machine fields only. CONTRIBUTING declares stars/starsUpdated/pushedAt
+  # owned by scripts/stars.mjs, so this commits straight to main rather than
+  # opening a PR nobody would read. It never touches status, verifiedAgainst,
+  # tags, or featured.
+  stars:
+    runs-on: ubuntu-latest
+    # Measured 7-8 min at 13.7k rows with a names-only npm check. Since
+    # 2026-09-29 the registry is 17.2k rows and npm-check also adopts over 30
+    # days of admissions (5,508 rows that day) and reads each named row's
+    # package.json; a job that times out commits nothing, stars included.
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Refresh stars and push dates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/stars.mjs
+
+      # Same class of work: a fact about the outside world, checked rather
+      # than judged. It only ever drops a name npm answers 404 for and puts
+      # back one that resolves, so a contributor who supplies a correct npm
+      # name keeps it and one who supplies a wrong name gets told why. A
+      # timeout changes nothing, so a bad npm day is a no-op, not a purge.
+      #
+      # --adopt over the last 30 days of admissions: triage only carries an npm
+      # name over from an npm-search hit, and the adopt pass that offers every
+      # row the name its package.json declares had run once, on 2026-08-20. By
+      # 2026-09-29 1,454 rows had earned a name that npm confirms is theirs and
+      # carried none. The window keeps the run to recent rows, and still catches
+      # an author who publishes a few weeks after being listed.
+      - name: Check npm names still resolve
+        run: node scripts/npm-check.mjs --adopt --added-since "$(date -u -d '30 days ago' +%F)"
+
+      - name: Re-render and validate
+        run: |
+          node scripts/render.mjs
+          node scripts/validate.mjs
+
+      - name: Commit if anything moved
+        run: |
+          set -euo pipefail
+          if git diff --quiet; then
+            echo "stars unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "stars: refresh counts and push dates; npm names re-checked"
+          # main can move under us while the sweep runs; rebase rather than fail
+          git pull --rebase origin main
+          git push origin main
+
+  # docs/market/index.json lists rows by npm name, and the stars job adopts npm
+  # names between sweeps. Rebuilt only by a hand-run sweep, a name adopted on
+  # 2026-10-19 had not reached dsh's Discover tab a week later (#178). Its own
+  # job, so a market npm or validator failure can never cost the stars commit.
+  # Once a day: a build reads ~6.5k packuments (1m54s locally on 2026-10-26)
+  # and rewrites a 15 MiB file, and four commits of that a day would mostly
+  # be history.
+  market:
+    needs: stars
+    if: always() && (github.event_name == 'workflow_dispatch' || github.event.schedule != '')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Once a day
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$(date -u +%H)" = "02" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "market is rebuilt on the 02:17 UTC run; skipping"
+          fi
+
+      - if: steps.due.outputs.run == 'true'
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - if: steps.due.outputs.run == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      # The validator is dsh's own package; an index it refuses is never written.
+      - if: steps.due.outputs.run == 'true'
+        name: Rebuild the plugin market index
+        run: |
+          npm install --no-audit --no-fund
+          node scripts/market.mjs
+
+      - if: steps.due.outputs.run == 'true'
+        name: Commit if the index moved
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- docs/market/index.json; then
+            echo "market unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/market/index.json
+          git commit -m "market: rebuild the Discover index from today's npm names"
+          git pull --rebase origin main
+          git push origin main

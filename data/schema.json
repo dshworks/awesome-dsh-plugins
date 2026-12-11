@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "awesome-dsh-plugins registry",
+  "description": "Machine-readable registry of DeepSeek Harness (dsh) extensions. data/plugins.json is the source of truth; README.md is rendered from it. dsh is a developer preview with promised breaking changes, which is why every entry records the dsh version it was last verified against.",
+  "type": "object",
+  "required": ["updated", "plugins"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Relative path to this schema"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "description": "Date the registry data was last edited (YYYY-MM-DD)"
+    },
+    "plugins": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/plugin" }
+    }
+  },
+  "$defs": {
+    "plugin": {
+      "type": "object",
+      "required": [
+        "name",
+        "repo",
+        "description",
+        "category",
+        "added",
+        "lastVerified",
+        "verifiedAgainst",
+        "status"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "Display name, unique across the registry"
+        },
+        "repo": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$",
+          "description": "GitHub slug, owner/name"
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Subdirectory inside the repo, for monorepo entries"
+        },
+        "npm": {
+          "type": "string",
+          "pattern": "^(@[a-z0-9-~][a-z0-9-._~]*/)?[a-z0-9-~][a-z0-9-._~]*$",
+          "description": "npm package name, when published"
+        },
+        "install": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240,
+          "description": "Set by hand, only when the generated install line (`dsh plugin --profile web add` with the npm name or a github: slug) does not work for this entry: the steps that do, in the author's documented order. A git install of a package whose entry file is uncommitted build output, with no `prepare` script, installs and then fails to load. Consumers show this instead of the generated line"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200,
+          "description": "One honest sentence; no keyword stuffing"
+        },
+        "category": {
+          "enum": ["bundle", "plugin", "skill", "theme", "tool"],
+          "description": "Form factor. bundle: npm package with a dsh.bundle manifest that ships a patch layer. plugin: a Cordis plugin activated via patch rows. skill: Anthropic-format SKILL.md unit. theme: UI skin. tool: developer tooling around dsh."
+        },
+        "tags": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "ui", "terminal", "agents", "memory", "models", "vision",
+              "capabilities", "channels", "notifications", "usage",
+              "observability", "marketplace", "devtools", "safety",
+              "knowledge", "interop", "fun"
+            ]
+          },
+          "description": "Functional area(s): what the extension does, orthogonal to category (its form). ui: Web GUI surfaces and interaction. terminal: TUIs and desktop shells. agents: orchestration, subagents, workflows, cross-session coordination. memory: memory systems, context management, session ops (search/rewind/export). models: providers, routing, fallbacks, subscription adapters. vision: image understanding/generation for text-only models. capabilities: model-facing tools (search, browser, files, databases, devices, media). channels: IM and remote-control bridges (Feishu, Telegram, WeCom, ...). notifications: alerting the human. usage: cost, billing, quota, token accounting. observability: diagnostics, logs, audits, evidence/provenance. marketplace: plugin stores, installers, skill managers. devtools: plugin development, testing, publishing. safety: approvals, permissions, gating, redaction. knowledge: research, RAG, learning. interop: bridges to Claude Code, Codex, and other harnesses. fun: games, pets, ambience."
+        },
+        "stars": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "GitHub stargazer count at starsUpdated. Display and ranking signal only, refreshed by scripts/stars.mjs; absence means not yet fetched"
+        },
+        "starsUpdated": {
+          "type": "string",
+          "format": "date",
+          "description": "Date stars was last refreshed"
+        },
+        "pushedAt": {
+          "type": "string",
+          "format": "date",
+          "description": "Date of the repo's last push, refreshed alongside stars by scripts/stars.mjs. Deterministic activity signal: a registry entry can be verified yet abandoned, and readers deserve to see which"
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "Editor's pick, hand-curated and sparing. The gallery and README surface these first"
+        },
+        "official": {
+          "type": "boolean",
+          "description": "True when maintained inside deepseek-ai/deepseek-harness"
+        },
+        "added": {
+          "type": "string",
+          "format": "date",
+          "description": "Date the entry entered the registry"
+        },
+        "lastVerified": {
+          "type": "string",
+          "format": "date",
+          "description": "Date a maintainer last checked the entry"
+        },
+        "verifiedAgainst": {
+          "type": "string",
+          "minLength": 1,
+          "description": "dsh version the entry was last checked against, e.g. 0.1.0-rc.5. Undated compatibility claims rot: the .dsh-plugin manifest format was deleted 2026-08-09 with no migration."
+        },
+        "status": {
+          "enum": ["verified", "unverified", "broken"],
+          "description": "verified: install path confirmed against verifiedAgainst (manifest or skill-layout inspection at minimum), and `evidence` says where. unverified: listed, not yet checked. broken: known not to work against verifiedAgainst."
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "description": "Where the install path was proven, as path#key — package.json#dsh.bundle, packages/x/package.json#dependencies.@deepseek-ai/dsh-base, SKILL.md#frontmatter. Recorded by scripts/triage.mjs against the repo's default branch on lastVerified, so a reader can open the file and check. Required by status: verified; a status without one is a claim, not a check."
+        }
+      }
+    }
+  }
+}

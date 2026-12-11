@@ -1,0 +1,32 @@
+{
+  "name": "awesome-dsh-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Spam-filtered open-data registry of DeepSeek Harness (dsh) plugins, bundles, skills, and themes",
+  "registry": {
+    "org": "dshworks",
+    "repo": "awesome-dsh-plugins",
+    "site": "https://dsh.works"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "render": "node scripts/render.mjs",
+    "render:check": "node scripts/render.mjs --check",
+    "discover": "node scripts/discover.mjs",
+    "triage": "node scripts/triage.mjs",
+    "triage:dry": "node scripts/triage.mjs --dry-run",
+    "prove": "node scripts/triage.mjs --prove",
+    "npm-check": "node scripts/npm-check.mjs",
+    "renames": "node scripts/renames.mjs",
+    "market": "node scripts/market.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-plugin-market-index": "0.2.2-rc.5",
+    "semver": "7.8.5"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
