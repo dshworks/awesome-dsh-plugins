@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-11",
+  "checked": "2026-12-12",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1592,
+  "count": 1594,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -459,13 +459,6 @@
       "npm": "@dsh-local/notify",
       "why": "no such package",
       "since": "2026-08-21"
-    },
-    {
-      "repo": "GamePlayer-1001/DSH-Mobile-Agent-Remote",
-      "path": "plugin",
-      "npm": "@dsh-mobile/mobile-remote",
-      "why": "published by gameplayer-1001/dsh-mobile",
-      "since": "2026-12-08"
     },
     {
       "repo": "webkubor/dsh-museav-assets",
@@ -1171,6 +1164,24 @@
       "npm": "@xiaoxin/dsh-rewind",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "xinvxueyuan/cordis-plugin-github",
+      "npm": "@xinvxueyuan/cordis-plugin-github",
+      "why": "no such package",
+      "since": "2026-12-12"
+    },
+    {
+      "repo": "xinvxueyuan/cordis-plugin-local-dream",
+      "npm": "@xinvxueyuan/cordis-plugin-local-dream",
+      "why": "no such package",
+      "since": "2026-12-12"
+    },
+    {
+      "repo": "xinvxueyuan/cordis-plugin-secret",
+      "npm": "@xinvxueyuan/cordis-plugin-secret",
+      "why": "no such package",
+      "since": "2026-12-12"
     },
     {
       "repo": "xaxka/dsh-share",
@@ -3408,6 +3419,12 @@
       "npm": "dsh-fschannel",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "nobu2333/dsh-game-bridge",
+      "npm": "dsh-game-bridge",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-12"
     },
     {
       "repo": "mk3962/dsh-gate",
@@ -7438,12 +7455,6 @@
       "npm": "dsh-session-manager",
       "why": "published by hkkz9522/dsh-session-manager",
       "since": "2026-08-21"
-    },
-    {
-      "repo": "95moon/dsh-session-migration",
-      "npm": "dsh-session-migration",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
     },
     {
       "repo": "Alvin070911/dsh-session-migration",
