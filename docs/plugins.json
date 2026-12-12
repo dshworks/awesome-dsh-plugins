@@ -108537,6 +108537,23 @@
       "pushedAt": "2026-08-26"
     },
     {
+      "name": "dsh-modelops",
+      "repo": "lishibin/dsh-modelops",
+      "description": "Tracks usage on explicitly bound DSH sessions and provides a CLI to compare cost per accepted task and preview model routing on held-out coding tasks.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-12",
+      "lastVerified": "2026-12-12",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "npm": "dsh-modelops",
+      "tags": [
+        "models",
+        "usage"
+      ]
+    },
+    {
       "name": "dsh-models-dev-reasoning",
       "repo": "aerince/dsh-models-dev-reasoning",
       "description": "Add models.dev reasoning levels to unconfigured third-party DeepSeek Harness models.",
