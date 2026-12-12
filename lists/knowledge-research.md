@@ -4,7 +4,7 @@
 
 Research workbenches, RAG, learning modes.
 
-1513 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1514 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -1265,6 +1265,7 @@ Research workbenches, RAG, learning modes.
 | dsh-skills-index | 0 | [BoxerAndy/dsh-skills-index](https://github.com/BoxerAndy/dsh-skills-index) | A Skills button beside the composer: search the skills DSH has installed, filter by source, and read each SKILL.md without leaving the conversation. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-skills-panel | 0 | [mathangler/dsh-skills-panel](https://github.com/mathangler/dsh-skills-panel) | A Skills settings panel for DeepSeek Harness: browse global and per-project skills, search and install from skills.sh, toggle model invocation per skill, and check for updates without a GitHub token. | 0.1.7-rc.2 (2026-09-29) |
 | dsh-skillzip | 0 | [TT432/dsh-skillzip](https://github.com/TT432/dsh-skillzip) | SkillZip (arXiv:2608.11079) for dsh: evaluation-free skill compression for self-evolving agents — typed contract extraction, shortest-faithful-explanation (MDL) optimization… | 0.1.1-rc.2 (2026-09-04) |
+| dsh-smart-notes | - | [brungcm/dsh-smart-notes](https://github.com/brungcm/dsh-smart-notes) | Local-first notes for DSH: capture links and files, create source-backed summaries, and connect knowledge with wikilinks, relations, graphs, and project tips. | unverified |
 | dsh-smart-planner | 0 | [Sophia-DuoDuo/dsh-smart-planner](https://github.com/Sophia-DuoDuo/dsh-smart-planner) · [npm](https://www.npmjs.com/package/dsh-smart-planner) | A quiet DSH task planner: weekly timetable, staged projects, A/B/C levels, dual-persona coaching, catch-up review, five paper themes, cherry honors and a bird popover. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-snippet-vault | 0 | [a792883583/dsh-snippet-vault](https://github.com/a792883583/dsh-snippet-vault) · [npm](https://www.npmjs.com/package/dsh-snippet-vault) | Prompt & instruction snippet vault for DSH Web GUI: manage, search, and one-click insert commonly used prompts and instructions with dynamic placeholders. | 0.2.1-rc.5 (2026-11-03) |
 | dsh-source-inbox | 0 | [Jessicaisleep/dsh-source-inbox](https://github.com/Jessicaisleep/dsh-source-inbox) · [npm](https://www.npmjs.com/package/dsh-source-inbox) | DSH source inbox: archive your own material from 27 platforms into one local knowledge base — official entry links, step-by-step login guidance, paste-a-credential boxes… | 0.2.2-rc.5 (2026-12-08) |
