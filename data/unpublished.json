@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-12",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1594,
+  "count": 1595,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1115,6 +1115,12 @@
       "npm": "@suxeca/dsh-client-ui-session-switcher",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-11-02"
+    },
+    {
+      "repo": "tao-jiaqi/dsh-mcp-cli",
+      "npm": "@taojiaqi11/dsh-mcpcli",
+      "why": "no such package",
+      "since": "2026-12-12"
     },
     {
       "repo": "temotee2103/dsh-ci-co-pilot",
@@ -3119,6 +3125,13 @@
       "npm": "dsh-elab-cockpit",
       "why": "published by xkk6663/elab-flow",
       "since": "2026-11-02"
+    },
+    {
+      "repo": "TAsteroid/DSH-Email-Automation",
+      "path": "packages/dsh-mail-plugin",
+      "npm": "dsh-email-plugin",
+      "why": "published by tasteroid/dsh-email-plugin",
+      "since": "2026-12-12"
     },
     {
       "repo": "Yuki-takuya-kun/dsh-engine-switch",
@@ -7775,18 +7788,6 @@
       "since": "2026-08-21"
     },
     {
-      "repo": "Gnatnaituy/dsh-sidebar-chat",
-      "npm": "dsh-sidebar-chat",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
-      "repo": "DDNdles/dsh-sidebar-chat",
-      "npm": "dsh-sidebar-chat",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
       "repo": "Meredith2328/dsh-sidebar-mode",
       "npm": "dsh-sidebar-mode",
       "why": "no such package",
@@ -9658,6 +9659,12 @@
       "npm": "skillhub-plugin",
       "why": "published by tencent/skillhub",
       "since": "2026-11-24"
+    },
+    {
+      "repo": "suman-manman/dsh-soul-grow",
+      "npm": "soul-grow",
+      "why": "every version unpublished",
+      "since": "2026-12-12"
     },
     {
       "repo": "222yimu/st-dsh",
