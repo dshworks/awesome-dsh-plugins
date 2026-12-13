@@ -212194,6 +212194,23 @@
       "pushedAt": "2026-08-22"
     },
     {
+      "name": "LintLang",
+      "repo": "hermes-labs-ai/lintlang",
+      "path": "integrations/deepseek-harness",
+      "description": "Audit a named DeepSeek Harness skill, agent instruction file, or tool definition through the offline LintLang scanner.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "integrations/deepseek-harness/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add 'git+https://github.com/hermes-labs-ai/lintlang.git#0b229dfd51d7244134ee61186522f429ea1db97b&path:/integrations/deepseek-harness'",
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
       "name": "ListForm",
       "repo": "kobenfang/ListForm",
       "description": "Agent Skill for DeepSeek Harness (dsh): list.",
