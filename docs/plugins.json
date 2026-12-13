@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -852899,6 +852899,23 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "SideChat Plus",
+      "repo": "leliu/dsh-sidechat-plus",
+      "description": "Trace branches, open side conversations, quote history and track messages and replies across sessions in DeepSeek Harness.",
+      "category": "bundle",
+      "tags": [
+        "ui",
+        "agents"
+      ],
+      "official": false,
+      "added": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "verifiedAgainst": "0.3.0-rc.1",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "install": "\"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh\" plugin --profile desktop add https://github.com/leliu/dsh-sidechat-plus/releases/download/v0.2.0/dsh-sidechat-plus-0.2.0.tgz"
     }
   ]
 }
