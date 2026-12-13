@@ -4,7 +4,7 @@
 
 Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no nested discovery, kebab-case names only).
 
-1571 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1572 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -951,6 +951,7 @@ Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no n
 | course-study-dsh | 0 | [sqxart/course-study-dsh](https://github.com/sqxart/course-study-dsh) | DeepSeek Harness 专用网课减负技能：证据优先地把学习通视频看完、弹题答对、章节测验先取证再按授权提交 | 0.2.1-rc.5 (2026-11-02) |
 | create-dsh-plugin-dreamari | 0 | [dreamariner/create-dsh-plugin](https://github.com/dreamariner/create-dsh-plugin/tree/HEAD/skills/create-dsh-plugin) · [npm](https://www.npmjs.com/package/@dreamariner/create-dsh-plugin) | DSH 插件脚手架：一键创建可发布的 DeepSeek Harness 插件项目（host / client / 双端，pnpm + watch + hmr + npm 发布配置齐备） | 0.2.2-rc.5 (2026-12-08) |
 | creative-tool-scout | 0 | [zhupipi07/creative-tool-scout](https://github.com/zhupipi07/creative-tool-scout) | An Agent Skill that helps creators find tools that actually work today — instead of the outdated ones search engines keep repeating. | 0.2.1-rc.5 (2026-11-02) |
+| creditable | - | [FlicLabs/creditable-mcp](https://github.com/FlicLabs/creditable-mcp/tree/HEAD/skills/creditable) | Find investor pitch routes and startup credit programs via MCP, then submit a project to Creditable only with explicit founder approval. | 0.2.2-rc.5 (2026-12-13) |
 | cu-dsh | 0 | [johnx438-hub/cu-dsh](https://github.com/johnx438-hub/cu-dsh) | Private dogfood. Pin one window, read the 0-1000 grid map, then act. | 0.1.1-rc.2 (2026-09-01) |
 | cx-impact | 0 | [shelasmax/cx-impact](https://github.com/shelasmax/cx-impact/tree/HEAD/skills/cx-impact) | Customer journeys, service blueprints, processes, AS IS / TO BE and sales funnels in one portable agent skill. / CJM, сервисные схемы, процессы, сравнение сценариев и воронки продаж. | 0.1.7-rc.2 (2026-09-29) |
 | dabaihua-skill | 0 | [taskeee/dabaihua-skill](https://github.com/taskeee/dabaihua-skill) | A behavioral constraint skill for AI agents: forces verifiable, user-visible acceptance before "done" — for users who can't read code. 防 AI 报"修好了"但界面没修好的验收约束技能。 | 0.2.1-rc.5 (2026-11-02) |

@@ -852904,6 +852904,23 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "creditable",
+      "repo": "FlicLabs/creditable-mcp",
+      "path": "skills/creditable",
+      "description": "Find investor pitch routes and startup credit programs via MCP, then submit a project to Creditable only with explicit founder approval.",
+      "category": "skill",
+      "official": false,
+      "added": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "skills/creditable/SKILL.md#frontmatter",
+      "install": "Copy skills/creditable/SKILL.md from FlicLabs/creditable-mcp to .agents/skills/creditable/SKILL.md in your project. Configure https://creditable.vc/mcp for the tools.",
+      "tags": [
+        "knowledge"
+      ]
     }
   ]
 }
