@@ -13797,6 +13797,23 @@
       "pushedAt": "2026-12-12"
     },
     {
+      "name": "dsh-mcp-dock",
+      "repo": "lusihan11/dsh-mcp-dock",
+      "description": "MCP dock for DeepSeek Harness: one manifest to install, enable, health-check and test-call MCP servers over npx, pip-venv, uvx or http, with a browser panel and a host-autostart service.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-13",
+      "lastVerified": "2026-12-13",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "npm": "dsh-mcp-dock",
+      "tags": [
+        "capabilities",
+        "marketplace"
+      ]
+    },
+    {
       "name": "dsh_ark_plan_usage",
       "repo": "Barry-Liu-001/dsh_ark_plan_usage",
       "description": "DeepSeek Harness (DSH) sidebar plugin: live Volcengine Ark Agent Plan usage (5h / weekly / monthly), fetched via the local arkcli.",

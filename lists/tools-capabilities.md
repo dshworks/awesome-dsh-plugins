@@ -4,7 +4,7 @@
 
 New things the model can do: search, browser, files, databases, devices, media.
 
-10689 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+10690 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -7253,6 +7253,7 @@ New things the model can do: search, browser, files, databases, devices, media.
 | dsh-mcp-config | 0 | [MYiYang/dsh-mcp-config](https://github.com/MYiYang/dsh-mcp-config) · [npm](https://www.npmjs.com/package/dsh-mcp-config) | Settings → MCP page for DeepSeek Harness: view the MCP servers DSH already configured and add your own MCP servers, which connect and register tools immediately without restarting DSH. | 0.2.2-rc.1 (2026-11-16) |
 | dsh-mcp-console-masspedr | 0 | [Masspedro/dsh-mcp-console](https://github.com/Masspedro/dsh-mcp-console) · [npm](https://www.npmjs.com/package/@masspedro/dsh-mcp-console) | Mobile-first DSH settings for verified MCP connections, encrypted credentials and explicit tool selection | 0.2.1-rc.5 (2026-11-03) |
 | dsh-mcp-control | 0 | [mochgolf/dsh-mcp-control](https://github.com/mochgolf/dsh-mcp-control) | Loopback-only MCP control endpoint for DeepSeek Harness sessions | 0.1.7-rc.2 (2026-09-29) |
+| dsh-mcp-dock | - | [lusihan11/dsh-mcp-dock](https://github.com/lusihan11/dsh-mcp-dock) · [npm](https://www.npmjs.com/package/dsh-mcp-dock) | MCP dock for DeepSeek Harness: one manifest to install, enable, health-check and test-call MCP servers over npx, pip-venv, uvx or http, with a browser panel and a host-autostart service. | 0.2.2-rc.5 (2026-12-13) |
 | dsh-mcp-doctor | 0 | [lengrufeng2008/dsh-mcp-doctor](https://github.com/lengrufeng2008/dsh-mcp-doctor) | Static validation of a local MCP JSON config for DeepSeek Harness: command/url presence, command availability, URL syntax, args/env types. No server start or network. | 0.2.1-rc.5 (2026-11-02) |
 | dsh-mcp-gateway-wjunhere | 0 | [wjunhere/dsh-mcp-gateway](https://github.com/wjunhere/dsh-mcp-gateway) · [npm](https://www.npmjs.com/package/@wjunhere/dsh-mcp-gateway) | One mcp proxy tool for DSH: search, describe and call MCP tools on demand instead of putting every server's schemas in the context | 0.2.1-rc.5 (2026-11-02) |
 | dsh-mcp-hub-tangcode | 0 | [tang-coder-hub/dsh-mcp-hub](https://github.com/tang-coder-hub/dsh-mcp-hub) | 通用 MCP 服务器管理页（仅官方组件）：在 DSH 设置里增删改任意 MCP 服务（stdio / streamable-http），校验通过后一键写入 profile 的 dsh-mcp-client 注册块，并可探测连通性与工具列表。内置 GitHub 官方 MCP Server 预设。 | 0.2.1-rc.2 (2026-10-26) |
