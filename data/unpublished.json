@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-13",
+  "checked": "2026-12-14",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1598,
+  "count": 1599,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -8683,6 +8683,12 @@
       "npm": "dsh-turn-notify",
       "why": "5 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "yorkqqcom/tushare-dsh-sync",
+      "npm": "dsh-tushare-sync",
+      "why": "every version unpublished",
+      "since": "2026-12-14"
     },
     {
       "repo": "Rad-Weed/DSH-UI-Beautify",
