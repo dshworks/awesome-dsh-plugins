@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-15",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1599,
+  "count": 1606,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -32,6 +32,13 @@
       "npm": "@akslcw/dsh-negative-ledger",
       "why": "published by akslcw/negative-ledger",
       "since": "2026-12-06"
+    },
+    {
+      "repo": "agentsyaml/opencode-chat-room",
+      "path": "packages/dsh-chat-room",
+      "npm": "@alexsun-top/dsh-chat-room",
+      "why": "no such package",
+      "since": "2026-12-15"
     },
     {
       "repo": "mapan0424/deepseek-harness-insights",
@@ -2988,6 +2995,12 @@
       "since": "2026-11-16"
     },
     {
+      "repo": "ycAlphi/dsh-dokuwiki",
+      "npm": "dsh-dokuwiki",
+      "why": "published by yc-alphi/dsh-dokuwiki",
+      "since": "2026-12-15"
+    },
+    {
       "repo": "1Lany2a/dsh-domain-role",
       "path": "plugins/dsh-domain-bridge",
       "npm": "dsh-domain-bridge",
@@ -4017,6 +4030,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "zhangzhimiao1994/dsh-jingshu-",
+      "npm": "dsh-jingshu",
+      "why": "every version unpublished",
+      "since": "2026-12-15"
+    },
+    {
       "repo": "ZhijiangTang/dsh-jwt",
       "npm": "dsh-jwt",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -4088,6 +4107,12 @@
       "npm": "dsh-knowledge-graph",
       "why": "5 listed repos declare this name and the package states no repository",
       "since": "2026-11-07"
+    },
+    {
+      "repo": "ycAlphi/dsh-labscript",
+      "npm": "dsh-labscript",
+      "why": "published by yc-alphi/dsh-labscript",
+      "since": "2026-12-15"
     },
     {
       "repo": "TZHR-invest/dsh-plugins",
@@ -4970,6 +4995,12 @@
       "npm": "dsh-message-editor",
       "why": "every version unpublished",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "wxsimon2022/metaontic-video",
+      "npm": "dsh-metaontic-video",
+      "why": "published by wxsimon2022/dsh-metaontic-video",
+      "since": "2026-12-15"
     },
     {
       "repo": "ygcdsj/dsh-home-migrate",
@@ -8222,6 +8253,12 @@
       "since": "2026-10-12"
     },
     {
+      "repo": "lyq2010/dsh-summary-panel",
+      "npm": "dsh-summary-panel",
+      "why": "every version unpublished",
+      "since": "2026-12-15"
+    },
+    {
       "repo": "EternalNight996/dsh-super-agents",
       "npm": "dsh-super-agents",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
@@ -8382,6 +8419,12 @@
       "npm": "dsh-team-model-router",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "Mlte0907/dsh-teams-x",
+      "npm": "dsh-teams-x",
+      "why": "every version unpublished",
+      "since": "2026-12-15"
     },
     {
       "repo": "hi-wenw/dsh-telegram-channel",
