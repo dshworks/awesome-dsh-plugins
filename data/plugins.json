@@ -87855,6 +87855,23 @@
       "pushedAt": "2026-08-16"
     },
     {
+      "name": "dsh-invest-workbench",
+      "repo": "LinXueyuanStdio/dsh-invest",
+      "path": "apps/dsh-invest-workbench",
+      "npm": "dsh-invest-workbench",
+      "description": "A one-install DSH investment bundle: 72 component plugins for charts, watchlist, portfolio, strategy execution and 60 data-source/execution providers.",
+      "category": "bundle",
+      "tags": [
+        "capabilities",
+        "ui"
+      ],
+      "added": "2026-12-15",
+      "lastVerified": "2026-12-15",
+      "verifiedAgainst": "0.3.0-rc.1",
+      "status": "verified",
+      "evidence": "apps/dsh-invest-workbench/package.json#dsh.bundle"
+    },
+    {
       "name": "dsh-investment-research",
       "repo": "satan9394/dsh-investment-research",
       "description": "个人投研方法论（A股/美股/港股）：五维分析框架（估值/资金面/财报质量/行业景气/事件催化与风险）、多空辩论（事实底稿→多方/空方→中立主持归纳分歧）、反思审计（揪出无数据支撑的脑补结论）。受 simonlin1212/Vibe-Research（2.1k MIT）启发。",
