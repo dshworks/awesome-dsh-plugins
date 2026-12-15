@@ -4,7 +4,7 @@
 
 Panels, composer upgrades, navigation, layout, mobile.
 
-3766 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+3767 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -3186,6 +3186,7 @@ Panels, composer upgrades, navigation, layout, mobile.
 | dsh-sidebar-fold-yazzyk | 0 | [Yazzyk/dsh-sidebar-fold](https://github.com/Yazzyk/dsh-sidebar-fold) | Collapsible section for the DeepSeek Harness sidebar plugin/global-panel entries, so a long plugin list stops crowding out the workspace browser. | 0.2.2-rc.1 (2026-11-07) |
 | dsh-sidebar-fold-zengxzx | 0 | [zeng-x-ZX/dsh-sidebar-fold](https://github.com/zeng-x-ZX/dsh-sidebar-fold) | Fold the DSH sidebar's global panel list (plugins, plugin market, schedules, context, HyperFrames…) into one collapsible row, leaving New session and workspaces. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-sidebar-fold-zxp | 0 | [zengxiangpeng123/dsh-sidebar-fold-zxp](https://github.com/zengxiangpeng123/dsh-sidebar-fold-zxp) · [npm](https://www.npmjs.com/package/dsh-sidebar-fold-zxp) | 把 DSH 左侧那排插件入口折起来、按组归类、按你定的顺序排。Fold the sidebar plugin entries into collapsible groups you order yourself. | 0.2.1-rc.5 (2026-11-02) |
+| dsh-sidebar-folders | 0 | [xx-hub/dsh-sidebar-folders](https://github.com/xx-hub/dsh-sidebar-folders) · [npm](https://www.npmjs.com/package/dsh-sidebar-folders) | Read-only Folders tab for the DSH Web right sidebar: enter an absolute path, browse directories one level at a time, and open files in the shipped preview. | 0.3.0-rc.2 (2026-12-15) |
 | dsh-sidebar-fontsize | 0 | [lesliejackson/dsh-sidebar-fontsize](https://github.com/lesliejackson/dsh-sidebar-fontsize) | Two configurable interface text sizes for DeepSeek Harness: sidebars, the session header and right-sidebar panels. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-sidebar-footer-rows | 0 | [polychromate/dsh-sidebar-footer-rows](https://github.com/polychromate/dsh-sidebar-footer-rows) | DeepSeek Harness plugin: stacks the sidebar footer actions into one full-width row each, instead of squeezing them onto a single line. · 把 DSH 侧边栏底部的动作按钮改成一行一个、铺满整行。 | 0.2.1-rc.5 (2026-11-02) |
 | dsh-sidebar-frog | 0 | [zengqingsong/dsh-sidebar-frog](https://github.com/zengqingsong/dsh-sidebar-frog) | 可弹出侧边栏 · A DeepSeek Harness sidebar that shows artifacts and pops out into a larger web tab. | 0.1.1-rc.2 (2026-09-18) |
