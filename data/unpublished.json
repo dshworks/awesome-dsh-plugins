@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1606,
+  "count": 1612,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -661,6 +661,12 @@
       "since": "2026-08-22"
     },
     {
+      "repo": "2424830124/dsh-memory",
+      "npm": "@huai_xin/dsh-memory",
+      "why": "no such package",
+      "since": "2026-12-16"
+    },
+    {
       "repo": "lsz-asd/dsh-plugin-device-info",
       "npm": "@huanlin/dsh-plugin-device-info",
       "why": "no such package",
@@ -1165,6 +1171,13 @@
       "npm": "@whatsmore-nf/dsh-context-steward",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "PhyAgentOS/PhyAgentOS-DSH-Plugin",
+      "path": "bundle",
+      "npm": "@x-era/dsh-forge",
+      "why": "published by forgelab-robotics/phyagentos-dsh-plugin",
+      "since": "2026-12-16"
     },
     {
       "repo": "xiaobaga281/dsh-session-manager",
@@ -2367,6 +2380,12 @@
       "npm": "dsh-command-scout",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-10-11"
+    },
+    {
+      "repo": "yumusb/dsh-commandcode-plus",
+      "npm": "dsh-commandcode-plus",
+      "why": "published by yumusb/dsh-plugins",
+      "since": "2026-12-16"
     },
     {
       "repo": "qwert702/dsh-commander",
@@ -5494,6 +5513,12 @@
       "since": "2026-09-29"
     },
     {
+      "repo": "yumusb/dsh-opencode-go-plus",
+      "npm": "dsh-opencode-go-plus",
+      "why": "published by yumusb/dsh-plugins",
+      "since": "2026-12-16"
+    },
+    {
       "repo": "edynasty/dsh-opencode-go-provider",
       "npm": "dsh-opencode-go-provider",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
@@ -6045,6 +6070,12 @@
       "npm": "dsh-plugin-kit",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "zjj869849885/dsh-mold",
+      "npm": "dsh-plugin-m10-mold-personal",
+      "why": "published by baihui3311/dsh-mold",
+      "since": "2026-12-16"
     },
     {
       "repo": "bradeGithub/DSH-Plugins-Marketplace",
@@ -7895,6 +7926,12 @@
       "npm": "dsh-skill-browser",
       "why": "4 listed repos declare this name and the package states no repository",
       "since": "2026-09-30"
+    },
+    {
+      "repo": "GundamDr1ver/dsh-skill-center-url",
+      "npm": "dsh-skill-center-url",
+      "why": "every version unpublished",
+      "since": "2026-12-16"
     },
     {
       "repo": "zhaorui-wu/dsh-skill-cockpit",
