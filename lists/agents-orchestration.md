@@ -4,7 +4,7 @@
 
 Subagents, workflows, cross-session coordination.
 
-3954 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+3955 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -2393,6 +2393,7 @@ Subagents, workflows, cross-session coordination.
 | dsh-antfubot | 0 | [hairyf/dsh-antfubot](https://github.com/hairyf/dsh-antfubot) · [npm](https://www.npmjs.com/package/dsh-antfubot) | Anthony Fu's agent workflow for DeepSeek Harness: issue triage, digest, task execution, PR creation and simplification | 0.2.2-rc.1 (2026-11-16) |
 | dsh-anti-interrupt | 0 | [ingk888766-cloud/dsh-anti-interrupt](https://github.com/ingk888766-cloud/dsh-anti-interrupt) · [npm](https://www.npmjs.com/package/dsh-anti-interrupt) | DSH 长任务防中断：被杀或崩溃后自动接上被打断的回合；Windows 上还能关掉屏保和睡眠，不让任务停在半路。 | 0.2.2-rc.5 (2026-12-08) |
 | dsh-antigravity-acp-tarry911 | 0 | [tarry9110/dsh-antigravity-acp](https://github.com/tarry9110/dsh-antigravity-acp) | Self-contained DeepSeek Harness plugin for Google Antigravity ACP with DSH MCP bridge, subagent routing guard, commander protocol, and Settings UI | 0.2.2-rc.5 (2026-12-08) |
+| dsh-antigravity-altairpaca | - | [Altairpaca/dsh-antigravity-acp](https://github.com/Altairpaca/dsh-antigravity-acp) · [npm](https://www.npmjs.com/package/@altairpaca/dsh-antigravity) | Antigravity ACP for DeepSeek Harness: native Team task collaboration, bidirectional subagents, and ACP activity in the DSH timeline. | 0.3.0-rc.3 (2026-12-16) |
 | dsh-apa-bridge | 0 | [879745uhjun/dsh-apa-bridge](https://github.com/879745uhjun/dsh-apa-bridge) | File-backed bridge between DSH and a second local agent runtime: shares the plugin inventory and forwards messages in both directions | 0.2.2-rc.5 (2026-12-08) |
 | dsh-api-master | 0 | [hrsong/dsh-api-master](https://github.com/hrsong/dsh-api-master) · [npm](https://www.npmjs.com/package/dsh-api-master) | DSH 插件：每对话专属 API 权限池＋全局模型池（三任务池/总开关两层/时段禁用/拖动排序）＋agent 类型映射＋llm/stream 队列路由钩子。零外部依赖（Node ≥ 20，仅 node: 内置模块）。 | 0.2.2-rc.5 (2026-12-08) |
 | dsh-apis-plugin | 0 | [xianmua/dsh-apis-plugin](https://github.com/xianmua/dsh-apis-plugin) · [npm](https://www.npmjs.com/package/dsh-apis-plugin) | 通用接口管理插件：把任意一套 HTTP 接口注册成 agent 可用的文档查询与请求双工具 | 0.1.7-rc.2 (2026-09-29) |
