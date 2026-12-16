@@ -1,7 +1,20 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "plugins": [
+    {
+      "name": "dsh-camera-button",
+      "repo": "240xu/dsh-camera-button",
+      "description": "Camera button in the DSH conversation composer: capture a photo and attach it to your prompt.",
+      "category": "bundle",
+      "tags": [
+        "ui"
+      ],
+      "added": "2026-12-16",
+      "lastVerified": "2026-12-16",
+      "verifiedAgainst": "0.3.0-rc.1",
+      "status": "unverified"
+    },
     {
       "name": "429-throttle-mcp",
       "repo": "iqingyoung/429-throttle-mcp",
