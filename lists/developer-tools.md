@@ -4,7 +4,7 @@
 
 Building, testing, and publishing plugins.
 
-565 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+566 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -550,6 +550,7 @@ Building, testing, and publishing plugins.
 | jdid-dapp-sdk | 0 | [JCCDex/jdid-dapp-sdk](https://github.com/JCCDex/jdid-dapp-sdk/tree/HEAD/dsh) | JDID dApp SDK:契约单一来源(contract/methods.json)→ 类型/常量生成 → conformance/校准/MCP | 0.2.2-rc.1 (2026-11-16) |
 | kdd-scaffold | 0 | [MauricioPerera/kdd-scaffold](https://github.com/MauricioPerera/kdd-scaffold) | Plugin de composición para DeepSeek Harness (dsh) que expone una Tool para generar un contrato de tarea KDD nuevo: kddscaffold. | 0.1.1-rc.2 (2026-08-28) |
 | kuf | 0 | [elk771-alt/kuf](https://github.com/elk771-alt/kuf) · [npm](https://www.npmjs.com/package/dsh-clio) | 起笔 Clio — DeepSeek Harness 里的中文长文写作台：素材场、伴写、文风档案、知识库、多文体模板与排版输出。 | 0.2.2-rc.5 (2026-12-08) |
+| LintLang | - | [hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/tree/HEAD/integrations/deepseek-harness) | Check AGENTS.md and CLAUDE.md for conflicting instructions, SKILL.md for unbounded retries, and MCP tool descriptions for ambiguity. | 0.2.2-rc.5 (2026-12-14) |
 | my-dsh-plugin | 0 | [usssserd/my-dsh-plugin](https://github.com/usssserd/my-dsh-plugin) | DSH插件test | 0.1.7-rc.2 (2026-09-29) |
 | nextskills | 0 | [zizhennini/nextskills](https://github.com/zizhennini/nextskills/tree/HEAD/plugins/dsh-plugin-esp-dev-skill) · [npm](https://www.npmjs.com/package/dsh-plugin-esp-dev-skill) | Espressif ESP32/ESP8266 development skill for DeepSeek Harness: 41 SDK repositories, 554 scenario recipes, API/configuration/pitfall references, explicit version floors for ESP-IDF, Arduino-ESP32… | 0.2.2-rc.5 (2026-12-08) |
 | pagewell | 0 | [pagewellai/pagewell](https://github.com/pagewellai/pagewell) | The PageWell skill, also a DeepSeek Harness plugin: write a designed article or a one-page artifact, check it against its template, and publish it as a link, a share code or a single HTML file. | 0.2.0-rc.2 (2026-10-17) |
