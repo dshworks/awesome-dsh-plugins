@@ -300136,6 +300136,24 @@
       "pushedAt": "2026-12-14"
     },
     {
+      "name": "@dsh-agent-toolchain/dsh-memory",
+      "repo": "lemonmmice/dsh-agent-toolchain",
+      "path": "plugins/dsh-memory",
+      "description": "Save verified fixes with evidence and reusable lessons in SQLite, then search them across DSH sessions by project or keyword. Remote embeddings are optional. Windows x64 with Node.js 24.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "verifiedAgainst": "0.3.0-rc.2",
+      "status": "verified",
+      "evidence": "plugins/dsh-memory/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add https://github.com/lemonmmice/dsh-agent-toolchain/releases/download/dsh-memory-v1.0.0/dsh-memory-1.0.0-win32-x64.tgz",
+      "tags": [
+        "memory",
+        "knowledge"
+      ]
+    },
+    {
       "name": "dsh-agent-toolchain",
       "repo": "lemonmmice/dsh-agent-toolchain",
       "path": "plugins/dsh-api-visualizer",
