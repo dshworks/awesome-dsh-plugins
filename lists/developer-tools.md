@@ -4,7 +4,7 @@
 
 Building, testing, and publishing plugins.
 
-565 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+566 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -490,6 +490,7 @@ Building, testing, and publishing plugins.
 | dsh-ship-receipt | 0 | [dingchenhui0618-arch/dsh-ship-receipt](https://github.com/dingchenhui0618-arch/dsh-ship-receipt) | A shareable delivery receipt for DeepSeek Harness: branch and commit, artifact sizes and sha256, the three pre-push checks, and your test/build results… | 0.2.0-rc.2 (2026-10-17) |
 | dsh-shovel | 0 | [qin-zhi-peng/dsh-shovel](https://github.com/qin-zhi-peng/dsh-shovel) | 全栈铲子：把「同一副骨架 × 不同引擎」的全栈开发 SOP 变成可执行的工具与工作台（DeepSeek Harness 插件）。 | 0.2.2-rc.1 (2026-11-16) |
 | dsh-sim-restart | 0 | [tkwkeven/dsh-sim-restart](https://github.com/tkwkeven/dsh-sim-restart) | Simulated-restart test plugin for DeepSeek Harness: validates that a plugin survives a process restart (module eval → shape → apply → smoke run → dispose → clean exit) in an isolated subprocess… | 0.1.1-rc.2 (2026-09-04) |
+| dsh-skill-delta | - | [lishibin/dsh-skill-delta](https://github.com/lishibin/dsh-skill-delta) | Compares the same text cases with a full SKILL.md and with one section omitted at a time, showing paired answers, changes in literal checks and a request budget preview. | 0.2.2-rc.5 (2026-12-17) |
 | dsh-skill-mcp-panel-jipika | 0 | [jipika/dsh-skill-mcp-panel](https://github.com/jipika/dsh-skill-mcp-panel) | dsh-skill-mcp-panel (local build): 技能与 MCP 管理改为设置窗口分栏，不再占用侧栏与中央主区。基于上游 2.1.0。 | 0.2.0-rc.2 (2026-10-05) |
 | dsh-socrates | 0 | [Paloma966/dsh-socrates](https://github.com/Paloma966/dsh-socrates) | 苏格拉底诘问式开发伴侣：提示闸门（实现意图模糊时强制澄清）+ 高危操作闸门（不可逆命令前提问）+ socratic 技能 + 苏格拉底审查者 persona preset。让 AI 不再顺从，让实现恰好是你想要的。 | 0.1.0-rc.8 (2026-08-20) |
 | dsh-sonarqube-community | 0 | [aisecbox/dsh-sonarqube-community](https://github.com/aisecbox/dsh-sonarqube-community) · [npm](https://www.npmjs.com/package/@aisecbox/dsh-sonarqube-community) | SonarQube Community Build analysis for DeepSeek Harness: “Analyze with SonarQube” in the “...” menus, the /sonarqube-analyze command and read-only tools, with the token kept out of configuration. | 0.2.2-rc.5 (2026-12-08) |
