@@ -852935,6 +852935,23 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "dsh-world-engine-czh86945",
+      "repo": "czh869452912/dsh-world-engine",
+      "description": "Plan and revise fiction in DSH Web. Inspect character and faction ties as a draft changes, compare alternate timelines, and review offstage events before accepting them.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "verifiedAgainst": "0.3.0-rc.3",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add https://github.com/czh869452912/dsh-world-engine/releases/download/v0.1.0-alpha.2/dsh-world-engine-0.1.0-alpha.2.tgz",
+      "tags": [
+        "agents",
+        "ui"
+      ]
     }
   ]
 }
