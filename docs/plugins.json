@@ -852935,6 +852935,22 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "DSH Explore",
+      "repo": "beacon-ai-labs/dsh-explore",
+      "npm": "@beacon-ai-labs/dsh-explore",
+      "description": "Search for interactive AI projects in DSH chat, try them in the sidebar and draft a remix prompt that credits the original creator.",
+      "category": "bundle",
+      "tags": [
+        "ui",
+        "capabilities"
+      ],
+      "added": "2026-12-16",
+      "lastVerified": "2026-12-16",
+      "verifiedAgainst": "0.3.0-rc.2",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle"
     }
   ]
 }
