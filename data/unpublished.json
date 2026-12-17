@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1612,
+  "count": 1617,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -14,6 +14,12 @@
       "npm": "@a834063245/hologram-dsh",
       "why": "published by 834063245-creator/lantaiagent",
       "since": "2026-09-22"
+    },
+    {
+      "repo": "adamcjm/dsh-workspace-visibility",
+      "npm": "@adamcjm/dsh-workspace-visibility",
+      "why": "no such package",
+      "since": "2026-12-16"
     },
     {
       "repo": "shililinghu/dsh-file-upload-deepseek-harness-plug-in",
@@ -3917,6 +3923,12 @@
       "since": "2026-11-10"
     },
     {
+      "repo": "zhuanglaihong/dsh-hydrosystem",
+      "npm": "dsh-hydrosystem",
+      "why": "published by iheadwater/dsh-hydrosystem",
+      "since": "2026-12-16"
+    },
+    {
       "repo": "jelech/dsh-im-gateway",
       "npm": "dsh-im-gateway",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -4217,6 +4229,13 @@
       "npm": "dsh-liao-usage",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-19"
+    },
+    {
+      "repo": "shawenbin/dsh-plugins",
+      "path": "上下文",
+      "npm": "dsh-lightweight-context",
+      "why": "every version unpublished",
+      "since": "2026-12-16"
     },
     {
       "repo": "fore-vip/dsh-live",
@@ -5226,6 +5245,12 @@
       "npm": "dsh-model-deploy",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-10-07"
+    },
+    {
+      "repo": "itsbuyru-bit/dsh-model-price",
+      "npm": "dsh-model-price",
+      "why": "published by haoming0311/dsh-model-price",
+      "since": "2026-12-16"
     },
     {
       "repo": "Imzl-zl/dsh-model-router",
@@ -6942,6 +6967,12 @@
       "npm": "dsh-qoder-worktree",
       "why": "every version unpublished",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "1095314734/dsh-qq-notice",
+      "npm": "dsh-qq-notice",
+      "why": "published by qian0318/dsh-qq-notice",
+      "since": "2026-12-16"
     },
     {
       "repo": "prophetcrab/dsh-qqbot",
