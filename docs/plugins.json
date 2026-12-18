@@ -852932,6 +852932,96 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "dsh-llm-antigravity-acp",
+      "repo": "lili-luo/dsh-plugin-bundle",
+      "path": "dsh-llm-antigravity-acp",
+      "description": "Use an installed Antigravity CLI as a Gemini and Claude provider with per-model context settings and account quota views.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.2.3-alpha.4",
+      "status": "verified",
+      "evidence": "dsh-llm-antigravity-acp/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add \"git+https://github.com/lili-luo/dsh-plugin-bundle.git#038e3c4be2d8d726daf22498418cde421eab68de&path:/dsh-llm-antigravity-acp\"",
+      "tags": [
+        "models",
+        "interop"
+      ]
+    },
+    {
+      "name": "dsh-llm-devin-acp",
+      "repo": "lili-luo/dsh-plugin-bundle",
+      "path": "dsh-llm-devin-acp",
+      "description": "Select Devin models and switch between native CLI execution and a direct API mode that delegates tool calls to DSH.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.2.3-alpha.4",
+      "status": "verified",
+      "evidence": "dsh-llm-devin-acp/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add \"git+https://github.com/lili-luo/dsh-plugin-bundle.git#038e3c4be2d8d726daf22498418cde421eab68de&path:/dsh-llm-devin-acp\"",
+      "tags": [
+        "models",
+        "interop"
+      ]
+    },
+    {
+      "name": "dsh-llm-dumate (lili-luo)",
+      "repo": "lili-luo/dsh-plugin-bundle",
+      "path": "dsh-llm-dumate",
+      "description": "Connect Baidu DuMate to the DSH model picker and manage browser sign-in, model visibility and points in a settings panel.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.2.3-alpha.4",
+      "status": "verified",
+      "evidence": "dsh-llm-dumate/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add \"git+https://github.com/lili-luo/dsh-plugin-bundle.git#038e3c4be2d8d726daf22498418cde421eab68de&path:/dsh-llm-dumate\"",
+      "tags": [
+        "models",
+        "interop"
+      ]
+    },
+    {
+      "name": "dsh-mistral-pool",
+      "repo": "lili-luo/dsh-plugin-bundle",
+      "path": "dsh-mistral-pool",
+      "description": "Manage a Mistral key pool with priority and weighted routing across Vibe ACP and direct HTTP modes.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.2.3-alpha.4",
+      "status": "verified",
+      "evidence": "dsh-mistral-pool/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add \"git+https://github.com/lili-luo/dsh-plugin-bundle.git#d6fc47453cfe03078b777490ce3c4384e6a08f24&path:/dsh-mistral-pool\"",
+      "tags": [
+        "models",
+        "interop"
+      ]
+    },
+    {
+      "name": "dsh-tokenscope (lili-luo)",
+      "repo": "lili-luo/dsh-plugin-bundle",
+      "path": "dsh-tokenscope",
+      "description": "Explore local DSH usage in a calendar, drill into each model by provider and estimate USD costs with custom rates.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.2.3-alpha.4",
+      "status": "verified",
+      "evidence": "dsh-tokenscope/package.json#dsh.bundle",
+      "install": "dsh plugin --profile web add \"git+https://github.com/lili-luo/dsh-plugin-bundle.git#4b7a57b91373c5d7b29807918a0ab72c6c7a3e09&path:/dsh-tokenscope\"",
+      "tags": [
+        "usage",
+        "observability"
+      ]
     }
   ]
 }

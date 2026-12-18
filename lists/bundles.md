@@ -4,7 +4,7 @@
 
 npm packages with a `dsh.bundle` manifest: composition layers a profile boots from.
 
-102 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+107 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -109,4 +109,9 @@ npm packages with a `dsh.bundle` manifest: composition layers a profile boots fr
 | otto-dsh | 1 | [ottotheagent/otto-dsh](https://github.com/ottotheagent/otto-dsh) | Book flights, hotels, and cars from DeepSeek Harness through the Otto travel MCP connector. | 0.1.0-rc.8 (2026-08-20) |
 | relayloom | 1 | [fieldnote-ops/relayloom](https://github.com/fieldnote-ops/relayloom) | Default-off external chat relay for DeepSeek Harness, with a DingTalk Stream compatibility adapter. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-feishu-beacon | 0 | [jiangdunchun/dsh-feishu-beacon](https://github.com/jiangdunchun/dsh-feishu-beacon) · [npm](https://www.npmjs.com/package/dsh-feishu-beacon) | DSH plugin that pushes agent progress and human-attention events to a Feishu (Lark) custom-bot webhook | 0.1.7-rc.2 (2026-09-29) |
+| dsh-llm-antigravity-acp | - | [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle/tree/HEAD/dsh-llm-antigravity-acp) | Use an installed Antigravity CLI as a Gemini and Claude provider with per-model context settings and account quota views. | 0.2.3-alpha.4 (2026-12-18) |
+| dsh-llm-devin-acp | - | [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle/tree/HEAD/dsh-llm-devin-acp) | Select Devin models and switch between native CLI execution and a direct API mode that delegates tool calls to DSH. | 0.2.3-alpha.4 (2026-12-18) |
+| dsh-llm-dumate (lili-luo) | - | [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle/tree/HEAD/dsh-llm-dumate) | Connect Baidu DuMate to the DSH model picker and manage browser sign-in, model visibility and points in a settings panel. | 0.2.3-alpha.4 (2026-12-18) |
+| dsh-mistral-pool | - | [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle/tree/HEAD/dsh-mistral-pool) | Manage a Mistral key pool with priority and weighted routing across Vibe ACP and direct HTTP modes. | 0.2.3-alpha.4 (2026-12-18) |
 | dsh-reasoning-distill | 0 | [huhu23333/dsh-reasoning-distill](https://github.com/huhu23333/dsh-reasoning-distill) · [npm](https://www.npmjs.com/package/dsh-reasoning-distill) | Distill over-long model reasoning into its useful core and replay the distilled version on every later request, with a per-session cost report. | 0.2.0-rc.2 (2026-10-17) |
+| dsh-tokenscope (lili-luo) | - | [lili-luo/dsh-plugin-bundle](https://github.com/lili-luo/dsh-plugin-bundle/tree/HEAD/dsh-tokenscope) | Explore local DSH usage in a calendar, drill into each model by provider and estimate USD costs with custom rates. | 0.2.3-alpha.4 (2026-12-18) |
