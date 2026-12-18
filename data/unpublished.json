@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-18",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1612,
+  "count": 1626,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -14,6 +14,12 @@
       "npm": "@a834063245/hologram-dsh",
       "why": "published by 834063245-creator/lantaiagent",
       "since": "2026-09-22"
+    },
+    {
+      "repo": "adamcjm/dsh-workspace-visibility",
+      "npm": "@adamcjm/dsh-workspace-visibility",
+      "why": "no such package",
+      "since": "2026-12-16"
     },
     {
       "repo": "shililinghu/dsh-file-upload-deepseek-harness-plug-in",
@@ -2370,6 +2376,12 @@
       "since": "2026-12-04"
     },
     {
+      "repo": "Kaczev/dsh-comfyui-mcp",
+      "npm": "dsh-comfyui-mcp",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
+    },
+    {
       "repo": "chu557/douyin-plugin-dsh-plugin",
       "npm": "dsh-command-douyin",
       "why": "no such package",
@@ -2757,6 +2769,12 @@
       "since": "2026-11-07"
     },
     {
+      "repo": "Kaczev/dsh-cursor-provider",
+      "npm": "dsh-cursor-provider",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
+    },
+    {
       "repo": "zhaoxuejie/dsh-daily-digest",
       "npm": "dsh-daily-digest",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -2933,6 +2951,13 @@
       "npm": "dsh-dev-git-graph",
       "why": "published by kp-z/dsh-plugins",
       "since": "2026-11-13"
+    },
+    {
+      "repo": "Kaczev/dsh-DialecticMode",
+      "path": "dialectic",
+      "npm": "dsh-dialecticmode",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
     },
     {
       "repo": "hyperMoss/dsh-diary",
@@ -3386,6 +3411,12 @@
       "npm": "dsh-finance",
       "why": "published by dushaobindoudou/dsh-finance",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "lingsamuel/dsh-firefox-shimmer",
+      "npm": "dsh-firefox-shimmer",
+      "why": "published by dshworkspace/dsh-firefox-shimmer",
+      "since": "2026-12-17"
     },
     {
       "repo": "zoahdev/dsh-firstrun",
@@ -3917,6 +3948,12 @@
       "since": "2026-11-10"
     },
     {
+      "repo": "zhuanglaihong/dsh-hydrosystem",
+      "npm": "dsh-hydrosystem",
+      "why": "published by iheadwater/dsh-hydrosystem",
+      "since": "2026-12-16"
+    },
+    {
       "repo": "jelech/dsh-im-gateway",
       "npm": "dsh-im-gateway",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -4217,6 +4254,13 @@
       "npm": "dsh-liao-usage",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-19"
+    },
+    {
+      "repo": "shawenbin/dsh-plugins",
+      "path": "上下文",
+      "npm": "dsh-lightweight-context",
+      "why": "every version unpublished",
+      "since": "2026-12-16"
     },
     {
       "repo": "fore-vip/dsh-live",
@@ -5228,6 +5272,12 @@
       "since": "2026-10-07"
     },
     {
+      "repo": "itsbuyru-bit/dsh-model-price",
+      "npm": "dsh-model-price",
+      "why": "published by haoming0311/dsh-model-price",
+      "since": "2026-12-16"
+    },
+    {
       "repo": "Imzl-zl/dsh-model-router",
       "path": "packages/dsh-model-router",
       "npm": "dsh-model-router",
@@ -5699,6 +5749,12 @@
       "since": "2026-09-29"
     },
     {
+      "repo": "Solaris136/dsh-pdf2epub",
+      "npm": "dsh-pdf2epub",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
+    },
+    {
       "repo": "tuoLuoSuan/dsh-peak-badge",
       "npm": "dsh-peak",
       "why": "published by tuoluosuan/dsh-peak",
@@ -5822,6 +5878,12 @@
       "npm": "dsh-phone-remote",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "Kaczev/dsh-photoshop-mcp",
+      "npm": "dsh-photoshop-mcp",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
     },
     {
       "repo": "chintoleung/dsh-ping",
@@ -6070,12 +6132,6 @@
       "npm": "dsh-plugin-kit",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
-    },
-    {
-      "repo": "zjj869849885/dsh-mold",
-      "npm": "dsh-plugin-m10-mold-personal",
-      "why": "published by baihui3311/dsh-mold",
-      "since": "2026-12-16"
     },
     {
       "repo": "bradeGithub/DSH-Plugins-Marketplace",
@@ -6745,6 +6801,13 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "Kaczev/dsh-provider-failover",
+      "path": "plugin",
+      "npm": "dsh-provider-failover",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
+    },
+    {
       "repo": "Lwc-LiuWenCheng/dsh-provider-usage",
       "npm": "dsh-provider-usage",
       "why": "published by lizhouai/dsh-provider-usage",
@@ -6942,6 +7005,12 @@
       "npm": "dsh-qoder-worktree",
       "why": "every version unpublished",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "1095314734/dsh-qq-notice",
+      "npm": "dsh-qq-notice",
+      "why": "published by qian0318/dsh-qq-notice",
+      "since": "2026-12-16"
     },
     {
       "repo": "prophetcrab/dsh-qqbot",
@@ -7444,26 +7513,20 @@
     {
       "repo": "meowyuho/dsh-session-archive",
       "npm": "dsh-session-archive",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2026-12-17"
     },
     {
       "repo": "jsunon/dsh-session-archive",
       "npm": "dsh-session-archive",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2026-12-17"
     },
     {
       "repo": "ailawu0409/dsh-session-archive",
       "npm": "dsh-session-archive",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
-      "repo": "lakersoul/dsh-session-archive",
-      "npm": "dsh-session-archive",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2026-12-17"
     },
     {
       "repo": "notpdpton/dsh-session-continue",
@@ -7908,6 +7971,12 @@
       "npm": "dsh-simplify",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "lingsamuel/dsh-simplify-path",
+      "npm": "dsh-simplify-path",
+      "why": "published by dshworkspace/dsh-simplify-path",
+      "since": "2026-12-17"
     },
     {
       "repo": "yustillrain/dsh-plugin-tool-repository",
@@ -8572,6 +8641,12 @@
       "since": "2026-10-13"
     },
     {
+      "repo": "lazybot114514/dsh-token-budget",
+      "npm": "dsh-token-budget",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-17"
+    },
+    {
       "repo": "cccchensy/dsh-token-heatmap",
       "npm": "dsh-token-heatmap",
       "why": "3 listed repos declare this name and the package states no repository",
@@ -8829,6 +8904,12 @@
       "npm": "dsh-units",
       "why": "published by dushaobindoudou/dsh-units",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "Kaczev/dsh-mcp-unity",
+      "npm": "dsh-unity-mcp",
+      "why": "every version unpublished",
+      "since": "2026-12-17"
     },
     {
       "repo": "nmbzth/dsh_update_check",
@@ -9417,6 +9498,12 @@
       "npm": "dsh-workspace-inspector",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "lingsamuel/dsh-workspace-pulse",
+      "npm": "dsh-workspace-pulse",
+      "why": "published by dshworkspace/dsh-workspace-pulse",
+      "since": "2026-12-17"
     },
     {
       "repo": "tsonglew/dsh-workspace-search",
