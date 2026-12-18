@@ -4,7 +4,7 @@
 
 npm packages with a `dsh.bundle` manifest: composition layers a profile boots from.
 
-102 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+103 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -67,6 +67,7 @@ npm packages with a `dsh.bundle` manifest: composition layers a profile boots fr
 | dsh-explore-tree | 2 | [CrazeBox/dsh-ExploreTree](https://github.com/CrazeBox/dsh-ExploreTree) | A research progress tree for long-horizon exploration, recorded on the host and shown in the DeepSeek Harness sidebar. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-fschannel | 2 | [cershuang/dsh-fschannel](https://github.com/cershuang/dsh-fschannel) | Feishu/Lark bot bridge that binds a web session to a Feishu chat so messages flow both ways. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-goal-quiescence | 2 | [1052326311/dsh-goal-quiescence](https://github.com/1052326311/dsh-goal-quiescence) | Completion evidence gate for DeepSeek Harness goal-mode subagents. | 0.1.0-rc.8 (2026-08-20) |
+| dsh-gui-forkgo | 2 | [forkgo430/dsh-gui-forkgo](https://github.com/forkgo430/dsh-gui-forkgo/tree/HEAD/dsh-bundle) · [npm](https://www.npmjs.com/package/dsh-gui-forkgo) | 面向 Windows 10/11 的桌面操控引擎：10 个 MCP 工具覆盖屏幕、键鼠、窗口与进程、系统任务、网页读取、虚拟桌面与隔离会话，附桌面操作技能与单文件 Rust 内核。 | 0.3.0-rc.1 (2026-12-18) |
 | dsh-live-reload | 2 | [xuhurdern-beep/dsh-live-reload](https://github.com/xuhurdern-beep/dsh-live-reload) | One-click hot reload of the running DeepSeek Harness plugin composition without restarting the process. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-session-manager-semidia | 2 | [Semidia/dsh-session-manager](https://github.com/Semidia/dsh-session-manager) | Right-click session menu and sidebar manager: pin, rename, archive, export, and open in a new window. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-side-workspace | 2 | [invalidnaaaame/dsh-side-workspace](https://github.com/invalidnaaaame/dsh-side-workspace) | Codex-style side conversations, a right workspace with Side/Subagents/Goal, and a pinned-notes board for DeepSeek Harness. | 0.1.0-rc.8 (2026-08-20) |

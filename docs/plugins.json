@@ -722034,22 +722034,21 @@
       "name": "dsh-gui-forkgo",
       "repo": "forkgo430/dsh-gui-forkgo",
       "path": "dsh-bundle",
-      "description": "DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序用它们的技能 · Windows only · 作者赢容",
-      "category": "plugin",
+      "description": "面向 Windows 10/11 的桌面操控引擎：10 个 MCP 工具覆盖屏幕、键鼠、窗口与进程、系统任务、网页读取、虚拟桌面与隔离会话，附桌面操作技能与单文件 Rust 内核。",
+      "category": "bundle",
       "official": false,
       "added": "2026-12-08",
-      "lastVerified": "2026-12-08",
-      "verifiedAgainst": "0.2.2-rc.5",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.3.0-rc.1",
       "status": "verified",
       "evidence": "dsh-bundle/package.json#dsh.bundle",
       "npm": "dsh-gui-forkgo",
       "stars": 2,
-      "starsUpdated": "2026-12-17",
+      "starsUpdated": "2026-12-18",
       "tags": [
-        "capabilities",
-        "memory"
+        "capabilities"
       ],
-      "pushedAt": "2026-12-14"
+      "pushedAt": "2026-12-18"
     },
     {
       "name": "dsh-remote-workbench",

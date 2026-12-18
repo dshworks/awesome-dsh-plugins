@@ -4,7 +4,7 @@
 
 New things the model can do: search, browser, files, databases, devices, media.
 
-10689 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+10688 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -1898,7 +1898,6 @@ New things the model can do: search, browser, files, databases, devices, media.
 | dsh-gpu-governor | 2 | [xmdxzy/dsh-gpu-governor](https://github.com/xmdxzy/dsh-gpu-governor) | GPU governor: live per-process VRAM attribution grouped into projects, a top-5 board with budgets, and guarded suspend/resume/kill control | 0.2.1-rc.2 (2026-10-26) |
 | dsh-grice | 2 | [GinoXiang/dsh-output-style](https://github.com/GinoXiang/dsh-output-style) | 格赖斯模式：在 DSH 输入框开关，开启后助手严格按格赖斯（Grice）语用准则高效沟通。A composer switch that makes the assistant obey Grice's cooperative principle. | 0.2.1-rc.5 (2026-11-02) |
 | dsh-grok-xai | 2 | [TuDouPn/dsh-grok-xai](https://github.com/TuDouPn/dsh-grok-xai) | Sign in to xAI with a SuperGrok or X Premium subscription and use Grok models in DeepSeek Harness. | 0.2.1-rc.2 (2026-10-19) |
-| dsh-gui-forkgo | 2 | [forkgo430/dsh-gui-forkgo](https://github.com/forkgo430/dsh-gui-forkgo/tree/HEAD/dsh-bundle) · [npm](https://www.npmjs.com/package/dsh-gui-forkgo) | DSH 的图形层 —— 让 AI 直接操控整台 Windows 机器：看屏幕、点击、输入、快捷键、窗口与进程、文件、注册表、命令、剪贴板、虚拟桌面、独立子会话。8 个工具 + 一份教 AI 按顺序用它们的技能 · Windows only · 作者赢容 | 0.2.2-rc.5 (2026-12-08) |
 | dsh-gungnir-86cloudy | 2 | [86cloudyun-afk/dsh-gungnir](https://github.com/86cloudyun-afk/dsh-gungnir/tree/HEAD/packages/warroom-dashboard) | WARROOM — DSH 红队战役指挥框架（v0.1 冻结闭环） | 0.2.0-rc.2 (2026-10-05) |
 | dsh-haavk-boot | 2 | [ShawSheepSussiah/dsh-haavk-boot](https://github.com/ShawSheepSussiah/dsh-haavk-boot) · [npm](https://www.npmjs.com/package/@shawsheepsussiah/dsh-haavk-boot) | HAAVK Relink boot splash for DeepSeek Harness (DSH): fullscreen boot video, 6 timed captions, particle layer, native titlebar hiding, and a settings tab. | 0.2.1-rc.5 (2026-11-02) |
 | dsh-hdd-splash | 2 | [13520rygvv/dsh-hdd-splash](https://github.com/13520rygvv/dsh-hdd-splash) | DeepSeek Harness 开屏动画：H.D.D. SYSTEM 伪开机动画 + FAIRY 徽记淡入（徽记可拖动）+ 自定义左下角头像/昵称 | 0.2.1-rc.5 (2026-11-02) |
