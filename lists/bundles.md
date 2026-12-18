@@ -4,7 +4,7 @@
 
 npm packages with a `dsh.bundle` manifest: composition layers a profile boots from.
 
-102 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+103 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -99,6 +99,7 @@ npm packages with a `dsh.bundle` manifest: composition layers a profile boots fr
 | dsh-snapshot-hyna-hla | 1 | [Hyna-hla/dsh-snapshot](https://github.com/Hyna-hla/dsh-snapshot) · [npm](https://www.npmjs.com/package/dsh-snapshot) | Automatic file snapshots on write and edit, with restore/purge tools and session export. | 0.1.0-rc.8 (2026-08-20) |
 | dsh-token-meter-panel | 1 | [olimc2016/dsh-token-meter-panel](https://github.com/olimc2016/dsh-token-meter-panel) · [npm](https://www.npmjs.com/package/dsh-token-meter-panel) | DSH Token 用量面板（社区插件，非官方）：今日/近期 token 消耗与花费、成本构成、按会话明细、预算告警。Token usage & cost panel for DeepSeek Harness (community plugin, unofficial). | 0.1.7-rc.2 (2026-09-29) |
 | dsh-web-search-duckduckgo | 1 | [qwased/dsh-web-search-duckduckgo](https://github.com/qwased/dsh-web-search-duckduckgo/tree/HEAD/packages/dsh-web-search-duckduckgo-bundle) | Free DuckDuckGo search provider and web_search_ddg tool for the DeepSeek Harness web capability seam. | unverified |
+| dsh-whip-supervisor | 1 | [caseclose/dsh-whip-supervisor](https://github.com/caseclose/dsh-whip-supervisor) · [npm](https://www.npmjs.com/package/dsh-whip-supervisor) | Independent supervisor model plugin that nudges the main agent via agent.steer() when it keeps calling tools silently without writing user-visible text. | 0.3.0-rc.2 (2026-12-18) |
 | kid-coder | 1 | [baixiaoustc/dsh-kidlab](https://github.com/baixiaoustc/dsh-kidlab/tree/HEAD/plugins/kid-coder) · [npm](https://www.npmjs.com/package/@kidlab/dsh-kid-coder) | 给小朋友的编程学习启蒙插件：一个包 = 一张 「小教室·跑代码」卡片（真跑 Python/海龟画图）+ 五个模型工具（kid_run / kid_explain / kid_practice / kid_review / kid_steps），零第三方依赖、无构建步骤。 | 0.2.0-rc.2 (2026-10-17) |
 | kid-memory | 1 | [baixiaoustc/dsh-kidlab](https://github.com/baixiaoustc/dsh-kidlab/tree/HEAD/plugins/kid-memory) · [npm](https://www.npmjs.com/package/@kidlab/dsh-kid-memory) | 给小朋友的内存启蒙：一个包 = 一张 🦉「记忆小管家·电脑的工作台」卡片 + 四个模型工具（mem_now / mem_pressure / mem_workbench / mem_top），零第三方依赖、无构建步骤。 | 0.2.0-rc.2 (2026-10-17) |
 | kid-network | 1 | [baixiaoustc/dsh-kidlab](https://github.com/baixiaoustc/dsh-kidlab/tree/HEAD/plugins/kid-network) · [npm](https://www.npmjs.com/package/@kidlab/dsh-kid-network) | 给小朋友的网络启蒙：一个包 = 一张 🕊️「信鸽邮局」卡片 + 五个模型工具（net_my_identity / net_trace_trip / net_test_speed / net_who_is_home / net_dns），零第三方依赖、无构建步骤。 | 0.2.0-rc.2 (2026-10-17) |
