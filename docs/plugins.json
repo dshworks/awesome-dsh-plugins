@@ -852932,6 +852932,24 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "dsh-orch-mode",
+      "repo": "JfanLiu/dsh-orch-mode",
+      "path": "packages/dsh-orch-mode",
+      "npm": "dsh-orch-mode",
+      "description": "Orchestrator preset with read-only planner guard, up to 12 persistent executors, non-blocking inbox handoffs, team board/direct chat, and Freehand-style working-set context management.",
+      "category": "bundle",
+      "tags": [
+        "agents",
+        "memory"
+      ],
+      "official": false,
+      "added": "2026-12-18",
+      "lastVerified": "2026-12-18",
+      "verifiedAgainst": "0.3.0-rc.1",
+      "status": "verified",
+      "evidence": "packages/dsh-orch-mode/package.json#dsh.bundle"
     }
   ]
 }
