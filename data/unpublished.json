@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-18",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1626,
+  "count": 1633,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -167,10 +167,22 @@
       "since": "2026-11-08"
     },
     {
+      "repo": "ddtcorex/dsh-maestro-dashboard",
+      "npm": "@ddtcorex/dsh-maestro-dashboard",
+      "why": "no such package",
+      "since": "2026-12-18"
+    },
+    {
       "repo": "ddtcorex/dsh-maestro-devkit",
       "npm": "@ddtcorex/dsh-maestro-devkit",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-10-07"
+    },
+    {
+      "repo": "ddtcorex/dsh-maestro-diagram",
+      "npm": "@ddtcorex/dsh-maestro-diagram",
+      "why": "no such package",
+      "since": "2026-12-18"
     },
     {
       "repo": "ddtcorex/dsh-maestro-govard",
@@ -183,6 +195,24 @@
       "npm": "@ddtcorex/dsh-maestro-guard",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-10-07"
+    },
+    {
+      "repo": "ddtcorex/dsh-maestro-meta",
+      "npm": "@ddtcorex/dsh-maestro-meta",
+      "why": "no such package",
+      "since": "2026-12-18"
+    },
+    {
+      "repo": "ddtcorex/dsh-maestro-observe",
+      "npm": "@ddtcorex/dsh-maestro-observe",
+      "why": "no such package",
+      "since": "2026-12-18"
+    },
+    {
+      "repo": "ddtcorex/dsh-maestro-sync",
+      "npm": "@ddtcorex/dsh-maestro-sync",
+      "why": "no such package",
+      "since": "2026-12-18"
     },
     {
       "repo": "KanoNoUta/dsh-captain",
@@ -1216,6 +1246,12 @@
       "since": "2026-12-12"
     },
     {
+      "repo": "guicaiyue/dsh-leftpanel",
+      "npm": "@xirizhi/dsh-leftpanel",
+      "why": "published by guicaiyue/dsh-plugins",
+      "since": "2026-12-18"
+    },
+    {
       "repo": "xaxka/dsh-share",
       "npm": "@xixka/dsh-share",
       "why": "no such package",
@@ -1704,6 +1740,12 @@
       "since": "2026-11-20"
     },
     {
+      "repo": "guicaiyue/dsh-archify-projects",
+      "npm": "dsh-archify-projects",
+      "why": "published by guicaiyue/dsh-plugins",
+      "since": "2026-12-18"
+    },
+    {
       "repo": "kun111-web/dsh-youhua",
       "path": "dsh-archive-manager",
       "npm": "dsh-archive-manager-local",
@@ -1884,12 +1926,6 @@
       "npm": "dsh-balance-panel",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
-    },
-    {
-      "repo": "HOFO-GYG/dsh-balance-watch",
-      "npm": "dsh-balance-watch",
-      "why": "no such package",
-      "since": "2026-08-21"
     },
     {
       "repo": "Da-Mie/dsh-beacons",
@@ -2582,6 +2618,12 @@
       "since": "2026-09-29"
     },
     {
+      "repo": "guicaiyue/dsh-context-domains",
+      "npm": "dsh-context-domains",
+      "why": "published by guicaiyue/dsh-plugins",
+      "since": "2026-12-18"
+    },
+    {
       "repo": "yyfdfsyyf-source/dsh-context-fold",
       "npm": "dsh-context-fold",
       "why": "4 listed repos declare this name and the package states no repository",
@@ -3022,12 +3064,6 @@
     },
     {
       "repo": "sublatesublate-design/dsh-doctor-windows",
-      "npm": "dsh-doctor-windows",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-09-29"
-    },
-    {
-      "repo": "xianfanwindy/dsh-doctor-windows",
       "npm": "dsh-doctor-windows",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
@@ -3916,6 +3952,12 @@
       "npm": "dsh-hongguo",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-07"
+    },
+    {
+      "repo": "guicaiyue/dsh-horon",
+      "npm": "dsh-horon",
+      "why": "published by guicaiyue/dsh-plugins",
+      "since": "2026-12-18"
     },
     {
       "repo": "tianyaZTY/dsh-hot-plugin-host",
@@ -6735,58 +6777,58 @@
       "since": "2026-11-02"
     },
     {
-      "repo": "JoukoPuro/dsh-prompt-polish",
-      "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
-      "repo": "1321928757/dsh-prompt-polish",
-      "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
-      "repo": "gaowei-AFK/dsh-prompt-polish",
-      "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
       "repo": "LMQ00/dsh-prompt-polish",
       "npm": "dsh-prompt-polish",
       "why": "9 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
     },
     {
+      "repo": "JoukoPuro/dsh-prompt-polish",
+      "npm": "dsh-prompt-polish",
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
+    },
+    {
+      "repo": "1321928757/dsh-prompt-polish",
+      "npm": "dsh-prompt-polish",
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
+    },
+    {
+      "repo": "gaowei-AFK/dsh-prompt-polish",
+      "npm": "dsh-prompt-polish",
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
+    },
+    {
       "repo": "rangercd67/dsh-prompt-polish",
       "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
     },
     {
       "repo": "agostino-code/dsh-prompt-polish",
       "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
     },
     {
       "repo": "Lstalu/dsh-prompt-polish",
       "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
     },
     {
       "repo": "zhaosiw/dsh-prompt-polish",
       "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
     },
     {
       "repo": "chuilian/dsh-prompt-polish",
       "npm": "dsh-prompt-polish",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "8 listed repos declare this name and the package states no repository",
+      "since": "2026-12-18"
     },
     {
       "repo": "hj01857655/dsh-prompt-vcs",
