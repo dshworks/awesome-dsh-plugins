@@ -852928,6 +852928,23 @@
         "capabilities"
       ],
       "pushedAt": "2026-11-30"
+    },
+    {
+      "name": "dsh-antigravity-altairpaca",
+      "repo": "Altairpaca/dsh-antigravity-acp",
+      "description": "Antigravity ACP for DeepSeek Harness: native Team task collaboration, bidirectional subagents, and ACP activity in the DSH timeline.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-16",
+      "lastVerified": "2026-12-16",
+      "verifiedAgainst": "0.3.0-rc.3",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "npm": "@altairpaca/dsh-antigravity",
+      "tags": [
+        "agents",
+        "models"
+      ]
     }
   ]
 }
