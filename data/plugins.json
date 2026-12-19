@@ -779650,6 +779650,22 @@
       "pushedAt": "2026-12-17"
     },
     {
+      "name": "dsh-skill-delta",
+      "repo": "lishibin/dsh-skill-delta",
+      "description": "Compares the same text cases with a full SKILL.md and with one section omitted at a time, showing paired answers, changes in literal checks and a request budget preview.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-17",
+      "lastVerified": "2026-12-17",
+      "verifiedAgainst": "0.2.2-rc.5",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "tags": [
+        "devtools",
+        "observability"
+      ]
+    },
+    {
       "name": "dsh-advisor-mode-lishuang",
       "repo": "LISHUANGXI1412/dsh-advisor-mode",
       "description": "Advisor mode for DeepSeek Harness: an art-director model (MiniMax) reviews rendered frames, scores them, and hands back paste-ready rewrites, with a per-project brief, an iteration ledger…",
