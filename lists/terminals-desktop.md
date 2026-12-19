@@ -8,11 +8,11 @@ TUIs, desktop shells, headless runners.
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
-| deepseek-harness-desktop | 37941 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 为 DeepSeek Harness (DSH) 生态打造的现代化桌面端体验 | 0.1.0-rc.8 (2026-08-20) |
-| deepseek-harness-desktop-anywhere | 37941 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop/tree/HEAD/dsh-community-market) · [npm](https://www.npmjs.com/package/dsh-community-market) | DSH Desktop product workspace | 0.2.1-rc.5 (2026-11-03) |
-| dsh-desktop-anywhere | 37941 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop/tree/HEAD/dsh-plugin-desktop) | DSH Desktop product workspace | 0.2.0-rc.2 (2026-10-05) |
+| deepseek-harness-desktop | 37942 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | 为 DeepSeek Harness (DSH) 生态打造的现代化桌面端体验 | 0.1.0-rc.8 (2026-08-20) |
+| deepseek-harness-desktop-anywhere | 37942 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop/tree/HEAD/dsh-community-market) · [npm](https://www.npmjs.com/package/dsh-community-market) | DSH Desktop product workspace | 0.2.1-rc.5 (2026-11-03) |
+| dsh-desktop-anywhere | 37942 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop/tree/HEAD/dsh-plugin-desktop) | DSH Desktop product workspace | 0.2.0-rc.2 (2026-10-05) |
 | dsh-desktop | 20806 | [dataelement/dsh-desktop](https://github.com/dataelement/dsh-desktop) | A cross-platform desktop shell for DeepSeek Harness. | 0.1.1-rc.2 (2026-09-04) |
-| crossdesk | 14345 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk/tree/HEAD/apps/mcp/integrations/deepseek-harness) | Open CrossDesk remote desktop panels in DeepSeek Harness Desktop's sidebar | 0.2.2-rc.1 (2026-11-16) |
+| crossdesk | 14357 | [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk/tree/HEAD/apps/mcp/integrations/deepseek-harness) | Open CrossDesk remote desktop panels in DeepSeek Harness Desktop's sidebar | 0.2.2-rc.1 (2026-11-16) |
 | iPolloWork | 7427 | [Devin-AXIS/iPolloWork](https://github.com/Devin-AXIS/iPolloWork/tree/HEAD/integrations/desktop-host) | Private Node-mode host process for the Electron desktop application | 0.2.2-rc.1 (2026-11-16) |
 | deepseek-harness-desktop-hairyf | 3735 | [dsh-tauri/deepseek-harness-desktop](https://github.com/dsh-tauri/deepseek-harness-desktop) | Desktop application for DeepSeek Harness (dsh) — one-click local install and launch, no Node.js setup required. | 0.1.7-rc.2 (2026-09-29) |
 | dsh-workbuddy-connect | 1613 | [corrinehu/dsh-workbuddy-connect](https://github.com/corrinehu/dsh-workbuddy-connect) · [npm](https://www.npmjs.com/package/dsh-workbuddy-connect) | 将 WorkBuddy 桌面 App 包含的模型自动接入 DeepSeek Harness — bring WorkBuddy desktop app models into DeepSeek Harness with zero configuration. | 0.1.0-rc.8 (2026-08-20) |
