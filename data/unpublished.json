@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-19",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1636,
+  "count": 1637,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -382,6 +382,12 @@
       "npm": "@dong-victor/dsh-opencodego-usage",
       "why": "no such package",
       "since": "2026-12-18"
+    },
+    {
+      "repo": "dong-victor/dsh-better-sidebar-starter",
+      "npm": "@dong-victor/dsh-starter",
+      "why": "published by dong-victor/dsh-starter",
+      "since": "2026-12-19"
     },
     {
       "repo": "QinLuza/dsh-rollback-visual",
