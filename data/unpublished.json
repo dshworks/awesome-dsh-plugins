@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-18",
+  "checked": "2026-12-19",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1633,
+  "count": 1636,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -376,6 +376,12 @@
       "npm": "@detpecca/dsh-llm-wiki",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "dong-victor/dsh-opencodego-usage",
+      "npm": "@dong-victor/dsh-opencodego-usage",
+      "why": "no such package",
+      "since": "2026-12-18"
     },
     {
       "repo": "QinLuza/dsh-rollback-visual",
@@ -1602,6 +1608,12 @@
       "npm": "dsh-alibaba-mcp",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-12-05"
+    },
+    {
+      "repo": "cycocyco/alice-memory-llm",
+      "npm": "dsh-alice-memory-llm",
+      "why": "every version unpublished",
+      "since": "2026-12-18"
     },
     {
       "repo": "RealAlexandreAI/dsh-all-search",
@@ -8387,6 +8399,12 @@
       "npm": "dsh-subagent-admission",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "dong-victor/dsh-subagent-readonly",
+      "npm": "dsh-subagent-readonly",
+      "why": "every version unpublished",
+      "since": "2026-12-18"
     },
     {
       "repo": "shaoeric/dsh-suggest",
