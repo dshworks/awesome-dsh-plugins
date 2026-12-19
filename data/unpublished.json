@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-19",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1637,
+  "count": 1638,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -376,6 +376,12 @@
       "npm": "@detpecca/dsh-llm-wiki",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "dong-victor/dsh-better-sidebar-jupyter",
+      "npm": "@dong-victor/dsh-jupyter",
+      "why": "published by dong-victor/dsh-jupyter",
+      "since": "2026-12-19"
     },
     {
       "repo": "dong-victor/dsh-opencodego-usage",
