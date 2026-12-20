@@ -36,9 +36,14 @@ jobs:
     runs-on: ubuntu-latest
     # Search is 30 calls/min and the sweep pages every topic in full, so its
     # runtime grows with the ecosystem: 28 min on 2026-10-03, 31 on 10-05,
-    # with topic:dsh-plugin at 17.8k repos. Sized for that growth; past 75 it
-    # is stuck, not slow.
-    timeout-minutes: 75
+    # with topic:dsh-plugin at 17.8k repos. It outgrew 75: the discover step
+    # took 73 min on 12-05 (the last run to finish), and every scheduled run
+    # from 12-05 to 12-19 was cancelled at 75. On 12-19 the topic sweeps alone
+    # took 72 min, with topic:dsh-plugin at 40.8k repos and about 105k across
+    # all topics. 180 leaves room to grow and stays inside the 6-hour cron gap,
+    # so runs never overlap. Paging every topic in full is what grows;
+    # sweeping only recent `created:` slices between full sweeps would stop that.
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v7
         with:

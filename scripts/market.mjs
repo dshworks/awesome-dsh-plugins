@@ -125,6 +125,11 @@ const text = (v) => (typeof v === "string" && v.trim() !== "" ? v : undefined);
 // byte-identical; the generator gained optional `sortKeys` metrics (npm
 // downloads, GitHub stars), not ported, since an index without them is valid;
 // the validator now also accepts null metadata fields, so it is pinned at rc.5.
+// Re-read 2026-12-19 at dsh-v0.3.0-rc.4 (npm `latest`): the generator moved
+// only its package.json version string; the validator gained Git-hosted index
+// addresses (`./source`) and one rule, that an icon in a `git+` index must be
+// an absolute or inline URL, which an https index like this one never meets.
+// Pinned at 0.3.0-rc.4; it accepts this index unchanged.
 //
 // apps/plugin-market-generator/src/packages.ts:61-65
 function isBundle(manifest) {

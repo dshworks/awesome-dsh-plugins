@@ -244,7 +244,32 @@ const CONCURRENCY = 12;
 //     profile left the tree and stays listed, as schedule-bundle did.
 // Rows proven before today are not re-dated; rejections the rc.1 gate wrote
 // are re-decided.
-const DSH_VERSION = process.env.DSH_VERSION ?? "0.2.2-rc.5";
+//
+// 2026-12-19: stamped 0.3.0-rc.4 (npm `latest` and `next`, published
+// 2026-12-17T12:17Z, tag dsh-v0.3.0-rc.4 22a53e17f6). rc.5 is an ancestor;
+// 5,170 commits. Tag to tag:
+//   plugin-compatibility.ts and profile-plugins.ts: byte-identical
+//     (2e4ca5736a, 268d000f5a), so peerRefusal() stands as written.
+//   bundle-platform.ts: the error object keeps the platform list; the rule
+//     is unchanged, so platformRefusal() stands.
+//   compatibility-preflight.ts: an Include's file is resolved and parsed by
+//     shared helpers; same verdicts.
+//   profile.ts: the bundle path is unchanged. New: a profile that selected
+//     the retired @deepseek-ai/dsh-cua-bundle is migrated at load, and a row a
+//     bundle inserts resolves from that bundle's directory.
+//   plugin-manager: operations.ts and install-spec.ts byte-identical; index.ts
+//     changed listing, metadata and update approval, not a first install.
+//   client/modules still reads `dsh.client` and `exports["./client"]`; skill
+//     discovery moved into skill-filesystem/src/discover.ts with the same
+//     directory and flat-file lanes and the same frontmatter refusals.
+//   22 first-party patch layers added to DSH_FIRST_PARTY_PATCHES.
+// 0.3.0-rc.4 is past every `^0.2.x` and `<0.3.0-0` range. Measured on the
+// cited package.json of all 44,890 listed rows at HEAD: rc.4 refuses 3,507
+// that rc.5 admitted (2,113 on engines.dsh, 1,394 on peers) and admits 1,448
+// that rc.5 refused. A range written `<0.3.0` still admits 0.3.0-rc.4 under
+// includePrerelease, as dsh's gate reads it. Rows proven before today are not
+// re-dated; rejections the rc.5 gate wrote are re-decided.
+const DSH_VERSION = process.env.DSH_VERSION ?? "0.3.0-rc.4";
 if (!semver.valid(DSH_VERSION)) throw new Error(`DSH_VERSION ${JSON.stringify(DSH_VERSION)} is not a semantic version`);
 
 const read = (rel) => JSON.parse(readFileSync(join(ROOT, rel), "utf8"));
@@ -358,12 +383,17 @@ const SKIP_PATH = /(^|\/)(node_modules|dist|build|out|vendor|\.git|coverage|fixt
 // dsh's own patch layers, read off the dsh-v0.2.0-rc.2 tree (test fixtures
 // left out; SKIP_PATH drops those already), plus the nine that
 // dsh-v0.2.1-rc.2 added (2026-10-19), the four dsh-v0.2.2-rc.1 added
-// (cua, forge, liveshare, personalized-recommendations; 2026-11-07) and the one
-// dsh-v0.2.2-rc.5 added (deepseek-chat-import; 2026-12-07). The two
+// (cua, forge, liveshare, personalized-recommendations; 2026-11-07), the one
+// dsh-v0.2.2-rc.5 added (deepseek-chat-import; 2026-12-07) and the 22 that
+// appear in any tag from dsh-v0.2.3-alpha.1 to dsh-v0.3.0-rc.4 (2026-12-19:
+// the connectors, desktop-host, sdk-preset, cua-mcp at both of its homes, and
+// eleven experimental layers). The two
 // under packages/preset/agent-preset/skills/.../templates/ are templates for
 // authors to copy, like the fixtures, and stay out. schedule-bundle is gone from 0.2.1 and
 // stays listed: forks of the older tree still carry it, as they carry
-// agent-team-profile, gone from 0.2.2-rc.2. `vendoredFrom` taught the
+// agent-team-profile, gone from 0.2.2-rc.2, and cua-bundle, deepseek-chat-import,
+// personalized-recommendations, client-ui-environment and client-ui-rewind,
+// all gone by 0.3.0-rc.4. `vendoredFrom` taught the
 // package.json lane that a copy of dsh's file is dsh's proof, not the
 // copier's. The deep lanes never learned it: a fork of dsh carries
 // `packages/bundle/base/cordis.patch.yml`, the patch lane took the first patch
@@ -379,30 +409,52 @@ const DSH_TOP_DIRS = [".agents", ".claude", ".github", "apps", "benchmarks", "do
   "packages", "patches", "python", "scripts", "snapshots", "vendor", "website"];
 const DSH_FIRST_PARTY_PATCHES = [
   "apps/cli/src/sdk-source.cordis.patch.yml",
+  "apps/desktop-host/cordis.patch.yml",
   "packages/bundle/acp-app/cordis.patch.yml",
   "packages/bundle/base/cordis.patch.yml",
   "packages/bundle/headless/cordis.patch.yml",
   "packages/bundle/sdk-app/cordis.patch.yml",
   "packages/bundle/sdk-minimal/cordis.patch.yml",
+  "packages/bundle/sdk-preset/cordis.patch.yml",
+  "packages/bundle/sdk-preset/presets/cordis.patch.yml",
   "packages/bundle/web-app/cordis.patch.yml",
   "packages/bundle/web-app/presets/cordis.patch.yml",
+  "packages/computer-use/cua-mcp/cordis.patch.yml",
+  "packages/connector/dingtalk/cordis.patch.yml",
+  "packages/connector/feishu/cordis.patch.yml",
+  "packages/connector/linear/cordis.patch.yml",
+  "packages/connector/notion/cordis.patch.yml",
+  "packages/connector/tencent-docs/cordis.patch.yml",
+  "packages/connector/tencent-meeting/cordis.patch.yml",
+  "packages/connector/wecom/cordis.patch.yml",
   "packages/experimental/agent-team-profile/cordis.patch.yml",
   "packages/experimental/auto-review/cordis.patch.yml",
   "packages/experimental/badge-skill-bundle/cordis.patch.yml",
+  "packages/experimental/client-ui-connectors/cordis.patch.yml",
+  "packages/experimental/client-ui-environment/cordis.patch.yml",
+  "packages/experimental/client-ui-exec-host/cordis.patch.yml",
+  "packages/experimental/client-ui-rewind/cordis.patch.yml",
+  "packages/experimental/client-ui-sidechat/cordis.patch.yml",
   "packages/experimental/cot-translation-bundle/cordis.patch.yml",
   "packages/experimental/cua-bundle/cordis.patch.yml",
+  "packages/experimental/cua-mcp/cordis.patch.yml",
   "packages/experimental/deepseek-chat-import/cordis.patch.yml",
   "packages/experimental/forge-bundle/cordis.patch.yml",
+  "packages/experimental/im-bundle/cordis.patch.yml",
   "packages/experimental/inspector/cordis.patch.yml",
   "packages/experimental/inspector-profile/cordis.patch.yml",
   "packages/experimental/liveshare/cordis.patch.yml",
+  "packages/experimental/office-frame-forwarding-bundle/cordis.patch.yml",
   "packages/experimental/personalized-recommendations/cordis.patch.yml",
   "packages/experimental/plugin-market-bundle/cordis.patch.yml",
   "packages/experimental/ralph-bundle/cordis.patch.yml",
+  "packages/experimental/read-aloud-bundle/cordis.patch.yml",
   "packages/experimental/schedule-bundle/cordis.patch.yml",
+  "packages/experimental/session-auto-resume/cordis.patch.yml",
   "packages/experimental/session-search/cordis.patch.yml",
   "packages/experimental/session-titles-bundle/cordis.patch.yml",
   "packages/experimental/terminal-bundle/cordis.patch.yml",
+  "packages/experimental/timeline/cordis.patch.yml",
   "packages/experimental/tool-worktree/cordis.patch.yml",
   "packages/experimental/voice-input-bundle/cordis.patch.yml",
   "packages/subagent/subagent-claude-code/cordis.patch.yml",
