@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-20",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1674,
+  "count": 1675,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1616,12 +1616,6 @@
       "since": "2026-12-05"
     },
     {
-      "repo": "cycocyco/alice-memory-llm",
-      "npm": "dsh-alice-memory-llm",
-      "why": "every version unpublished",
-      "since": "2026-12-18"
-    },
-    {
       "repo": "RealAlexandreAI/dsh-all-search",
       "npm": "dsh-all-search",
       "why": "published by retiredphysicist/dsh-plugins",
@@ -2174,6 +2168,12 @@
       "npm": "dsh-channel-wechat",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "AlpFallen/dsh-charlotte",
+      "npm": "dsh-charlotte",
+      "why": "every version unpublished",
+      "since": "2026-12-20"
     },
     {
       "repo": "iqingyoung/search2chart-mcp",
@@ -6271,6 +6271,13 @@
       "npm": "dsh-plugin-installer",
       "why": "6 listed repos declare this name and the package states no repository",
       "since": "2026-11-02"
+    },
+    {
+      "repo": "42ans/Ipsenav-browser",
+      "path": "plugins/dsh-plugin-ipsenav-browser",
+      "npm": "dsh-plugin-ipsenav-browser",
+      "why": "published by 42ans/dsh-plugin-ipsenav-browser",
+      "since": "2026-12-20"
     },
     {
       "repo": "jwilson411/dsh-plugin-kit",
