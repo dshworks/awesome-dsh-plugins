@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -465312,21 +465312,22 @@
     {
       "name": "dsh-client-ui-session-cost",
       "repo": "iskrantxusa/dsh-client-ui-session-cost",
-      "description": "Estimated session cost pill for the DeepSeek Harness composer dock",
+      "description": "Shows a session cost pill (cost bottom) in the DeepSeek Harness composer dock, priced with DeepSeek list rates (peak/off-peak, cache hit/miss).",
       "category": "plugin",
       "official": false,
       "added": "2026-11-02",
-      "lastVerified": "2026-11-02",
-      "verifiedAgainst": "0.2.1-rc.5",
+      "lastVerified": "2026-12-20",
+      "verifiedAgainst": "0.2.2-rc.1",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "stars": 0,
       "starsUpdated": "2026-12-19",
       "tags": [
         "usage",
-        "memory"
+        "ui"
       ],
-      "pushedAt": "2026-10-31"
+      "pushedAt": "2026-10-31",
+      "npm": "dsh-client-ui-session-cost"
     },
     {
       "name": "betterDSH-issunmih",
@@ -926813,6 +926814,21 @@
         "capabilities"
       ],
       "pushedAt": "2026-12-19"
+    },
+    {
+      "name": "dsh-client-ui-plan-shortcut",
+      "repo": "iskrantxusa/dsh-client-ui-plan-shortcut",
+      "npm": "dsh-client-ui-plan-shortcut",
+      "description": "Ctrl+Shift+T toggles DeepSeek Harness plan mode; the shortcut is editable in Keyboard shortcuts.",
+      "category": "plugin",
+      "tags": [
+        "ui"
+      ],
+      "added": "2026-12-20",
+      "lastVerified": "2026-12-20",
+      "verifiedAgainst": "0.2.2-rc.1",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle"
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 Panels, composer upgrades, navigation, layout, mobile.
 
-4010 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+4011 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -2107,6 +2107,7 @@ Panels, composer upgrades, navigation, layout, mobile.
 | dsh-client-ui-mobile-marycomp | 0 | [MARYCOMPLEX/dsh-client-ui-mobile](https://github.com/MARYCOMPLEX/dsh-client-ui-mobile) | Mobile adaptation for the DeepSeek Harness Web GUI: phone layout, overlay sidebar drawer, bottom navigation and a manual Desktop/Mobile switch. | 0.2.1-rc.5 (2026-11-02) |
 | dsh-client-ui-mobile-mono | 0 | [MIOYULIN/dsh-client-ui-mobile-mono](https://github.com/MIOYULIN/dsh-client-ui-mobile-mono/tree/HEAD/ui-v2) | DSH Web mobile drawer layout + monochrome theme (ui-v2: bottom-tab settings, prefs card, hash-agnostic drawers, session-log adaptation) | 0.1.0-rc.8 (2026-08-20) |
 | dsh-client-ui-paopaocat | 0 | [zmm863-commits/dsh-client-ui-paopaocat](https://github.com/zmm863-commits/dsh-client-ui-paopaocat) · [npm](https://www.npmjs.com/package/dsh-client-ui-paopaocat) | 泡泡猫玻璃主题 — 基于 Seaglass 架构的可爱蓝白 glassmorphism 主题，含淡雅/蓝色双风格切换，猫爪印、小鱼、泡泡装饰 | 0.1.7-rc.2 (2026-09-29) |
+| dsh-client-ui-plan-shortcut | - | [iskrantxusa/dsh-client-ui-plan-shortcut](https://github.com/iskrantxusa/dsh-client-ui-plan-shortcut) · [npm](https://www.npmjs.com/package/dsh-client-ui-plan-shortcut) | Ctrl+Shift+T toggles DeepSeek Harness plan mode; the shortcut is editable in Keyboard shortcuts. | 0.2.2-rc.1 (2026-12-20) |
 | dsh-client-ui-polish | 0 | [ReachForStar/dsh-client-ui-polish](https://github.com/ReachForStar/dsh-client-ui-polish) | Standalone web GUI polish plugin for DeepSeek Harness: whole-app background image, session stats float with cost, and a floating file-mutation diff panel | 0.1.7-rc.2 (2026-09-29) |
 | dsh-client-ui-recipes | 0 | [Moolmool114/dsh-client-ui-recipes](https://github.com/Moolmool114/dsh-client-ui-recipes) | Interface Recipes: user-defined chat-surface display schemes (timeline, result panel, process groups, catalog, dimming) as a switchable settings plugin. | 0.1.7-rc.2 (2026-09-29) |
 | dsh-client-ui-session-panel | 0 | [AAAAaron/dsh-client-ui-session-panel](https://github.com/AAAAaron/dsh-client-ui-session-panel) | DSH Web GUI 会话总览面板：按工作区分组列出全部会话，可折叠、可隐藏，点击即切换会话；另有「已归档」页签，浏览并恢复宿主归档与脚本物理归档的会话。 | 0.3.0-rc.4 (2026-12-19) |
