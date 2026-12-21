@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -926833,6 +926833,22 @@
         "capabilities"
       ],
       "pushedAt": "2026-12-20"
+    },
+    {
+      "name": "dsh-chat-sounds",
+      "repo": "fedorka812/dsh-chat-sounds",
+      "description": "Synthesized chimes for chat attention, completion, errors, start and stop; sidebar row markers, a collapsed-sidebar status lamp, and per-event sound settings with volume.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-21",
+      "lastVerified": "2026-12-21",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "tags": [
+        "notifications",
+        "ui"
+      ]
     }
   ]
 }
