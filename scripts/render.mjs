@@ -38,7 +38,7 @@ const SITE = cfg.site ?? `https://${cfg.org}.github.io`;
 const GALLERY = `${SITE}/${cfg.repo}/`;
 
 const CATEGORIES = [
-  ["bundle", "Bundles", "npm packages with a `dsh.bundle` manifest: composition layers a profile boots from."],
+  ["bundle", "Bundles", "dsh's own profile layers, the ones its profiles boot from. Anyone else's package with a `dsh.bundle` manifest is a plugin and is listed under its area above."],
   ["skill", "Skills", "Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no nested discovery, kebab-case names only)."],
   ["theme", "Themes", `UI skins. The dedicated registry is [awesome-dsh-themes](https://github.com/${cfg.org}/awesome-dsh-themes); only themes that also ship plugin machinery live here.`],
   ["tool", "Tools", "Developer tooling around dsh."],
