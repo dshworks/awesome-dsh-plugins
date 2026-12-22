@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1682,
+  "count": 1692,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -813,6 +813,42 @@
       "npm": "@liangjiehappy/dsh-ops",
       "why": "published by moldkey/dsh-ops-workbench",
       "since": "2026-12-05"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-ledger",
+      "npm": "@lingda-ai/dsh-plugin-ledger",
+      "why": "published by lingdawork/dsh-plugin-ledger",
+      "since": "2026-12-22"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-quota",
+      "npm": "@lingda-ai/dsh-plugin-quota",
+      "why": "published by lingdawork/dsh-plugin-quota",
+      "since": "2026-12-22"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-replay",
+      "npm": "@lingda-ai/dsh-plugin-replay",
+      "why": "published by lingdawork/dsh-plugin-replay",
+      "since": "2026-12-22"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-skyport",
+      "npm": "@lingda-ai/dsh-plugin-skyport",
+      "why": "published by lingdawork/dsh-plugin-skyport",
+      "since": "2026-12-22"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-skyport-kit",
+      "npm": "@lingda-ai/dsh-plugin-skyport-kit",
+      "why": "published by lingdawork/dsh-plugin-skyport-kit",
+      "since": "2026-12-22"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-vault",
+      "npm": "@lingda-ai/dsh-plugin-vault",
+      "why": "published by lingdawork/dsh-plugin-vault",
+      "since": "2026-12-22"
     },
     {
       "repo": "linshule/dsh-balance",
@@ -2265,6 +2301,12 @@
       "npm": "dsh-citeguard",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "PerryLink/dsh-claim-check",
+      "npm": "dsh-claim-verify",
+      "why": "published by perrylink/dsh-claim-verify",
+      "since": "2026-12-22"
     },
     {
       "repo": "elevenmoon999/dsh-clash-proxy",
@@ -6267,6 +6309,12 @@
       "since": "2026-11-07"
     },
     {
+      "repo": "lingda-ai/dsh-plugin-hublink",
+      "npm": "dsh-plugin-hublink",
+      "why": "published by lingdawork/dsh-plugin-hublink",
+      "since": "2026-12-22"
+    },
+    {
       "repo": "kun2-5code/dsh-plugin-installer",
       "npm": "dsh-plugin-installer",
       "why": "6 listed repos declare this name and the package states no repository",
@@ -6559,6 +6607,12 @@
       "npm": "dsh-plugin-token-usage",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "lingda-ai/dsh-plugin-tower",
+      "npm": "dsh-plugin-tower",
+      "why": "published by lingdawork/dsh-plugin-tower",
+      "since": "2026-12-22"
     },
     {
       "repo": "jcy0chenyuan0/dsh-plugin-translate",
@@ -8863,6 +8917,12 @@
       "npm": "dsh-terminal",
       "why": "published by giiiiiithub/terminal",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "PerryLink/dsh-test-kit",
+      "npm": "dsh-test-harness",
+      "why": "published by perrylink/dsh-test-harness",
+      "since": "2026-12-22"
     },
     {
       "repo": "liulei237136/dsh-test-plugin",
