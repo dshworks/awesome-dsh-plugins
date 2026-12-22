@@ -1131,8 +1131,11 @@ function tagsFor(text) {
 // than absorbing them. The repo name has to say what the thing is: a launcher
 // and a balance HUD both embed the web UI and both ship `--dsw-*` CSS.
 const THEME_WORDS = /\b(theme|skin|colou?r.?scheme|palette|dark.?mode|light.?mode|wallpaper|background)\b|主题|皮肤|配色|壁纸|背景|换肤/i;
+// "Background" is also where jobs run. Two of the 138 repos routed on
+// 2026-12-22 compact context or show jobs there, and neither registry had them.
+const BACKGROUND_WORK = /\bbackground\s+(jobs?|tasks?|agents?|process(es)?|commands?|sessions?|(context\s+)?compaction)\b/gi;
 const isTheme = (repo, description) =>
-  THEME_WORDS.test(description ?? "") && /theme|skin|配色|主题|皮肤|wallpaper|壁纸|background|-bg\b|_bg\b/i.test(repo.split("/")[1]);
+  THEME_WORDS.test((description ?? "").replace(BACKGROUND_WORK, "")) && /theme|skin|配色|主题|皮肤|wallpaper|壁纸|background|-bg\b|_bg\b/i.test(repo.split("/")[1]);
 
 function nameFor(repo, taken) {
   const [owner, base] = repo.split("/");

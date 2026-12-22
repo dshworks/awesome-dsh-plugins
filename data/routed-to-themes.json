@@ -1,7 +1,7 @@
 {
   "_comment": "Repos this registry decided belong to dshworks/awesome-dsh-themes, not here. Written by scripts/triage.mjs; read by the sibling repo's discover step as a source. A row stays after the sibling admits it -- this file records the routing decision, not the sibling's queue.",
-  "updated": "2026-12-19",
-  "count": 531,
+  "updated": "2026-12-22",
+  "count": 532,
   "repos": [
     {
       "repo": "0xmrxp/dsh-skin-swiss-typographic",
@@ -158,6 +158,13 @@
       "description": "Deep-Sea Jellyfish theme for the Deepseek Harness Web UI: a bioluminescent abyss palette plus an illustration as the shell backdrop.",
       "stars": 0,
       "routed": "2026-10-17",
+      "note": "looks like a theme; belongs in awesome-dsh-themes"
+    },
+    {
+      "repo": "Alan839618/dsh-depth-wallpaper",
+      "description": "景深壁纸 2.4：DSH 插件，把真人照片或二次元插画拆成真正透明的 RGBA 人物层 + 生成式重建的清晰背景层；二次元自动补全衣带、纱摆、花饰、流苏等服饰饰品；本地离线运行；最近生成支持排序、加载更多与删除。",
+      "stars": 1,
+      "routed": "2026-12-22",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -525,6 +532,13 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "ccncana/dsh-effort-gpt-skin",
+      "description": "Compatible with Claude Code-style DSH skins: GPT-style flashy reasoning-effort slider skin with GPT, Aurora and Nebula looks.",
+      "stars": 0,
+      "routed": "2026-12-22",
+      "note": "looks like a theme; belongs in awesome-dsh-themes"
+    },
+    {
       "repo": "cfour-hi/dsh-plugin-skinx",
       "description": "Turn any image into a DeepSeek Harness theme: palette-derived tokens plus an optional wallpaper.",
       "stars": 0,
@@ -570,13 +584,6 @@
       "description": "方程星海 Equation Sea — DSH Web GUI 透明主题皮肤：黑洞吸积盘 + 公式星流，暗色黑玻璃 / 亮色羊皮卷",
       "stars": 0,
       "routed": "2026-11-03",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "chenlonghui1234/dsh-background-progress",
-      "description": "Live task and background job progress strips for DeepSeek Harness",
-      "stars": 1,
-      "routed": "2026-12-19",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -659,6 +666,13 @@
       "description": "DSH iOS 风格外观插件：浅/深/自动切换、强调色板、夜间护眼、字体排版、本地背景图",
       "stars": 0,
       "routed": "2026-11-16",
+      "note": "looks like a theme; belongs in awesome-dsh-themes"
+    },
+    {
+      "repo": "cnkids/dsh-deepseek-bg",
+      "description": "DeepSeek Harness 官网风格皮肤：极光/粒子鲸鱼背景 + 玻璃拟态，深色与浅色双主题",
+      "stars": 0,
+      "routed": "2026-12-22",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -2023,6 +2037,12 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
+      "repo": "Meru-tea/dsh-prism-whale-skin",
+      "stars": 0,
+      "routed": "2026-12-22",
+      "note": "looks like a theme; belongs in awesome-dsh-themes"
+    },
+    {
       "repo": "MiaoxueX/dsh-sakura-theme",
       "description": "DeepSeek Harness (DSH) 樱花主题插件：粉樱配色 + 飘落花瓣 + 角落樱花水印，桌面端/Web 端均生效，DSH 更新不丢失。",
       "stars": 0,
@@ -2327,13 +2347,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "QXingYShu/dsh-mcskin-studio",
-      "description": "DeepSeek Harness 插件：AI 绘制并审查 Minecraft 皮肤 —— 面板 + lint 质量评分 + 多视角多姿态渲染",
-      "stars": 0,
-      "routed": "2026-10-05",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "RadahnsHorse/dsh-p5-theme",
       "description": "P5 主题插件 · DeepSeek Harness 桌面 Web 界面",
       "stars": 1,
@@ -2555,6 +2568,13 @@
       "description": "Live wallpaper + liquid-glass background for DeepSeek Harness: native desktop capture, 0.8-grade water shader, contrast-driven adaptive ink, frost-density and tint controls, hardware-adaptive profiles",
       "stars": 1,
       "routed": "2026-12-08",
+      "note": "looks like a theme; belongs in awesome-dsh-themes"
+    },
+    {
+      "repo": "shuyanshengshao/dsh-wallpaper-motion-studio",
+      "description": "Background motion studio for DeepSeek Harness - live camera framing, breeze and breathing controls for looping chat wallpapers.",
+      "stars": 0,
+      "routed": "2026-12-22",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
@@ -3074,13 +3094,6 @@
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {
-      "repo": "Wuqiu-Ying/dsh-wtskin-project",
-      "description": "面向 DeepSeek Harness 的《战争雷霆》自定义涂装插件：四边形拾取器、声明式图层、支持 4K DDS 纹理与.blk 文件导出。本项目由DeepSeek在DSH上完成。War Thunder user-skin studio for DSH: quad picker, declarative layers, 4K DDS + .blk export.",
-      "stars": 0,
-      "routed": "2026-11-02",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
       "repo": "xenwithcode/xen-theme",
       "description": "XEN THEME: tema pastel azul grisáceo para DeepSeek Harness con paleta ANSI, modo claro/oscuro y alto contraste.",
       "stars": 0,
@@ -3231,13 +3244,6 @@
       "description": "一个 DeepSeek Harness 桌面版插件，把 Codex-Skins 那套\"壁纸 + 半透明面板\"的主题系统搬到 Harness 上，并提供三件事： 主题管理界面：设置 →「主题皮肤」里的主题库、当前主题、壁纸可见度、删除、导出。 导入 Codex 主题：扫描本机 `CodexDreamSkin\\themes`，或导入任意主题文件夹 / 分发 ZIP。 AI 主题设计：用一句话（可配一张",
       "stars": 0,
       "routed": "2026-11-02",
-      "note": "looks like a theme; belongs in awesome-dsh-themes"
-    },
-    {
-      "repo": "yang987654/dsh-wallpaper-curator",
-      "description": "Windows wallpaper rotation manager for DeepSeek Harness with local photo preparation, AI-assisted recommendations and reversible 30-minute desktop trials.",
-      "stars": 0,
-      "routed": "2026-12-19",
       "note": "looks like a theme; belongs in awesome-dsh-themes"
     },
     {

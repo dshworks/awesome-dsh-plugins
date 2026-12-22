@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "rejected": [
     {
       "repo": "0-atom/dsh-session-delete-plus",
@@ -596,8 +596,8 @@
     {
       "repo": "2239058652/dsh-codearts-connect",
       "reason": "a copy: its description is elegant01/dsh-codearts's word for word, and the install path proves that plugin, not this repo",
-      "date": "2026-11-02",
-      "recheckAfter": "2026-11-23"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "2239058652/dsh-meoo-connect",
@@ -724,6 +724,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "3133269645/dsh-vault",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh-tools\":\"^0.2.0-rc.1\",\"@deepseek-ai/dsh-credentials\":\"^0.2.0-rc.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "314857493/dsh-desktop",
@@ -868,6 +874,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "4zhmv6zvj2-afk/essay-writer",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "500234xx/dsh-audit-plugin",
@@ -1737,6 +1749,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "agntn/sessions",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Ahaway1st/dsh-browser-control",
@@ -2834,6 +2852,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "anrror/dsh-client-shell",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Anson2251/dsh-thin-desktop",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no SKILL.md",
       "date": "2026-08-15",
@@ -2868,6 +2892,12 @@
       "reason": "dsh 0.3.0-rc.4 refuses to install it: packages/scenario-source-brief/package.json {\"engines.dsh\":\"0.2.1-rc.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "anuidy/agent-loopguard",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: packages/loopguard/package.json {\"engines.dsh\":\"0.2.1-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Anuii/dsh-lan-deploy",
@@ -3650,6 +3680,12 @@
       "recheckAfter": "2026-10-21"
     },
     {
+      "repo": "Austrust/dsh-performance",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.3.0-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Authula/authula",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -4315,12 +4351,6 @@
       "recheckAfter": "2026-12-29"
     },
     {
-      "repo": "bigbrain-work/shiliu-ai",
-      "reason": "dsh 0.3.0-rc.4 refuses to install it: npm/dsh-plugin-shiliu-ai/package.json {\"engines.dsh\":\">=0.2.2-rc.1 <=0.2.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-12-19",
-      "recheckAfter": "2027-01-09"
-    },
-    {
       "repo": "bigcoder84/dsh-anycli",
       "reason": "a copy: its description is zhukunpenglinyutong/dsh-ccgui's word for word, and the install path proves that plugin, not this repo",
       "date": "2026-12-08",
@@ -4465,6 +4495,18 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "binkljinokef/dsh-purge",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "binkljinokef/rea",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "BinLe1988/polybot",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -4495,6 +4537,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "biomklfasery/dsh-unrestricted",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "BiQing-hc/dsh-pet-brain",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -4505,6 +4553,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "birdLark/OpenDataHarness",
+      "reason": "empty repo: no package.json, no README, no SKILL.md",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "BISTU-guheihei/DSH-SessionManager",
@@ -4759,6 +4813,12 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "bot-for-imitoy/ds-harness-remote-lite",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "bottledkzk/dsh-search-router",
       "reason": "repo gone (404) at triage time",
       "date": "2026-11-03",
@@ -4974,6 +5034,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "bugaosuninishuone/dsh-connect-codex",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.1-rc.2 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Bugjumpawa/dsh-pad-webview",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -5020,6 +5086,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "BullModel/bullmodel-mcp",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "bumocc/codesw",
@@ -5286,6 +5358,12 @@
       "recheckAfter": "2026-11-24"
     },
     {
+      "repo": "caolvchong218/dsh-math-proof-tree",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh-agent\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-agent-presets\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-attachment\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-locale\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-runtime\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-ui-attachment\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-ui-conversation\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-ui-primitives\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-ui-settings\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-ui-slots\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-client-web-react\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-home-paths\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-host-webserver\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-llm\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-permission-presets\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-sandbox-policy\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-session\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-session-query\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-settings\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-system-prompt\":\"^0.1.0-rc.6\",\"@deepseek-ai/dsh-workspace\":\"^0.1.0-rc.6\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "CaoQiNeng/dsh-deepseek-balance",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -5302,6 +5380,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "caprimoon/dsh-nextline",
+      "reason": "a copy: its description is mantonlove/dsh-saynext's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "CaptainBetter/STM32Helper",
@@ -5358,6 +5442,12 @@
       "recheckAfter": "2026-11-09"
     },
     {
+      "repo": "CarryChang/dsh-evoInf-evoInfer",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "caseSHY/gamevault-erp",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
@@ -5398,6 +5488,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "catex-lab/opc-agent",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "catsenior507/model-theory-video",
@@ -5662,6 +5758,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "changyicy/qianmian-dsh",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Chans-gh/Weixin-Channel-Download",
@@ -6612,6 +6714,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "cmy-A-code/dsh-effort-slider",
+      "reason": "a copy: its description is Samlingthinker/dsh-effort-slider's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "cmyfqwq/webauthn-for-webview-shells",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-11-16",
@@ -7078,6 +7186,12 @@
       "recheckAfter": "2026-11-24"
     },
     {
+      "repo": "crazyjack44/qq2008-chat-ui",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "crazyma99/dsh-notifier",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -7342,6 +7456,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "cv588888888888888888888ju/dsh-web-mcp",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "CVEO/dsh-containers",
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
@@ -7382,6 +7502,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "CX7799SR/portfolio",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "cxczy/dsh-todoapp",
@@ -7472,6 +7598,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "Cyrene-xl/dsh-go-super-cards",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.1-rc.2 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Cyrene-xl/dsh-super-cards",
@@ -7594,6 +7726,12 @@
       "recheckAfter": "2026-11-24"
     },
     {
+      "repo": "d9911/ai-interface",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Da0Mine/dsh-talk-map",
       "reason": "a copy: its description is Tasihi89/dsh-talk-map's word for word, and the install path proves that plugin, not this repo",
       "date": "2026-12-08",
@@ -7628,6 +7766,12 @@
       "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh-agent\":\"^0.1.5-rc.1\",\"@deepseek-ai/dsh-client-ui-settings\":\"^0.1.2-rc.1\",\"@deepseek-ai/dsh-credentials\":\"^0.1.5-rc.1\",\"@deepseek-ai/dsh-llm\":\"^0.1.5-rc.1\",\"@deepseek-ai/dsh-session\":\"^0.1.5-rc.1\",\"@deepseek-ai/dsh-tools\":\"^0.1.5-rc.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "dackLL/DSH-HarmonyOS",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "DaFeiYu-boop/dsh-termux",
@@ -8176,6 +8320,18 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "dengxiangtian114-cloud/dsh-ohos",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "dengxuantian/deepseek-harness-book",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "DeniseFlores24448/dsh-normify",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-18",
@@ -8230,6 +8386,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "detongz/llm-gateway-429-bench",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "detpecca/DSH-Wiki",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -8282,6 +8444,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "devttl/dsh-image-gen",
+      "reason": "a copy: its description is fl0-0wer/dsh-image-gen-fl0wer's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "DexForce/EmbodiChain",
@@ -8462,6 +8630,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "disoto78/deepseek-cli",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Divya22dwivedi/Truthlens-Extension",
@@ -8812,6 +8986,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "dream-num/officelab",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: apps/agent/package.json peerDependencies {\"@deepseek-ai/dsh-host-webserver\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-session\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-session-persistence\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-settings\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-storage-domain\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-workspace\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-cmdline\":\"0.1.5-rc.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "dream-num/univer-workspace",
       "reason": "dsh 0.3.0-rc.4 refuses to install it: apps/agent/package.json peerDependencies {\"@deepseek-ai/dsh-host-webserver\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-session\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-session-persistence\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-settings\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-storage-domain\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-workspace\":\"0.1.5-rc.1\",\"@deepseek-ai/dsh-cmdline\":\"0.1.5-rc.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
@@ -8992,6 +9172,12 @@
       "recheckAfter": "2026-11-24"
     },
     {
+      "repo": "dsh-hub-managers/dsh-hub",
+      "reason": "repo gone (404) at triage time",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "dsh-io/dsh-arm64",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -9020,6 +9206,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "dsh-plugin-evaluation/dsh-plugin-evaluation-platform",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "dsh-plugin-evaluation/dsh-plugin-evaluation-portable-runner",
@@ -11349,6 +11541,12 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "dushaobindoudou/dsh-secrets",
+      "reason": "repo gone (404) at triage time",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "dushaobindoudou/dsh-semantic",
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-19",
@@ -12212,6 +12410,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "eeeee54/wechat-dsh-bridge",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "eerrtty2-bili/dsh-plugin",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -12901,6 +13105,12 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "ExtraHighEffort-Labs/deepseek-harness-acp",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "eyru/dsh-mobile-android",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -13285,6 +13495,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "feiyuwsg/dsh-shiguang-catalog",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "felinx/ai-agent-session-hub",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -13326,6 +13542,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "Fengur/dsh-sweep",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "fengyang86/visual-studio-csharp-dev-workflow",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-09-29",
@@ -13348,6 +13570,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "Fernweh2026/soup-manifest",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh-skill\":\">=0.1.0-rc.1 <0.2.0 || >=0.2.0-rc.1 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "FerrariLewis/ds-nova",
@@ -13932,6 +14160,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "Frosst43/SynapSyS-MemorY",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Frost-rA9/dsh-plugins",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-05",
@@ -14220,6 +14454,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "GaryChangCN/kitedock",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "GaryLi24/agent-teams-workbench",
       "reason": "dsh 0.3.0-rc.4 refuses to install it: plugins/dsh-agent-teams/package.json {\"engines.dsh\":\"0.2.3-alpha.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
@@ -14506,6 +14746,12 @@
       "reason": "dsh 0.3.0-rc.4 refuses to install it: packages/base64-codec/package.json peerDependencies {\"@deepseek-ai/dsh-tools\":\"0.2.0-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "ghoulllzZ/revocable-personal-agent",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Ghpt6/dsh-system-prompt",
@@ -14982,6 +15228,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-19",
       "recheckAfter": "2026-11-09"
+    },
+    {
+      "repo": "grenouille-tony/learn-dsh",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "GretaTruong74/dsh-noema",
@@ -15498,6 +15750,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "hackerxun/dsh-five-star-red-skin",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.2-rc.1 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "HackSing/deepseek-harness-blue-book",
@@ -16231,12 +16489,6 @@
       "recheckAfter": "2026-09-05"
     },
     {
-      "repo": "hermes-labs-ai/lintlang",
-      "reason": "dsh 0.3.0-rc.4 refuses to install it: integrations/deepseek-harness/package.json {\"engines.dsh\":\"0.2.2-rc.5 || 0.3.0-rc.2 || 0.3.0-rc.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-12-19",
-      "recheckAfter": "2027-01-09"
-    },
-    {
       "repo": "HermitKit/dsh-hermitkit-channel-connector",
       "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.0-0 <0.2.1-0 || >=0.2.1-0 <0.2.2-0 || >=0.2.2-0 <0.2.3-0 || >=0.2.3-0 <0.2.4-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
@@ -16295,6 +16547,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "HeZaoCha-DSH/.github",
+      "reason": "empty repo: no package.json, no README, no SKILL.md",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "HF-MTF/DSH-OneClick-Doctor",
@@ -16471,6 +16729,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "hjxcloud-tech/dsh-harness",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "hkhlpj/deepseek-harness-desktop",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -16481,6 +16745,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-09-09",
       "recheckAfter": "2026-09-30"
+    },
+    {
+      "repo": "HKYukina/jiqi-star-pet-charts-dlc",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "hldz-top/dsh-agent-team",
@@ -16991,6 +17261,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "huatianwan/n8n-nodes-aicoming",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "huaweicloud/agentarts-adapter-js",
@@ -18739,6 +19015,12 @@
       "recheckAfter": "2026-10-20"
     },
     {
+      "repo": "jiayiwang00/dsh-balance-meter",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.2.2-rc.5\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "jiayuxuan123/dsh-session-history-fix",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -20125,6 +20407,18 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "katazhishen/dsh-pop-up-window",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.1-rc.2 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "Kathris612/dsh-translateConveniently",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"^0.2.3-alpha.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "katiusu/dsha-keepalive",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -20177,6 +20471,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "kdczyz/quayremote",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Ke-wood/dsh-skills-packs",
@@ -20417,6 +20717,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "KingsCooober/dsh-purge-bridge",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "kingsoftcloud/agentkit-personal-assistant",
@@ -21265,6 +21571,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "Labs-pro/plugin-alliance-brainworx-bx-console-ssl-4000-g",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Ladbaby/TresorBot",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -21327,8 +21639,8 @@
     {
       "repo": "Lan-zk/dsh-architecture-mentor",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
-      "date": "2026-11-03",
-      "recheckAfter": "2026-11-24"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "lan0o0/Session-Cost-Alert",
@@ -21488,8 +21800,8 @@
     {
       "repo": "Lau-Jin/dsh-siyuan-bridge",
       "reason": "repo gone (404) at triage time",
-      "date": "2026-11-16",
-      "recheckAfter": "2026-12-07"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "LAU-MARS/cadorange",
@@ -21748,6 +22060,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-09-09",
       "recheckAfter": "2026-09-30"
+    },
+    {
+      "repo": "legaozhanshi/dsh-work-tags",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.1-rc.1 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "lehuaner/dsh-wechat-mcp",
@@ -22524,6 +22842,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "lin-sky23333/cortico-world-dsh-pet-bubble",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "linakuznetsov47/jevcore",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-18",
@@ -22576,6 +22900,54 @@
       "reason": "dsh 0.3.0-rc.4 refuses to install it: packages/dsh-desktop-client-ui/package.json peerDependencies {\"@deepseek-ai/dsh-client-ui-conversation\":\"^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-renderer\":\"^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-sidebar\":\"^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-sidebar-documentpreview\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-sidebar-right\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-settings\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-api-session-controller\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-workspace\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "lingdawork/dsh-desktop",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: packages/dsh-desktop-client-ui/package.json peerDependencies {\"@deepseek-ai/dsh-client-ui-conversation\":\"^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-renderer\":\"^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-sidebar\":\"^0.1.5-rc.1 || ^0.1.6-alpha.1 || ^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-sidebar-documentpreview\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-sidebar-right\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-settings\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-api-session-controller\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\",\"@deepseek-ai/dsh-client-ui-workspace\":\"^0.1.7-rc.1 || ^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.2.1-rc.1 || ^0.2.2-alpha.2 || ^0.2.2-rc.1 || ^0.2.2-rc.4 || 0.2.3-alpha.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-hublink",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-hublink's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-ledger",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-ledger's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-quota",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-quota's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-replay",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-replay's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-skyport-kit",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-skyport-kit's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-tower",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-tower's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "lingdawork/dsh-plugin-vault",
+      "reason": "a copy: its description is lingda-ai/dsh-plugin-vault's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "lingfengQAQ/webnovel-writer",
@@ -22768,12 +23140,6 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
-    },
-    {
-      "repo": "lishibin/dsh-modelops",
-      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.2.2-rc.5\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
-      "date": "2026-12-19",
-      "recheckAfter": "2027-01-09"
     },
     {
       "repo": "lishize20040802-rgb/dsh-rigor-4",
@@ -23370,6 +23736,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "ljhong0226-cn/digitstaff-skill-market",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "ljs1997sh/dsh-nexttavern-qq-mobile",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -23458,6 +23830,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "Lmd876/dsh-xiaoai-lx05",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "LMGateX/dsh-compaction-hang-fix",
@@ -23596,6 +23974,12 @@
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "lonelysyp123/AI-Company",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Loner1024/deepseek-harness-sdk-rs",
@@ -24108,6 +24492,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "LuMingze111/doukong",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "LumioGames/Bowerbird",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -24230,8 +24620,8 @@
     {
       "repo": "LuoLingP/dsh-request-doctor",
       "reason": "repo gone (404) at triage time",
-      "date": "2026-11-03",
-      "recheckAfter": "2026-11-24"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "luolong47/chatsearch",
@@ -25050,6 +25440,12 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "mateaix/mateone",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "math-lrz/dsh-plugin-meta",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -25226,8 +25622,8 @@
     {
       "repo": "MDX-Tom/magpie-dsh-websearch",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
-      "date": "2026-11-16",
-      "recheckAfter": "2026-12-07"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Me106y/dsh-superagent-launcher",
@@ -25404,6 +25800,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "mengxiao2000/dafeiyu-socialization-project",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "mengyaoi/dsh-mcp-pack",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -25572,6 +25974,12 @@
       "recheckAfter": "2026-11-23"
     },
     {
+      "repo": "Mia0a-hi/free-search-mcp",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Mianyang1999/dsh-go-ios-registry",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -25668,6 +26076,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "Midnight-1991/dsh-cua-macos13-backport",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "mieboo/bjjlb",
       "reason": "repo gone (404) at triage time",
       "date": "2026-11-03",
@@ -25710,6 +26124,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "miku05231/dsh-skin-issue-assets",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "mikulo/dsh-plugins",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -25738,6 +26158,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "millianlmx/aeon4-code",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "mimetics-ai/mimetics-dsh-weekly-report",
@@ -25890,10 +26316,22 @@
       "recheckAfter": "2026-11-16"
     },
     {
+      "repo": "miorin-chan/draft-match",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "miorin-chan/dsh-aggregate",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "miorin-chan/dsh-global-overlay",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "miorin-chan/dsh-header-badge",
@@ -25902,10 +26340,28 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "miorin-chan/dsh-interaction-ui",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "miorin-chan/dsh-plugin-knobs-ui",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "miorin-chan/dsh-plugin-shots",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "miorin-chan/dsh-readonly-conversation",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "miorin-chan/dsh-sidebar-anchors",
@@ -25918,6 +26374,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "miorin-chan/local-model-cache",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "mirabase/mirabase",
@@ -26736,6 +27198,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "moruslj/dsh-skills-hub",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "mos-7/dsh-desktop",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-26",
@@ -26974,6 +27442,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no SKILL.md",
       "date": "2026-08-18",
       "recheckAfter": "2026-09-08"
+    },
+    {
+      "repo": "Mrright36988/AgentSessionBar",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "MrRopke/adaptiq-harness-plugins",
@@ -27450,6 +27924,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "Najabom/ai-girls-deskpet",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Nakashima2016/dsh-skin-vic3_style",
       "reason": "repo gone (404) at triage time",
       "date": "2026-11-03",
@@ -27825,6 +28305,11 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "newpage1/ascend-npu-profiling-tuning-skill",
+      "reason": "the same author lists the plugin from its main repo, newpage1/dsh-ascend-perf",
+      "date": "2026-12-22"
     },
     {
       "repo": "nexpeakcore/deepseek-harness-pr-review",
@@ -29011,6 +29496,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "OverNaive/dsh-plugin-index",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Overraingit/dsh-session-cost",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -29514,6 +30005,12 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "PerryLink/dsh-plugin-devtools-archive",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "PerryLink/dsh-plugin-index",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -29562,6 +30059,12 @@
       "recheckAfter": "2027-01-09"
     },
     {
+      "repo": "PerryLink/dsh-readiness-kit",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "PerryLink/dsh-rep-mcp",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -29578,6 +30081,12 @@
       "reason": "a copy: its description is qq87636108/our-free-model-docker's word for word, and the install path proves that plugin, not this repo",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "PerryLink/dshdev",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "PerryLink/Few-Shot-Selector",
@@ -29871,6 +30380,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-17",
       "recheckAfter": "2026-11-07"
+    },
+    {
+      "repo": "PigeonAI-Yang/yangmao-magpie-image-slim",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "piggyz666/Trusta",
@@ -30226,6 +30741,12 @@
       "recheckAfter": "2026-10-28"
     },
     {
+      "repo": "proyrbreginald/dsh-launcher",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "prur/dsh-mobile-host-bridge",
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
@@ -30321,6 +30842,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "purge-unlimited/agent-pod",
+      "reason": "a copy: its description is aibot-fans/dsh-bot's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "puri-adityakumar/hollowlight",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-19",
@@ -30361,6 +30888,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "q3437576907-byte/dsh-qq-humanizer",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Q993/spacesearch-plugin",
@@ -30421,6 +30954,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "qiansunBAGE/dsh-openmotion",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.0-0 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "qianwenxue1/dsh-shell",
@@ -31835,8 +32374,8 @@
     {
       "repo": "RoswellCityUK/dsh-crawl4ai-fetch-provider",
       "reason": "repo gone (404) at triage time",
-      "date": "2026-11-03",
-      "recheckAfter": "2026-11-24"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "RoswellCityUK/dsh-mem0-memory-provider",
@@ -31847,8 +32386,8 @@
     {
       "repo": "RoswellCityUK/dsh-searxng-search-provider",
       "reason": "repo gone (404) at triage time",
-      "date": "2026-11-03",
-      "recheckAfter": "2026-11-24"
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "rottenpen/agent-stardew",
@@ -33374,6 +33913,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "shuang081225/DSH-LiteContext",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "SHUBBYDUBBY/dsh-fish-sonar",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -33440,6 +33985,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "Shuuu1213/rag-doc-qa",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "Shyboy0499/awesome-deepseek-mcp",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -33468,6 +34019,12 @@
       "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh\":\"0.2.1-alpha.1\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "sicnlee/ec-expert-dsh",
+      "reason": "a copy: its description is sicnlee-2026/ec-expert-dsh's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "sidleo/dsh-desktop",
@@ -33798,6 +34355,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "skylinexe7/Agent2Bark",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "skyrain0529/dsh-chat-mode-preset",
@@ -34964,6 +35527,12 @@
       "recheckAfter": "2026-10-20"
     },
     {
+      "repo": "subjectlayer/g20-lifeui",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "sucooer/dsh-workbuddy-xdpool",
       "reason": "repo gone (404) at triage time",
       "date": "2026-11-03",
@@ -35624,6 +36193,18 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "tan000tan/dsh-mobile-bridge",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
+      "repo": "tan000tan/dsh-mobile-console",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "tanfei1987/dsh-pet",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -35723,6 +36304,12 @@
       "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.3.0-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "Tardis0829/Folio",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.3.0-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "taskschd1145/deepseek-harness-clean",
@@ -35825,6 +36412,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "Tencent/dsh-lighthouse-expert",
+      "reason": "a copy: its description is zzAbel/dsh-lighthouse-expert's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "Tencent/skillhub",
@@ -36515,6 +37108,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "TKY-27/gemini-web-bridge",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "TLNing260310/dsh-researcher",
@@ -37267,6 +37866,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "UnicornG23/dsh-fish-meter",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"^0.2.3-alpha.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "unluckyg17/dsh-topic-index",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-10-18",
@@ -37529,6 +38134,12 @@
       "reason": "a copy: its description is Fast-Editor/lynkr-dsh-plugin's word for word, and the install path proves that plugin, not this repo",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "vegure/dsh-plugins",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "vekina/dsh-game-studio",
@@ -39748,6 +40359,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "wwydgq-web/AgentBreak",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "wxmark/convertible-bond-intel",
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
@@ -39857,9 +40474,9 @@
     },
     {
       "repo": "wzwjustdoit/dsh-git-bash",
-      "reason": "a copy: its description is inmny/dsh-git-bash's word for word, and the install path proves that plugin, not this repo",
-      "date": "2026-11-03",
-      "recheckAfter": "2026-11-24"
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh-agent\":\"^0.2.0-rc.0\",\"@deepseek-ai/dsh-bash-local\":\"^0.2.0-rc.0\",\"@deepseek-ai/dsh-sandbox\":\"^0.2.0-rc.0\",\"@deepseek-ai/dsh-sandbox-policy\":\"^0.2.0-rc.0\",\"@deepseek-ai/dsh-shell\":\"^0.2.0-rc.0\",\"@deepseek-ai/dsh-system-prompt\":\"^0.2.0-rc.0\",\"@deepseek-ai/dsh-tools\":\"^0.2.0-rc.0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "wzwnolook/dsh-safe",
@@ -40300,6 +40917,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "xiaojiuop/dsh-wallpaper-studio",
+      "reason": "repo gone (404) at triage time",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "xiaojiuop/dsh-wallpaperu",
       "reason": "repo gone (404) at triage time",
       "date": "2026-12-08",
@@ -40612,6 +41235,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "xinbai-blank/dsh-offline-preset",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.2.2-rc.5\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "xinggaoya/dsh-desktop",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -40628,6 +41257,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "xingtu1996/xingtu-ai-engineering",
@@ -41258,6 +41893,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "xyzhhhh2077/dsh-relay",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"0.3.0-rc.2 || 0.3.0-rc.3\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "xyzzing/windroos",
@@ -41985,6 +42626,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "yinzhen256/dsh-mcp-lazy-nc",
+      "reason": "a copy: its description is wishesl/dsh-mcp-lazy's word for word, and the install path proves that plugin, not this repo",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "YiShan-X/dsh-control-panel",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -41995,6 +42642,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "yistar04/ProbeMux",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "yiyunet/dsh-chatgpt-connect",
@@ -42057,10 +42710,22 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "yogsoth-ai/bindrune",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "yoke233/omdsh",
       "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json peerDependencies {\"@deepseek-ai/dsh-hmr\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-agent\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-agent-default-model\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-agent-loop\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-agent-preset\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-agent-preset-registry\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-app-boot\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-attachment\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-cmdline\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-commands\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-compaction\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-goal\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-jobs\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-llm\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-llm-retry\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-permission-presets\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-plugin-manager\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-scope\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-session\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-session-persistence\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-session-projection\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-session-query\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-session-reference\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-session-title\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-settings\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-shell\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-skill\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-system-prompt\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-token-meter\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-tool-todo\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-tools\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-user-approval\":\"0.1.7-rc.2\",\"@deepseek-ai/dsh-user-questions\":\"0.1.7-rc.2\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
       "date": "2026-12-19",
       "recheckAfter": "2027-01-09"
+    },
+    {
+      "repo": "Yokiil/cs-truth-guard",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\">=0.2.0-rc.1 <0.3.0-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "yokipan77-gif/dsh-package-audit",
@@ -42745,6 +43410,12 @@
       "recheckAfter": "2026-11-24"
     },
     {
+      "repo": "Yuzuriha03/harnesses-orchestrator",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "yvhcel888/slide-gauge-pygame",
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
@@ -42797,6 +43468,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no SKILL.md",
       "date": "2026-08-25",
       "recheckAfter": "2026-09-15"
+    },
+    {
+      "repo": "yyexee/dsh-go",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "yyh-001/dsh-launcher",
@@ -43033,6 +43710,12 @@
       "recheckAfter": "2026-12-29"
     },
     {
+      "repo": "ZakeryZhu/Agent-for-Research",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
+    },
+    {
       "repo": "zako-mio/deepseek-harness-analysis",
       "reason": "source clone of the harness itself",
       "date": "2026-08-15",
@@ -43229,6 +43912,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-09-29",
       "recheckAfter": "2026-10-20"
+    },
+    {
+      "repo": "ZeldricXu/DSH_AutoReviewDetails",
+      "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "ZelotsNullzwei/dsh-ofm-updater",
@@ -44375,6 +45064,12 @@
       "reason": "no dsh install path at any depth: no dsh manifest, no @deepseek-ai dependency, no top-level .md carrying skill frontmatter",
       "date": "2026-12-08",
       "recheckAfter": "2026-12-29"
+    },
+    {
+      "repo": "zunyu7971-cell/dsh-token-xray",
+      "reason": "dsh 0.3.0-rc.4 refuses to install it: package.json {\"engines.dsh\":\"^0.2.1-0\"} exclude 0.3.0-rc.4 (packages/boot/app-boot/src/plugin-compatibility.ts)",
+      "date": "2026-12-22",
+      "recheckAfter": "2027-01-12"
     },
     {
       "repo": "zurdonman/dsh-termux-native-o-android-ai-agent-setup",
