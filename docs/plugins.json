@@ -862108,7 +862108,7 @@
       "pushedAt": "2026-12-18"
     },
     {
-      "name": "dsh-agent-teams (inorilzy)",
+      "name": "DSH Agent Teams (inorilzy)",
       "repo": "inorilzy/dsh-agent-teams",
       "description": "Agent Teams for DeepSeek Harness: local Git worktrees and a dependency-aware rolling ticket scheduler",
       "category": "plugin",
@@ -862118,14 +862118,15 @@
       "verifiedAgainst": "0.3.0-rc.4",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
-      "install": "In DeepSeek Harness, open Plugins > Add Plugin and paste https://github.com/inorilzy/dsh-agent-teams/releases/download/v0.22.7/dsh-agent-teams-0.22.7.tgz",
+      "install": "dsh plugin --profile web add dsh-agent-teams",
       "stars": 1,
       "starsUpdated": "2026-12-21",
       "tags": [
         "agents",
         "ui"
       ],
-      "pushedAt": "2026-12-21"
+      "pushedAt": "2026-12-21",
+      "npm": "dsh-agent-teams"
     },
     {
       "name": "dsh-hide-update-notice",
