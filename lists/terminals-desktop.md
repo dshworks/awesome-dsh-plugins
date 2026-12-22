@@ -4,7 +4,7 @@
 
 TUIs, desktop shells, headless runners.
 
-1364 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1365 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -1311,6 +1311,7 @@ TUIs, desktop shells, headless runners.
 | dsh-window-state-plugin | 0 | [kvker/dsh-window-state-plugin](https://github.com/kvker/dsh-window-state-plugin) · [npm](https://www.npmjs.com/package/dsh-window-state-plugin) | DeepSeek Harness plugin: remember the desktop window position and size across launches. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-window-state-yrt083 | 0 | [yrt083/dsh-window-state](https://github.com/yrt083/dsh-window-state) · [npm](https://www.npmjs.com/package/@yrt083/dsh-window-state) | 记住 DSH 桌面版主窗口和侧边栏的状态，下次启动自动恢复。Remembers the DeepSeek Harness Desktop main window and sidebar preferences across launches. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-window-zoom | 0 | [jipika/dsh-window-zoom](https://github.com/jipika/dsh-window-zoom) · [npm](https://www.npmjs.com/package/dsh-window-zoom) | macOS window zoom for DSH Desktop: double-click the top bar to zoom the window to the screen work area and double-click again to restore — the native macOS title-bar behaviour… | 0.3.0-rc.4 (2026-12-19) |
+| dsh-winuxsh-bundle | 0 | [caomengxuan666/deepseek-harness-desktop](https://github.com/caomengxuan666/deepseek-harness-desktop/tree/HEAD/packages/bundle/winuxsh) · [npm](https://www.npmjs.com/package/@cmx666/dsh-winuxsh-bundle) | Profile bundle that enables the Winuxsh sandbox and shell tool for DeepSeek Harness on Windows. | 0.3.0-rc.4 (2026-12-22) |
 | dsh-workbuddy-daily-credits | 0 | [lijiusa/dsh-workbuddy-daily-credits](https://github.com/lijiusa/dsh-workbuddy-daily-credits) | 在 dsh 里一键领取 WorkBuddy（CodeBuddy 国内版 / 国际版）的每日签到积分与福利活动积分：网页登录授权即可用，不需要安装 WorkBuddy 桌面客户端。 | 0.2.2-rc.1 (2026-11-16) |
 | dsh-workspace-explorer-picker | 0 | [liell/dsh-workspace-explorer-picker](https://github.com/liell/dsh-workspace-explorer-picker) · [npm](https://www.npmjs.com/package/dsh-workspace-explorer-picker) | DeepSeek Harness Desktop plugin: opens the native Windows Explorer folder picker directly when adding a workspace, replacing the in-app directory browser. | 0.1.1-rc.2 (2026-09-01) |
 | dsh-workspace-native-open | 0 | [JoeyLearnsToCode/dsh-workspace-native-open](https://github.com/JoeyLearnsToCode/dsh-workspace-native-open) | DeepSeek Harness Web 工作区菜单增强：loopback 访问时提供「在文件资源管理器打开」「在终端打开」「在 Code 打开」三个动作。 | 0.1.1-rc.2 (2026-09-01) |
