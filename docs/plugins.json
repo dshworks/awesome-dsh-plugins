@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -29827,6 +29827,25 @@
         "capabilities"
       ],
       "pushedAt": "2026-12-20"
+    },
+    {
+      "name": "dsh-better-github",
+      "repo": "SamuelChung2010/dsh-better-github",
+      "description": "Bring a GitHub issue into an editable chat draft and review pull request diffs and CI checks from the DSH sidebar. Requires authenticated gh.",
+      "category": "bundle",
+      "official": false,
+      "added": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "npm": "dsh-better-github",
+      "stars": 1,
+      "starsUpdated": "2026-12-22",
+      "tags": [
+        "ui",
+        "capabilities"
+      ]
     },
     {
       "name": "dsh-better-input",
