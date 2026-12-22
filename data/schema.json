@@ -70,7 +70,7 @@
         },
         "category": {
           "enum": ["bundle", "plugin", "skill", "theme", "tool"],
-          "description": "Form factor. bundle: npm package with a dsh.bundle manifest that ships a patch layer. plugin: a Cordis plugin activated via patch rows. skill: Anthropic-format SKILL.md unit. theme: UI skin. tool: developer tooling around dsh."
+          "description": "Form factor. bundle: one of dsh's own profile layers (official entries only). plugin: everything else that installs through a dsh.bundle manifest, a cordis.patch.yml or a dependency. skill: Anthropic-format SKILL.md unit. theme: UI skin. tool: developer tooling around dsh."
         },
         "tags": {
           "type": "array",

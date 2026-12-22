@@ -159,6 +159,12 @@ function checkRegistry(registry, errors) {
     // The registry's whole claim is that its rows were checked. For two days
     // 2,751 of 2,760 rows said `verified` and nothing anywhere had looked at
     // one; the field was decoration. It now has to cite a file.
+    // The README's Bundles section used to describe every dsh.bundle package while
+    // holding the 102 rows a hand pass had put there, and contributors who followed
+    // it were overruled by the prover without a word (#92). Say it here instead.
+    if (p.category === "bundle" && !p.official) {
+      errors.push(`${at}: category "bundle" is for dsh's own profile layers; a package with a dsh.bundle manifest is a "plugin"`);
+    }
     if (p.status === "verified" && !p.evidence && !p.official) {
       errors.push(`${at}: status "verified" with no evidence; run \`npm run triage -- --prove\` or set status "unverified"`);
     }

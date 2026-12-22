@@ -21,13 +21,17 @@ Set `verifiedAgainst` to the dsh version you actually tested, `lastVerified`
 to today, and `status` honestly. `unverified` entries are accepted; lying in
 `verified` gets the entry pulled.
 
+Set `category` to `plugin` for a package with a `dsh.bundle` manifest, or to
+`skill` for a `SKILL.md`. `bundle` is only for dsh's own profile layers. What
+your plugin does goes in `tags`.
+
 ## The spam gate
 
 Every entry, whether submitted by PR or promoted from the discovery queue,
 must clear this bar:
 
 1. Real install path. One of:
-   - a `dsh.bundle` manifest in `package.json` (bundle or plugin),
+   - a `dsh.bundle` manifest in `package.json`,
    - a published npm package a profile can depend on,
    - a `SKILL.md` layout dsh actually discovers (top-level `<name>/SKILL.md`
      or flat `<name>.md`; dsh does no nested discovery), whose frontmatter

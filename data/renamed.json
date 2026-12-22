@@ -1,8 +1,8 @@
 {
   "_comment": "Repositories that answered under a new name and had their `repo` field updated. GitHub's API follows renames and returns the current nameWithOwner, so these are the same repositories, not new ones — updating the field is a refresh, not a re-listing, and it is recorded here so the change is auditable and a stale inbound link can still be traced. `lastVerified` and `evidence` are deliberately NOT touched: a rename does not move files, and re-dating a check nobody re-ran would be the lie this registry exists to avoid. ownerChanged rows deserve a second look — an ownership transfer means the install decision now rests on a different person, which is a fact about trust and not about a URL. Detected by scripts/stars.mjs, which now reports renames it was previously discarding.",
-  "detected": "2026-12-19",
-  "count": 1251,
-  "ownerChanged": 530,
+  "detected": "2026-12-22",
+  "count": 1311,
+  "ownerChanged": 571,
   "renames": [
     {
       "from": "237229953-create/ds-turn-notify",
@@ -8495,6 +8495,426 @@
       "ownerChanged": false,
       "name": "dsh-plan-md",
       "on": "2026-12-19"
+    },
+    {
+      "from": "jiezeng2004-design/dsh-chatgpt-bridge",
+      "to": "yistar04/dsh-chatgpt-bridge",
+      "ownerChanged": true,
+      "name": "dsh-chatgpt-bridge",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ddtcorex/dsh-maestro-core",
+      "to": "ddtcorex/dsh-maestro-supervisor",
+      "ownerChanged": false,
+      "name": "dsh-maestro-supervisor",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "muyangplus/dsh-oi-workbench",
+      "to": "muyangplus/oi-workbench",
+      "ownerChanged": false,
+      "name": "dsh-oi-workbench",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "jiezeng2004-design/dsh-requirements-alignment",
+      "to": "yistar04/dsh-requirements-alignment",
+      "ownerChanged": true,
+      "name": "dsh-requirements-alignment",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "yukitakasama/better-deepseek-harness-codex",
+      "to": "yukitakasama/better-deepseekharness",
+      "ownerChanged": false,
+      "name": "better-deepseek-harness-yukitaka",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "jingyi0605/Codingns4DSH",
+      "to": "jingyi0605/dsh-more-agents",
+      "ownerChanged": false,
+      "name": "Codingns4DSH",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "jiangpengtkd-alt/dsh-balance-chip",
+      "to": "PaulSpaceLab/dsh-balance-chip",
+      "ownerChanged": true,
+      "name": "dsh-balance-chip-jiangpen",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "Wanbao114514/chaoxing-watch",
+      "to": "5wanbao0/chaoxing-watch",
+      "ownerChanged": true,
+      "name": "chaoxing-watch",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "akshayDev17/quiz-app",
+      "to": "akshaydev17-portfolio-apps/quiz-app",
+      "ownerChanged": true,
+      "name": "quiz-app",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "Lidozs55/dsh-schedule-plugins",
+      "to": "Lidozs55/mod-schedule",
+      "ownerChanged": false,
+      "name": "dsh-schedule-plugins",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ShirazuNagisa/DSH-Mizar",
+      "to": "DSH-Mizar-Dev/DSH-Mizar",
+      "ownerChanged": true,
+      "name": "DSH-Mizar",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "LUMIAO9527/DSH-suggestions",
+      "to": "luirai/DSH-suggestions",
+      "ownerChanged": true,
+      "name": "DSH-suggestions",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ailawu0409/dsh-session-archive",
+      "to": "aivu501/dsh-session-archive",
+      "ownerChanged": true,
+      "name": "dsh-session-archive-ailawu04",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "idealstarry/EasyViz",
+      "to": "YuzYoi/EasyViz",
+      "ownerChanged": true,
+      "name": "EasyViz",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "shiker1996/wechat-editroom",
+      "to": "shiker1996/jianzi-editroom",
+      "ownerChanged": false,
+      "name": "wechat-editroom",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ailawu0409/dsh-usage-stats",
+      "to": "aivu501/dsh-usage-stats",
+      "ownerChanged": true,
+      "name": "dsh-usage-stats-ailawu04",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "aiShuiJiaoDeXioShou/dsh-canvas",
+      "to": "linghedev/dsh-canvas",
+      "ownerChanged": true,
+      "name": "dsh-canvas-aishuiji",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "wufeng0105/dsh-teammate-model-picker",
+      "to": "wufeng0105/dsh-agent-model",
+      "ownerChanged": false,
+      "name": "dsh-teammate-model-picker",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "4353633qwe/dsh-weibo-dive",
+      "to": "VioletJane/dsh-weibo-dive",
+      "ownerChanged": true,
+      "name": "dsh-weibo-dive",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "aiShuiJiaoDeXioShou/dsh-chat-dock",
+      "to": "linghedev/dsh-chat-dock",
+      "ownerChanged": true,
+      "name": "dsh-chat-dock",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "LUMIAO9527/DSH-Connect",
+      "to": "luirai/DSH-Connect",
+      "ownerChanged": true,
+      "name": "DSH-Connect-lumiao95",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "LUMIAO9527/DSH-Focus",
+      "to": "luirai/DSH-Focus",
+      "ownerChanged": true,
+      "name": "DSH-Focus-lumiao95",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "nanchen8888/dsh-memory-panel",
+      "to": "heilvstudio/dsh-memory-panel",
+      "ownerChanged": true,
+      "name": "dsh-memory-panel-nanchen8",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "nanchen8888/dsh-pet-lan",
+      "to": "heilvstudio/dsh-pet-lan",
+      "ownerChanged": true,
+      "name": "dsh-pet-lan-nanchen8",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "nanchen8888/dsh-voice-inject",
+      "to": "heilvstudio/dsh-voice-inject",
+      "ownerChanged": true,
+      "name": "dsh-voice-inject",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "PerryLink/dsh-claim-check",
+      "to": "PerryLink/dsh-claim-verify",
+      "ownerChanged": false,
+      "name": "dsh-claim-check",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "tomlismith007/dsh-deepclaude",
+      "to": "tomlismith007/dsh-ruinex",
+      "ownerChanged": false,
+      "name": "dsh-deepclaude",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "uia040808-design/dsh-connect-sensetime",
+      "to": "Jacker-Soh/dsh-connect-sensetime",
+      "ownerChanged": true,
+      "name": "dsh-connect-sensetime",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ZSeven-W/openpencil",
+      "to": "ZSeven-W/op-studio",
+      "ownerChanged": false,
+      "name": "openpencil",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "lwaaron/superpi",
+      "to": "linusorii/superpi",
+      "ownerChanged": true,
+      "name": "superpi",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "jamalesam93/dsh-vscode-workspace",
+      "to": "gsakkaf93/dsh-vscode-workspace",
+      "ownerChanged": true,
+      "name": "dsh-vscode-workspace",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "raj601822-debug/dsh-consult-advisor",
+      "to": "brokenstring777/dsh-consult-advisor",
+      "ownerChanged": true,
+      "name": "dsh-consult-advisor",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-connector-otel-prom",
+      "to": "shipyard-products/dsh-connector-otel-prom",
+      "ownerChanged": true,
+      "name": "dsh-connector-otel-prom",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-connector-owl",
+      "to": "shipyard-products/dsh-connector-owl",
+      "ownerChanged": true,
+      "name": "dsh-connector-owl",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-connectors",
+      "to": "shipyard-products/dsh-connectors",
+      "ownerChanged": true,
+      "name": "dsh-connectors-aiworksp",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-sre-agent-loop",
+      "to": "shipyard-products/dsh-sre-agent-loop",
+      "ownerChanged": true,
+      "name": "dsh-sre-agent-loop",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-subagent-acp",
+      "to": "shipyard-products/dsh-subagent-acp",
+      "ownerChanged": true,
+      "name": "dsh-subagent-acp",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-workbench-analytics",
+      "to": "shipyard-products/dsh-workbench-analytics",
+      "ownerChanged": true,
+      "name": "dsh-workbench-analytics",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "kuailexiaozixin/fasthtml-skill",
+      "to": "kuailexiaozixin/fasthtml-desktop",
+      "ownerChanged": false,
+      "name": "fasthtml-skill",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "nmgmeng/dsh-chatdemo",
+      "to": "SCBear-space/dsh-chatdemo",
+      "ownerChanged": true,
+      "name": "dsh-chatdemo",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "wayblink/using-kanban",
+      "to": "wayblink/kanbanplus",
+      "ownerChanged": false,
+      "name": "using-kanban",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "zijian-ai-projects/dsh-vocab",
+      "to": "zijian6332/dsh-vocab",
+      "ownerChanged": true,
+      "name": "dsh-vocab",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "basic049/dsh-beautify-prism",
+      "to": "basic409/dsh-beautify-prism",
+      "ownerChanged": true,
+      "name": "dsh-beautify-prism",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "findsomeeggs/dsh-page-annotator",
+      "to": "findsomeeggs/dsh-file-edit-annotate",
+      "ownerChanged": false,
+      "name": "dsh-page-annotator",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "PerryLink/dsh-test-kit",
+      "to": "PerryLink/dsh-test-harness",
+      "ownerChanged": false,
+      "name": "dsh-test-kit",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "yyykinghh/swarmdeck",
+      "to": "ytthhh/swarmdeck",
+      "ownerChanged": true,
+      "name": "swarmdeck",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "scstar0405-stack/dsh-ops-preset",
+      "to": "xlixseek/dsh-ops-preset",
+      "ownerChanged": true,
+      "name": "dsh-ops-preset",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "shichenan23600055-pixel/dsh-token-saver",
+      "to": "HXD3B-0055/dsh-token-saver",
+      "ownerChanged": true,
+      "name": "dsh-token-saver-shichena",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "zane-oc/dsh-go-github-token",
+      "to": "zhenwang1998/dsh-go-github-token",
+      "ownerChanged": true,
+      "name": "dsh-go-github-token",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "1501343347/dsh-wechat-analysis",
+      "to": "no-drool-cat/dsh-wechat-analysis",
+      "ownerChanged": true,
+      "name": "dsh-wechat-analysis",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ai-workspace-lab/dsh-profile-backup-rollback-and-cloud-sync",
+      "to": "shipyard-products/dsh-profile-backup-rollback-and-cloud-sync",
+      "ownerChanged": true,
+      "name": "dsh-profile-backup-rollback-and-cloud-sync",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "CODECRAIN-LLC/dsh-academic-humanizer",
+      "to": "tlooto/dsh-academic-humanizer",
+      "ownerChanged": true,
+      "name": "dsh-academic-humanizer",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "design-10/dsh-wisdom-hall",
+      "to": "Yvonnewll/dsh-wisdom-hall",
+      "ownerChanged": true,
+      "name": "dsh-wisdom-hall",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "mutucun/dsh-ComputerUse-ArchLinux",
+      "to": "mutucun/dsh-Linux-Computer-Use",
+      "ownerChanged": false,
+      "name": "dsh-ComputerUse-ArchLinux",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "scstar0405-stack/dsh-ops-preset-sidebar",
+      "to": "xlixseek/dsh-ops-preset-sidebar",
+      "ownerChanged": true,
+      "name": "dsh-ops-preset-sidebar",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "shichenan23600055-pixel/dsh-keyword-search",
+      "to": "HXD3B-0055/dsh-keyword-search",
+      "ownerChanged": true,
+      "name": "dsh-keyword-search-shichena",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "Skylin1129/dsh-local-access",
+      "to": "Skylin1129/dsh-access-boat",
+      "ownerChanged": false,
+      "name": "dsh-local-access",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "YKONGCO/dsh-remote-ssh",
+      "to": "YKONGCO/dsh-fast-remote-ssh",
+      "ownerChanged": false,
+      "name": "dsh-remote-ssh-ykongco",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "yywlp/dsh-plugin-better-conversation-experience",
+      "to": "yywlp/dsh-plugin-better-experience",
+      "ownerChanged": false,
+      "name": "dsh-plugin-better-conversation-experience",
+      "on": "2026-12-22"
+    },
+    {
+      "from": "ZzimaR/dsh-cete",
+      "to": "ZzimaR/cete",
+      "ownerChanged": false,
+      "name": "dsh-cete",
+      "on": "2026-12-22"
     }
   ],
   "collisions": {
