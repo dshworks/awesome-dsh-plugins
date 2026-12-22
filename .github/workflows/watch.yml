@@ -57,6 +57,13 @@ jobs:
         id: discover
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          # The branch is rebuilt from main on every run, so this cap is per
+          # merge, not per run: at the default 400 the queue stood at 620 from
+          # 12-21 to 12-22 while the finds left out grew from 410 to 595.
+          # 2000 covers those with room, and stays under discover.mjs's
+          # "3000-row triage PR" alarm. The report below read 620 candidates
+          # with 233 API calls, of the 1,000 an hour this token has.
+          DISCOVER_MAX_NEW: "2000"
         run: |
           set -o pipefail
           node scripts/discover.mjs 2>&1 | tee /tmp/discover.log
