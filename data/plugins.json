@@ -944386,6 +944386,27 @@
         "devtools",
         "ui"
       ]
+    },
+    {
+      "name": "dsh-winuxsh-bundle",
+      "repo": "caomengxuan666/deepseek-harness-desktop",
+      "path": "packages/bundle/winuxsh",
+      "description": "Profile bundle that enables the Winuxsh sandbox and shell tool for DeepSeek Harness on Windows.",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-22",
+      "lastVerified": "2026-12-22",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "status": "verified",
+      "evidence": "packages/bundle/winuxsh/package.json#dsh.bundle",
+      "npm": "@cmx666/dsh-winuxsh-bundle",
+      "install": "dsh plugin --profile web add @cmx666/dsh-winuxsh-bundle",
+      "stars": 0,
+      "starsUpdated": "2026-12-22",
+      "tags": [
+        "terminal",
+        "safety"
+      ]
     }
   ]
 }
