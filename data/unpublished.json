@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-22",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1692,
+  "count": 1693,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -735,6 +735,12 @@
       "since": "2026-11-24"
     },
     {
+      "repo": "J0ss077/dsh-always-require-tools-approval",
+      "npm": "@j0ss077/dsh-always-require-tools-approval",
+      "why": "no such package",
+      "since": "2026-12-22"
+    },
+    {
       "repo": "yuluo554/dsh-pipeline",
       "npm": "@jadeluo/dsh-pipeline",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
@@ -1456,6 +1462,13 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "KongFangXun/sofagent",
+      "path": "engine/dsh-plugins/cordis-plugin-sofagent-audit",
+      "npm": "cordis-plugin-sofagent-audit",
+      "why": "every version unpublished",
+      "since": "2026-12-22"
+    },
+    {
       "repo": "JiangXingchen4210/Davinci_MCP_DSH_Demo",
       "npm": "davinci-console-demo",
       "why": "published by jiangxingchen4210/dsh-davinci-console-demo",
@@ -2053,12 +2066,6 @@
       "npm": "dsh-blackjack",
       "why": "no such package",
       "since": "2026-08-21"
-    },
-    {
-      "repo": "InariKun6604/dsh-body",
-      "npm": "dsh-body",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
     },
     {
       "repo": "Haozisa/dsh-body",
