@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-23",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1700,
+  "count": 1701,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -555,12 +555,6 @@
       "since": "2026-10-22"
     },
     {
-      "repo": "entireyu/dsh-webui-plus",
-      "npm": "@entireyu/dsh-webui-plus",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-09-29"
-    },
-    {
       "repo": "entireyu/dsh-whalito-desk",
       "path": "src-tauri/dsh-webui-plus",
       "npm": "@entireyu/dsh-webui-plus",
@@ -1052,10 +1046,23 @@
       "since": "2026-11-03"
     },
     {
+      "repo": "muyangplus/oi-workbench",
+      "npm": "@muyangplus/oi-workbench",
+      "why": "no such package",
+      "since": "2026-12-23"
+    },
+    {
       "repo": "Axiaohungry/dsh-llm-codebuddy",
       "npm": "@mybna134/dsh-llm-codebuddy",
       "why": "published by axiaohungry/dsh-llm-codebuddy",
       "since": "2026-11-03"
+    },
+    {
+      "repo": "BigOrangeQWQ/nanocell",
+      "path": "harnesses/dsh",
+      "npm": "@nanocell/dsh-nanocell",
+      "why": "published by nanocell-labs/nanocell",
+      "since": "2026-12-23"
     },
     {
       "repo": "Nay-1/dsh-skill-manage",
@@ -5250,6 +5257,13 @@
       "repo": "duzuochaba/dsh-memory",
       "npm": "dsh-memory",
       "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
+      "repo": "Magnosla/dsh-memory-graph",
+      "path": "plugin",
+      "npm": "dsh-memory-graph",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-12-23"
     },
     {
@@ -10362,12 +10376,6 @@
     },
     {
       "repo": "qianxiao1213/zcode-usage-stats",
-      "npm": "zcode-usage-stats",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-09-29"
-    },
-    {
-      "repo": "Amer-CN/zcode-usage-stats",
       "npm": "zcode-usage-stats",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
