@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-22",
+  "checked": "2026-12-23",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1693,
+  "count": 1700,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1862,6 +1862,12 @@
       "since": "2026-10-01"
     },
     {
+      "repo": "Lun-CC/dsh-agent-observability",
+      "npm": "dsh-audit-plugin",
+      "why": "every version unpublished",
+      "since": "2026-12-23"
+    },
+    {
       "repo": "JohnXu22786/auditrail",
       "npm": "dsh-audit-trail",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
@@ -1961,20 +1967,26 @@
     {
       "repo": "a903067276-rgb/dsh-backup",
       "npm": "dsh-backup",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "TwoFishes08/dsh-live-backup",
       "npm": "dsh-backup",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "MYTPONS/dsh-backup",
       "npm": "dsh-backup",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
+      "repo": "xiaoniangaoh/dsh-backup",
+      "npm": "dsh-backup",
+      "why": "4 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "zhangjianyu1006156/dsh-balance-display",
@@ -4966,273 +4978,279 @@
     {
       "repo": "yihefeikong-rgb/dsh-cc-haha-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "34262315716/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Amengclass/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "BayInl/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "ben7am1n/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "guyuefangyuanl/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "mario03690/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "penglai-doll/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "qwert702/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Starry0214/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "U-Illll/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "yangyongzhen/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "lifensame/dsh-plugin",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "hmlyx/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "LZMW/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "mnbvcxzaqwertyuioplm/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "doublehappy123/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "biubiu23333333/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "DPH-1121/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Jerry-Zhang-74/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "ChenYueqi2024/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "linshenyuan/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "kovey/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "krutziy/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Soulmate793/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "jiachenleo9-create/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "fuqiang-lab/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "mingyuemiss/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Yum-wu/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "hong1413/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Octidote/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "harm-m422/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "ROSESSSSS66/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "AaronWang-cpu/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "De22323/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "HluckyRing/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "supakiat-debug/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "YuzhenZhou1327/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "duxingxiake3/dsh-memory",
       "path": "dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "PlainfoldTools/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "lamnguyen3119/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "fryng/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "KongQ-i/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "nevercanner/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "xintrace/dsh-memory",
       "npm": "dsh-memory",
-      "why": "45 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
+      "repo": "duzuochaba/dsh-memory",
+      "npm": "dsh-memory",
+      "why": "46 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "baaai123/dsh-memory-protocol",
@@ -5661,26 +5679,32 @@
       "repo": "shuaixiangzi/dsh-mojian",
       "path": "plugins/dsh-novel-studio",
       "npm": "dsh-novel-studio",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-11-07"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Voyage-He/dsh-novel-studio",
       "npm": "dsh-novel-studio",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-11-07"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "lingran7031/dsh-novel-studio",
       "npm": "dsh-novel-studio",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-11-07"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "ggghhh-11/dsh-novel-studio",
       "npm": "dsh-novel-studio",
-      "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-11-07"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
+      "repo": "wjy520crl/dsh-novel-studio",
+      "npm": "dsh-novel-studio",
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "xuan25/dsh-ntfy",
@@ -6833,6 +6857,18 @@
       "since": "2026-10-01"
     },
     {
+      "repo": "superj0107/dsh-pojia",
+      "npm": "dsh-pojia",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
+      "repo": "dxz-ai/dsh-pojia",
+      "npm": "dsh-pojia",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
       "repo": "HB123X/dsh-ponytail",
       "npm": "dsh-ponytail",
       "why": "5 listed repos declare this name and the package states no repository",
@@ -7302,6 +7338,12 @@
       "npm": "dsh-pwa",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "tobeychan/dsh-qianwen-status-dashboard",
+      "npm": "dsh-qianwen-status-dashboard",
+      "why": "published by senduduhaxiaoqiqi/dsh-qianwen-status-dashboard",
+      "since": "2026-12-23"
     },
     {
       "repo": "Swcmb/dsh-qoder-llm",
@@ -7834,20 +7876,14 @@
     {
       "repo": "meowyuho/dsh-session-archive",
       "npm": "dsh-session-archive",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-12-17"
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "jsunon/dsh-session-archive",
       "npm": "dsh-session-archive",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-12-17"
-    },
-    {
-      "repo": "ailawu0409/dsh-session-archive",
-      "npm": "dsh-session-archive",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-12-17"
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "notpdpton/dsh-session-continue",
@@ -8218,50 +8254,56 @@
     {
       "repo": "2031814001yuyue-tech/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "daidashi/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Jensen-Yao/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "WuHututu/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "qiaozheng9/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Uzumaku13/DSH-side-chat-advisor",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "BlakrPander/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "Aaron-lmh/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "8 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
+    },
+    {
+      "repo": "YuanX1a0/dsh-side-chat",
+      "npm": "dsh-side-chat",
+      "why": "9 listed repos declare this name and the package states no repository",
+      "since": "2026-12-23"
     },
     {
       "repo": "XYZ1024-alt/dsh-side-panel",
