@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-24",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1702,
+  "count": 1703,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -978,6 +978,12 @@
       "since": "2026-12-07"
     },
     {
+      "repo": "Jackson-118/dsh-virtual-desktop",
+      "npm": "@manbaout-08/dsh-virtual-desktop",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-24"
+    },
+    {
       "repo": "MAOLEIJIN/dsh-mattpocock-skills",
       "npm": "@maoleijin/dsh-mattpocock-skills",
       "why": "no such package",
@@ -1187,6 +1193,13 @@
       "npm": "@rvaim/dsh-plugin-bridge",
       "why": "published by rvaim/dsh-plugin-bridge",
       "since": "2026-10-21"
+    },
+    {
+      "repo": "shijunan126-creator/dsh-subagent-effort",
+      "path": "packages/client",
+      "npm": "@shijunan123/dsh-client-ui-subagent-effort",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-24"
     },
     {
       "repo": "SparkElf/dsh-plugins-plus",
@@ -1624,22 +1637,22 @@
       "since": "2026-12-08"
     },
     {
-      "repo": "jax629321/dsh-agent-hub",
-      "npm": "dsh-agent-hub",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-11-02"
-    },
-    {
-      "repo": "HuaimaoCy/dsh-agent-hub",
-      "npm": "dsh-agent-hub",
-      "why": "3 listed repos declare this name and the package states no repository",
-      "since": "2026-11-02"
-    },
-    {
       "repo": "810535323/dsh-agent-hub",
       "npm": "dsh-agent-hub",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-11-02"
+    },
+    {
+      "repo": "jax629321/dsh-agent-hub",
+      "npm": "dsh-agent-hub",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-24"
+    },
+    {
+      "repo": "HuaimaoCy/dsh-agent-hub",
+      "npm": "dsh-agent-hub",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-24"
     },
     {
       "repo": "LeemanCheung/dsh-agent-preset-recommender",
@@ -6579,12 +6592,6 @@
       "npm": "dsh-plugin-remote-ssh",
       "why": "published by weipengmo/dsh-plugin-remote-ssh",
       "since": "2026-11-14"
-    },
-    {
-      "repo": "skyzhao1223/dsh-plugin-scaffold",
-      "npm": "dsh-plugin-scaffold",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-09-29"
     },
     {
       "repo": "Tianbaidi/dsh-plugin-scaffold",
