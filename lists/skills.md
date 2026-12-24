@@ -4,7 +4,7 @@
 
 Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no nested discovery, kebab-case names only).
 
-1831 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1832 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -249,6 +249,7 @@ Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no n
 | design-garden | 7 | [iifzx/design-garden](https://github.com/iifzx/design-garden) | The design skill that grows — universal, self-improving design for AI agents: UI, posters, icons, logos, slides, data-viz, video, illustration. | 0.2.2-rc.5 (2026-12-08) |
 | dsh-plugin-skills-thatgfsj | 7 | [thatgfsj-dsh/dsh-plugin-skills](https://github.com/thatgfsj-dsh/dsh-plugin-skills/tree/HEAD/0.2.1-rc.2/dsh-plugin-construction) | DSH（DeepSeek Harness）插件构建与技能编写指南：按 dsh 版本分目录维护技能包，并附运行时生成的服务/事件/slot/包结构地图。 | 0.2.2-rc.1 (2026-11-16) |
 | dsh-wechat-bot | 7 | [huaqian695-sudo/dsh-wechat-bot](https://github.com/huaqian695-sudo/dsh-wechat-bot/tree/HEAD/group-skills/wechat-natural-chat) | 基于 DeepSeek Harness 的微信 AI 自动化机器人：AI对话/记忆/日程提醒/天气/联网搜索，多面具人格切换，双通道LLM，Web控制台 | 0.1.7-rc.2 (2026-09-29) |
+| healthvietnam | 7 | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/sea-multilingual-health-navigator) | Multilingual (15-language) evidence-based clinical and nutrition health navigation skill for Southeast Asia with 60 calculators, 52 quizzes, and Zero-PHI remote MCP guidance. | unverified |
 | InkMap | 7 | [zhiyuanvision-lang/InkMap](https://github.com/zhiyuanvision-lang/InkMap) | Markdown Mindmap & Mermaid Flowchart editor for DeepSeek Harness — 把 AI 生成的冗长复杂 Markdown (.md) 秒变条理清晰的双向可编辑思维导图、可视化 Mermaid 流程图与剪贴板贴图工作台。 | 0.2.2-rc.5 (2026-12-08) |
 | molibot | 7 | [gusibi/molibot](https://github.com/gusibi/molibot/tree/HEAD/skills/akshare-data) | A memory-first personal AI Agent that grows with your work.开源、开箱即用的 AI Agent。 | 0.1.1-rc.2 (2026-09-09) |
 | quant-risk | 7 | [xiazhicheng/quant-risk](https://github.com/xiazhicheng/quant-risk) | 量化 skills （分析+推荐，支持 A 股，港股，可能是 GitHub 最方便使用的量化 skills） | 0.1.7-rc.2 (2026-09-29) |
