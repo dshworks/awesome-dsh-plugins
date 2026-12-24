@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1701,
+  "count": 1702,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -7661,6 +7661,12 @@
       "npm": "dsh-retro",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "zakeluo/dsh-review-desk",
+      "npm": "dsh-review-desk",
+      "why": "published by miint-sunny/dsh-desks",
+      "since": "2026-12-24"
     },
     {
       "repo": "Ditey0303/dsh-review-gate",
