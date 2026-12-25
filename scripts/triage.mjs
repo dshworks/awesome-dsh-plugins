@@ -282,8 +282,13 @@ const addDays = (iso, n) => new Date(Date.parse(iso) + n * 86400000).toISOString
 // Files come off raw.githubusercontent, which costs no GitHub API budget at
 // all. That is the whole reason a full-ecosystem pass is affordable: the API
 // would allow 5,000 reads an hour, and this pass wants tens of thousands.
+// "Not there" and "could not read it" both return null, and only the first is
+// evidence. On 2026-12-25 GitHub answered 503 for one listed skill, and --prove
+// moved the row to a sibling skill it could read. A repo with an unread file is
+// recorded here, and nothing that rests on an absence is written for it.
+const unread = new Set();
 async function raw(repo, path) {
-  for (let attempt = 0; attempt < 3; attempt++) {
+  for (let attempt = 0; attempt < 5; attempt++) {
     try {
       const res = await fetch(`https://raw.githubusercontent.com/${repo}/HEAD/${path}`, {
         headers: { "user-agent": "awesome-dsh-plugins-triage" },
@@ -301,6 +306,7 @@ async function raw(repo, path) {
       await sleep(800 * (attempt + 1));
     }
   }
+  unread.add(repo.toLowerCase());
   return null;
 }
 
@@ -1266,6 +1272,7 @@ if (PROVE) {
   // back; two of these did — but it may never silently demote the marking to
   // "unverified" on a tree it merely failed to fetch.
   const goneNow = new Set(gone.map((g) => g.entry.name));
+  let leftAsIs = 0;
 
   const byEntry = new Map(results.map((r) => [r.entry.name, r]));
   for (const p of registry.plugins) {
@@ -1273,6 +1280,10 @@ if (PROVE) {
     if (!r) continue;
     if (p.status === "broken" && r.verdict !== "accept") {
       // Still unreadable, and already confirmed dead by hand. Leave it alone.
+      continue;
+    }
+    if (unread.has(p.repo.toLowerCase()) && (r.verdict !== "accept" || r.relocated)) {
+      leftAsIs += 1;
       continue;
     }
     if (r.verdict !== "accept" && goneNow.has(p.name)) {
@@ -1308,6 +1319,7 @@ if (PROVE) {
       p.status = "unverified";
     }
   }
+  if (leftAsIs) console.error(`triage: ${leftAsIs} row(s) left as they were: GitHub would not serve a file they rest on; prove them again`);
   const rewritten = registry.plugins.map(ordered);
 
   if (REPORT) {
@@ -1462,9 +1474,17 @@ const routed = [];
 // unreadable at sweep time" with a recheck that came due.
 const overturned = new Set();
 let refusedByPeers = 0;
+let waiting = 0;
 
 for (const d of decided) {
   const c = d.candidate;
+  // Another file may prove a different plugin than the one that went unread,
+  // so an accept waits too. An expired rejection stays on file, still due.
+  if (unread.has(c.repo.toLowerCase())) {
+    waiting += 1;
+    held.push({ ...c, note: "GitHub would not serve one of its files; the next pass decides" });
+    continue;
+  }
   // Not a close call a human could decide differently: dsh itself refuses the
   // install on this version. It is a snapshot, like "no install path", so it
   // rechecks -- one widened range and the repo comes back.
@@ -1578,7 +1598,7 @@ console.error([
   `${refusedByPeers} refused by dsh ${DSH_VERSION}'s install gate, ${copies} copies of a listed plugin,`,
   `${recheckedRejections} rejection(s) re-dated,`,
   `${overturned.size} rejection(s) overturned,`,
-  `${held.length} held for review, ${routed.length} routed to themes (api ${apiCalls})`,
+  `${held.length} held for review${waiting ? ` (${waiting} only because a file would not load)` : ""}, ${routed.length} routed to themes (api ${apiCalls})`,
 ].join(" "));
 
 if (REPORT) {
