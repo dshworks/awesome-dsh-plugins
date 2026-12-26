@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1706,
+  "count": 1707,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -6488,6 +6488,12 @@
       "npm": "dsh-plugin-mobile-ui",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-10-19"
+    },
+    {
+      "repo": "loeissu/dsh-plugin-mobile-ui",
+      "npm": "dsh-plugin-mobile-ui",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-26"
     },
     {
       "repo": "SherUnlocked-4869/dsh-plugin-msg-nav",
