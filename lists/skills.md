@@ -4,7 +4,7 @@
 
 Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no nested discovery, kebab-case names only).
 
-1831 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1832 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -1685,6 +1685,7 @@ Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no n
 | scientific-paper-ppt | 0 | [twstt/scientific-paper-ppt](https://github.com/twstt/scientific-paper-ppt) | 科研论文组会/文献汇报的可编辑 PPTX 技能（DSH skill）：七步流程、按结论分组、原始图件排版 | 0.3.0-rc.4 (2026-12-19) |
 | scoped-memory | 0 | [lixuanfan567-png/scoped-memory](https://github.com/lixuanfan567-png/scoped-memory/tree/HEAD/skills/scoped-memory) | Local-first project memory and compact engineering IR for Codex and DeepSeek Harness | 0.1.7-rc.2 (2026-09-29) |
 | screenprint | 0 | [zhege712-crypto/screenprint](https://github.com/zhege712-crypto/screenprint/tree/HEAD/skills/screenprint-defense) | Screen-printed talk / defence deck skills for AI coding agents: OOXML editing, PowerPoint-verified exports, chart + video pipeline, speech pack. | 0.2.2-rc.1 (2026-11-16) |
+| sea-multilingual-health-navigator | - | [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com/tree/HEAD/skills/sea-multilingual-health-navigator) | Navigate Health Vietnam's medical guides, 60 clinical calculators and 52 health quizzes in 8 Southeast Asian and international languages. | 0.3.0-rc.4 (2026-12-27) |
 | seedvc-cover | 0 | [pianVei/seedvc-cover](https://github.com/pianVei/seedvc-cover) | 一条命令把一首歌换成某个角色的声音。零样本换嗓，不用训练模型。DSH skill。 | 0.2.1-rc.5 (2026-11-02) |
 | seekfleet | 0 | [cndoin/seekfleet](https://github.com/cndoin/seekfleet) | Cross-platform control plane for DeepSeek Harness agent fleets, with MCP, durable sessions, budgets, policies, and a LAN dashboard. | 0.2.2-rc.5 (2026-12-08) |
 | segoe-harmony | 0 | [shejian/segoe-harmony](https://github.com/shejian/segoe-harmony) | 把 Windows 系统字体换成鸿蒙字体（HarmonyOS Sans），覆盖 Win11 任务栏/开始菜单/设置/UWP；机制通用，可换任意已安装字体。MIT licensed. | 0.2.2-rc.5 (2026-12-08) |

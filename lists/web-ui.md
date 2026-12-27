@@ -4,7 +4,7 @@
 
 Panels, composer upgrades, navigation, layout, mobile.
 
-4084 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+4085 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -4002,6 +4002,7 @@ Panels, composer upgrades, navigation, layout, mobile.
 | life-journey | 0 | [SouthM/life-journey](https://github.com/SouthM/life-journey) · [npm](https://www.npmjs.com/package/@wangnanshan/life-journey) | A left-sidebar journal that records a personal growth journey in one local file. | 0.2.2-rc.1 (2026-11-16) |
 | literate-fortnight | 0 | [wjoey/literate-fortnight](https://github.com/wjoey/literate-fortnight) · [npm](https://www.npmjs.com/package/dsh-skin-gallery) | 给 DeepSeek Harness Web 换皮肤：内置「鱼娘 · 深海」，右下角菜单可切回默认、一键切换深浅色或其它皮肤。 | 0.2.2-rc.5 (2026-12-08) |
 | litradar | 0 | [culturedupright/litradar](https://github.com/culturedupright/litradar/tree/HEAD/dsh-plugin) | 题眼 LitRadar：在 DeepSeek Harness 左侧栏挂载文献雷达面板，自动拉起本地引擎，按四套规范直出开题报告 Word | 0.2.2-rc.5 (2026-12-08) |
+| lizi-clean | - | [LigeLoveRosita/lizi-clean](https://github.com/LigeLoveRosita/lizi-clean) · [npm](https://www.npmjs.com/package/lizi-clean) | Delete one local DSH Desktop conversation from its session menu after confirmation. | 0.3.0-rc.4 (2026-12-27) |
 | lizyoko-better-dsh | 0 | [lizyoko9/lizyoko-better-dsh](https://github.com/lizyoko9/lizyoko-better-dsh) | Personal, opinionated UX improvements for the DeepSeek Harness web client: folder browsing, Mission Control, a theme studio and font settings. | 0.2.1-rc.5 (2026-11-02) |
 | local-lyric-editor | 0 | [ZoneJoy/local-lyric-editor](https://github.com/ZoneJoy/local-lyric-editor) | AI-assisted lyric editor panel for dsh-go | 0.3.0-rc.4 (2026-12-22) |
 | loom-lishaozh | 0 | [LiShaozheli/loom](https://github.com/LiShaozheli/loom/tree/HEAD/packages/loom-dsh) · [npm](https://www.npmjs.com/package/loom-memory) | LOOM 记忆：AI文 证据 + 写入闸门 + 预算取回 + 自动注入 + 侧边栏面板 | 0.3.0-rc.4 (2026-12-19) |
