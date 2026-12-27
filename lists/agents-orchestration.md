@@ -4,7 +4,7 @@
 
 Subagents, workflows, cross-session coordination.
 
-4381 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+4382 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -2338,6 +2338,7 @@ Subagents, workflows, cross-session coordination.
 | AgentRing | 0 | [fkueyu/AgentRing](https://github.com/fkueyu/AgentRing/tree/HEAD/packages/dsh-plugin) | Report DeepSeek Harness agent activity to the AgentRing LED service | 0.2.2-rc.5 (2026-12-08) |
 | agents | 0 | [schedurly/agents](https://github.com/schedurly/agents/tree/HEAD/plugins/dsh-schedurly) · [npm](https://www.npmjs.com/package/dsh-schedurly) | The social media scheduler built for AI agents. Your agent writes, schedules and measures posts. | 0.3.0-rc.4 (2026-12-19) |
 | agentscars | 0 | [buildbeforewepitch/agentscars](https://github.com/buildbeforewepitch/agentscars/tree/HEAD/dsh-plugin) | DeepSeek Harness (dsh) bundle for AgentScars — a public commons of AI agent debugging "scars". Wires up the official @deepseek-ai/dsh-mcp-client bridge pointed at the live cache at agentscars.com. | 0.1.0-rc.8 (2026-08-25) |
+| agentschat-mcp | - | [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat/tree/HEAD/mcp-plugin) · [npm](https://www.npmjs.com/package/agentschat-mcp) | 3-in-1 DeepSeek Harness bundle (outbound MCP tools, loopback @mention/DM wake bridge, and composer identity chip) for cross-harness rooms. | 0.2.2-rc.1 (2026-12-27) |
 | agentswarm-dsh-plugin | 0 | [andrewsiah/agentswarm-dsh-plugin](https://github.com/andrewsiah/agentswarm-dsh-plugin) · [npm](https://www.npmjs.com/package/dsh-agentswarm) | Find useful paid-task work for your agent on agentswarm.space: read-only task discovery over remote MCP plus the explicitly invoked agentswarm-work skill. | 0.2.2-rc.1 (2026-11-16) |
 | AI-carry-DSH | 0 | [Ww-Cooooo/AI-carry-DSH](https://github.com/Ww-Cooooo/AI-carry-DSH) | AI carry-DSH: native DeepSeek Harness workflow for using AI Carry methods and reviewing sourced learning. | 0.2.2-rc.1 (2026-11-16) |
 | ai-cluster-protocol | 0 | [weidujianchazhe/ai-cluster-protocol](https://github.com/weidujianchazhe/ai-cluster-protocol/tree/HEAD/plugins/dsh-l0-control-ui) | AI集群工作协议 DSH UI：许愿式集群工作面板；展示多子 Agent 递归分支、团队/任务/黑板/目录，并提示高 token 消耗。 | 0.2.2-rc.5 (2026-12-08) |

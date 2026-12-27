@@ -945737,6 +945737,24 @@
         "safety"
       ],
       "pushedAt": "2026-08-17"
+    },
+    {
+      "name": "agentschat-mcp",
+      "repo": "swswordholy-tech/AgentsChat",
+      "path": "mcp-plugin",
+      "npm": "agentschat-mcp",
+      "description": "3-in-1 DeepSeek Harness bundle (outbound MCP tools, loopback @mention/DM wake bridge, and composer identity chip) for cross-harness rooms.",
+      "category": "plugin",
+      "tags": [
+        "agents",
+        "interop"
+      ],
+      "official": false,
+      "added": "2026-12-27",
+      "lastVerified": "2026-12-27",
+      "verifiedAgainst": "0.2.2-rc.1",
+      "status": "verified",
+      "evidence": "mcp-plugin/package.json#dsh.bundle"
     }
   ]
 }
