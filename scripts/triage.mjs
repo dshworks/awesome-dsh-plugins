@@ -269,7 +269,23 @@ const CONCURRENCY = 12;
 // that rc.5 refused. A range written `<0.3.0` still admits 0.3.0-rc.4 under
 // includePrerelease, as dsh's gate reads it. Rows proven before today are not
 // re-dated; rejections the rc.5 gate wrote are re-decided.
-const DSH_VERSION = process.env.DSH_VERSION ?? "0.3.0-rc.4";
+//
+// 2026-12-27: stamped 0.4.0-rc.1 (published 2026-12-26T16:31Z, npm `latest`
+// since 2026-12-27, tag dsh-v0.4.0-rc.1 a27af8b272). rc.4 is an ancestor;
+// 1,132 commits. Tag to tag:
+//   plugin-compatibility.ts, bundle-platform.ts, compatibility-preflight.ts,
+//     profile-plugins.ts, install-spec.ts, package-manifest types.ts and
+//     skill-filesystem discover.ts: byte-identical, so peerRefusal(),
+//     platformRefusal() and the skill rule stand as written.
+//   profile.ts and operations.ts: a profile template is looked up with
+//     Object.hasOwn; the bundle path is unchanged.
+//   client/modules still reads `dsh.client` and `exports["./client"]`.
+//   No first-party patch layer added; ralph-bundle left the tree and stays
+//     listed, as schedule-bundle did.
+// 0.4.0-rc.1 is past every `^0.3.x` and `<0.4.0-0` range. A range written
+// `<0.4.0` still admits it under includePrerelease, as dsh's gate reads it.
+// Rows proven before today are not re-dated.
+const DSH_VERSION = process.env.DSH_VERSION ?? "0.4.0-rc.1";
 if (!semver.valid(DSH_VERSION)) throw new Error(`DSH_VERSION ${JSON.stringify(DSH_VERSION)} is not a semantic version`);
 
 const read = (rel) => JSON.parse(readFileSync(join(ROOT, rel), "utf8"));
@@ -1457,7 +1473,19 @@ let copies = 0;
 const queue = candidatesFile.candidates.filter((c) => !listed.has(c.repo.toLowerCase())).slice(0, LIMIT);
 console.error(`triage: ${queue.length} candidate(s) to decide`);
 
-const decided = await pooled(queue, async (c) => ({ candidate: c, ...(await triage(c.repo)) }), "decide");
+// Owners whose repos are one generated template with the name swapped (rule 2
+// of the spam gate). Rejected without a recheck, new repos included.
+const TEMPLATE_OWNERS = new Map([
+  // 2026-12-27: 56 listed rows removed and 70 queued repos rejected. Two of the
+  // repos, opened and compared, share their scaffold and differ in a handful of
+  // lint rules; the maintainer decided.
+  ["meliodasya", "one generated template published as 126 plugins; template spam"],
+]);
+const templateOwner = (repo) => TEMPLATE_OWNERS.get(repo.split("/")[0].toLowerCase());
+
+const decided = await pooled(queue, async (c) => (templateOwner(c.repo)
+  ? { candidate: c, repo: c.repo, verdict: "reject", reason: templateOwner(c.repo) }
+  : { candidate: c, ...(await triage(c.repo)) }), "decide");
 decided.sort((a, b) => (b.candidate.stars ?? 0) - (a.candidate.stars ?? 0) || a.repo.localeCompare(b.repo));
 
 const admitted = [];
