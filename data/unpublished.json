@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-27",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1715,
+  "count": 1724,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -538,6 +538,19 @@
       "npm": "@dsh-plugins/dsh-user-mirror",
       "why": "no such package",
       "since": "2026-11-22"
+    },
+    {
+      "repo": "dsh-relay/relay",
+      "npm": "@dsh-relay/relay",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "dsh-relay/relay",
+      "path": "skills/gitee-issue",
+      "npm": "@dsh-relay/relay",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "peiyucn/dsh-sparrow",
@@ -1564,38 +1577,44 @@
     {
       "repo": "ls-cool-123/dsh-account-balance",
       "npm": "dsh-account-balance",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "305037991x-pixel/dsh-account-balance",
       "npm": "dsh-account-balance",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "ShawnShang-1/dsh-account-balance",
       "npm": "dsh-account-balance",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "octisfall/dsh-account-balance",
       "npm": "dsh-account-balance",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "felves-GC/dsh-account-balance",
       "npm": "dsh-account-balance",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "cnwxi/dsh-account-balance",
       "npm": "dsh-account-balance",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "Kurt-95/dsh-account-balance",
+      "npm": "dsh-account-balance",
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "elk-9527/dsh-vscode",
@@ -3668,10 +3687,10 @@
       "since": "2026-12-08"
     },
     {
-      "repo": "MeZenith/dsh-flow",
+      "repo": "RenNians/dsh-flow",
       "npm": "dsh-flow",
       "why": "4 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "since": "2026-12-27"
     },
     {
       "repo": "LessXi/dsh-fluid-width",
@@ -4064,34 +4083,40 @@
     {
       "repo": "haimuhaimu/dsh-hello-plugin",
       "npm": "dsh-hello-plugin",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "6 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "shengmk/godsh",
       "path": "plugins/hello-world",
       "npm": "dsh-hello-plugin",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "6 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "LuwendiWuyi/dsh-hello-plugin",
       "npm": "dsh-hello-plugin",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "6 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "mrkeyoe/dsh-hello-plugin",
       "npm": "dsh-hello-plugin",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "6 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "PerryLink/dsh-next-suite",
       "path": "dojo/lab-01-hello-plugin",
       "npm": "dsh-hello-plugin",
-      "why": "5 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "6 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "zhouyulong2287/dsh-hello-plugin",
+      "npm": "dsh-hello-plugin",
+      "why": "6 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "WuJiaoJue/dsh-herdr-site",
@@ -5506,58 +5531,64 @@
     {
       "repo": "autumnshiu009-ship-it/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "jackuh105/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "lan450/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Perederey/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "SolarCrown57/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "yuanzhenqi/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Underwater008/deepshell",
       "path": "packages/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "kaijia323/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "yiiii719/dsh-phone-bridge",
       "path": "packages/dsh-mobile-ui",
       "npm": "dsh-mobile-ui",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-04"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "lidgen360/dsh-mobile-ui",
+      "npm": "dsh-mobile-ui",
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "hj01857655/dsh-model-arena",
@@ -5738,6 +5769,18 @@
       "npm": "dsh-notes-wall",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-24"
+    },
+    {
+      "repo": "ZYar-er/dsh-notify-bell",
+      "npm": "dsh-notify-bell",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "syuan326/dsh-notify-bell",
+      "npm": "dsh-notify-bell",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "xxxxxxxyu/dsh-notify-sound",
@@ -6103,12 +6146,6 @@
       "since": "2026-10-20"
     },
     {
-      "repo": "Phocinae/dsh-phocinae",
-      "npm": "dsh-phocinae",
-      "why": "published by perrylink/dsh-phocinae",
-      "since": "2026-11-23"
-    },
-    {
       "repo": "uckkk/dsh-phone",
       "npm": "dsh-phone",
       "why": "published by opentandem/dsh-phone",
@@ -6144,40 +6181,46 @@
       "repo": "Swwag666/DSH_Phone_Swag",
       "path": "dsh-phone/plugin/dsh-phone-bridge",
       "npm": "dsh-phone-bridge",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-26"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "chs-1108/dsh-phone-bridge",
       "npm": "dsh-phone-bridge",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-26"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "luohaiJack/dsh-phone",
       "path": "bridge",
       "npm": "dsh-phone-bridge",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-26"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "tihuzushi/dsh-phone-bridge",
       "npm": "dsh-phone-bridge",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-26"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "LkTheCatice/dsh-phone-bridge",
       "path": "bridge",
       "npm": "dsh-phone-bridge",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-26"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "mskproger/dsh-phone-bridge",
       "npm": "dsh-phone-bridge",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-26"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "illusion612/dsh-phone-bridge",
+      "npm": "dsh-phone-bridge",
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "yubi233/dsh-phone-remote",
@@ -6463,6 +6506,12 @@
       "npm": "dsh-plugin-kit",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "erlingmijiang/dsh-plugin-manager-enhancer",
+      "npm": "dsh-plugin-manager-enhancer",
+      "why": "every version unpublished",
+      "since": "2026-12-27"
     },
     {
       "repo": "bradeGithub/DSH-Plugins-Marketplace",
@@ -8336,56 +8385,62 @@
     {
       "repo": "2031814001yuyue-tech/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "daidashi/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Jensen-Yao/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "WuHututu/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "qiaozheng9/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Uzumaku13/DSH-side-chat-advisor",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "BlakrPander/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Aaron-lmh/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "YuanX1a0/dsh-side-chat",
       "npm": "dsh-side-chat",
-      "why": "9 listed repos declare this name and the package states no repository",
-      "since": "2026-12-23"
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "syuan326/dsh-side-chat",
+      "npm": "dsh-side-chat",
+      "why": "10 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "XYZ1024-alt/dsh-side-panel",
@@ -9462,38 +9517,32 @@
     {
       "repo": "Takinggg/dsh-updater",
       "npm": "dsh-updater",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Jxy-hy/dsh-updater",
       "npm": "dsh-updater",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "onewilk/dsh-updater",
       "npm": "dsh-updater",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
-    },
-    {
-      "repo": "zhuoxuanliu53-svg/dsh-updater",
-      "npm": "dsh-updater",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "GodCC6/dsh-updater",
       "npm": "dsh-updater",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "sychorn-BOT/dsh-updater",
       "npm": "dsh-updater",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "5 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "SiriusWJ/dsh-updater-npm",
@@ -10317,43 +10366,50 @@
       "repo": "adj18311/qq-bridge-plus",
       "path": "plugins/qq-agent-presets",
       "npm": "qq-agent-presets",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "sanskcz/qq-bridge-custom",
       "path": "plugins/qq-agent-presets",
       "npm": "qq-agent-presets",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "Kut1nashi/dsh-qq-onvoice-chat",
       "path": "plugins/qq-agent-presets",
       "npm": "qq-agent-presets",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "vivofiftykfc/dafeiyuqq",
       "path": "qq-bridge/plugins/qq-agent-presets",
       "npm": "qq-agent-presets",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "cyberhu-riaty/qq-bridge-gen3",
       "path": "plugins/qq-agent-presets",
       "npm": "qq-agent-presets",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "helloCaijiaqi/qq-bridge",
       "path": "bridge/dsh/qq/bundle",
       "npm": "qq-agent-presets",
-      "why": "6 listed repos declare this name and the package states no repository",
-      "since": "2026-12-08"
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
+    },
+    {
+      "repo": "wyz-prog/qq-bridge-public",
+      "path": "plugins/qq-agent-presets",
+      "npm": "qq-agent-presets",
+      "why": "7 listed repos declare this name and the package states no repository",
+      "since": "2026-12-27"
     },
     {
       "repo": "schrolemons/chat-harness-7-2-lays-for-a-AI-bot",
