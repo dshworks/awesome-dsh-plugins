@@ -130,6 +130,8 @@ const text = (v) => (typeof v === "string" && v.trim() !== "" ? v : undefined);
 // addresses (`./source`) and one rule, that an icon in a `git+` index must be
 // an absolute or inline URL, which an https index like this one never meets.
 // Pinned at 0.3.0-rc.4; it accepts this index unchanged.
+// Re-read 2026-12-27 at dsh-v0.4.0-rc.1 (npm `latest`): the validator moved
+// only its package.json. Pinned at 0.4.0-rc.1.
 //
 // apps/plugin-market-generator/src/packages.ts:61-65
 function isBundle(manifest) {

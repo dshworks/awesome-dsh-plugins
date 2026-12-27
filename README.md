@@ -6,7 +6,7 @@
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![browse the reef](https://img.shields.io/badge/browse-the_reef-ff7a59)](https://dsh.works/awesome-dsh-plugins/)
 
-A spam-filtered, open-data registry of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins, bundles, and skills — 49,779 entries from 29,855 authors across 17 functional areas, every one carrying the file its install path was proven in and the dsh version it was checked against.
+A spam-filtered, open-data registry of [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`) plugins, bundles, and skills — 50,727 entries from 30,468 authors across 17 functional areas, every one carrying the file its install path was proven in and the dsh version it was checked against.
 
 **[Browse the reef](https://dsh.works/awesome-dsh-plugins/)** — the same registry as a filterable, sortable gallery.
 
@@ -36,9 +36,9 @@ Use that address exactly: dsh refuses redirects, and the `dshworks.github.io` ad
 
 DeepSeek delegates the ecosystem to the community. There is no first-party marketplace yet ([announced 2026-11-05](https://dsh.works/notes/deepseek-counts-35000-plugins), not shipped); discovery happens on the [`dsh-plugin`](https://github.com/topics/dsh-plugin) GitHub topic. On launch day that topic held 431 repositories. As of 2026-12-27 it holds 43,072, template spam and topic-riders included. A raw topic feed is not a registry; the filter is the value this repo adds.
 
-How much filtering that is, measured on 2026-12-27: **50,591** repositories carry a dsh discovery topic and **48,523** of them — 96% — have been opened, read, and decided. 7,559 were rejected, **4,543** of those for having no install path at any depth: no `dsh` manifest in `package.json`, no dsh dependency, no `SKILL.md`. They carry the topic and nothing else. Every rejection is published with its reason and a recheck date in [`data/rejected.json`](data/rejected.json).
+How much filtering that is, measured on 2026-12-27: **50,591** repositories carry a dsh discovery topic and **50,184** of them — 99% — have been opened, read, and decided. 8,349 were rejected, **4,691** of those for having no install path at any depth: no `dsh` manifest in `package.json`, no dsh dependency, no `SKILL.md`. They carry the topic and nothing else. Every rejection is published with its reason and a recheck date in [`data/rejected.json`](data/rejected.json).
 
-That is the number worth comparing. A topic count says how many people typed a tag. **48,523 of 50,591** says how many repositories somebody actually opened.
+That is the number worth comparing. A topic count says how many people typed a tag. **50,184 of 50,591** says how many repositories somebody actually opened.
 
 On 2026-08-20 that percentage fell, and it fell because the denominator got honest. Until then "carries a dsh discovery topic" quietly meant "carries one of the five `dsh-*` topics we sweep", so every author who spelled the project out instead of abbreviating it was invisible to us while we published a coverage figure that read as though they were not there. Measured that day, in repositories carrying none of the original five: `topic:deepseek-harness` held 892, `topic:dsh` 163, `topic:deepseek-harness-plugin` 3 — **1,058 repositories, about 13% of the real universe, that a 99% claim had silently excluded.** All of them are swept now. The percentage a wider net produces is lower and means more; a coverage number you can raise by narrowing what you count is not a coverage number.
 
@@ -114,7 +114,7 @@ Hand-curated, sparing, and revisited as the ecosystem moves; the ⭐ mark in the
 
 ## Plugins by area
 
-47939 Cordis plugins activated through patch rows in a bundle or profile, grouped by what they do. Data updated 2026-12-27.
+48808 Cordis plugins activated through patch rows in a bundle or profile, grouped by what they do. Data updated 2026-12-27.
 
 Each area shows its 25 most-starred entries and links to the complete list in [`lists/`](lists). GitHub stops rendering a markdown file partway through once it passes about half a megabyte — silently, mid-row — so the full tables live in files small enough to survive that. Nothing is dropped: [`data/plugins.json`](data/plugins.json) and the [gallery](https://dsh.works/awesome-dsh-plugins/) always hold everything.
 
@@ -150,7 +150,7 @@ Panels, composer upgrades, navigation, layout, mobile.
 | deepseek-harness-android | 196 | [dphmoblie/deepseek-harness-android](https://github.com/dphmoblie/deepseek-harness-android/tree/HEAD/packages/dsh-mobile-compat) | Client plugin: mobile AppFrame for the embedded Harness Web UI (<640px drawer sidebar + bottom-sheet details) and mobile layout overrides for desktop DSH plugins | 0.1.0-rc.8 (2026-08-20) |
 | dsh-medit | 192 | [8cheh/dsh-medit](https://github.com/8cheh/dsh-medit) · [npm](https://www.npmjs.com/package/dsh-medit) | medit AI music editor (DAW) as a DSH plugin: a left-sidebar panel embedding the full medit web UI, all 95 medit MCP tools for the agent… | 0.2.2-rc.5 (2026-12-08) |
 
-<sub>Showing the 25 most-starred of 4085. **[all 4085 →](lists/web-ui.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 4145. **[all 4145 →](lists/web-ui.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Terminals & desktop
 
@@ -184,7 +184,7 @@ TUIs, desktop shells, headless runners.
 | Tydora | 255 | [zuorn/Tydora](https://github.com/zuorn/Tydora) | Let Your Ideas Flow — Tydora is a modern desktop Markdown editor combining WYSIWYG editing, bidirectional links, mind maps, and an infinite canvas — empowering deep thinking and effortless expression. | 0.1.0-rc.8 (2026-08-20) |
 | deepseek-harness-docker-runzhliu | 227 | [runzhliu/deepseek-harness-docker](https://github.com/runzhliu/deepseek-harness-docker/tree/HEAD/plugins/dsh-browser-desktop) | Movable, resizable Chromium desktop embedded in the DeepSeek Harness Web UI through noVNC. | 0.1.0-rc.8 (2026-08-20) |
 
-<sub>Showing the 25 most-starred of 1365. **[all 1365 →](lists/terminals-desktop.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1386. **[all 1386 →](lists/terminals-desktop.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Tools & capabilities
 
@@ -218,7 +218,7 @@ New things the model can do: search, browser, files, databases, devices, media.
 | dsh-free-search | 2645 | [DDDMUC/dsh-free-search](https://github.com/DDDMUC/dsh-free-search) · [npm](https://www.npmjs.com/package/dsh-free-search) | Free web search provider for DeepSeek Harness: DuckDuckGo HTML backend, no API key required. | 0.1.0-rc.8 (2026-08-20) |
 | deepseek-design | 2374 | [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design/tree/HEAD/packages/deepseek-idesign) | iPolloWork Design Studio and its curated design templates as a native DeepSeek Harness conversation view. | unverified |
 
-<sub>Showing the 25 most-starred of 11867. **[all 11867 →](lists/tools-capabilities.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 12083. **[all 12083 →](lists/tools-capabilities.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Vision
 
@@ -252,7 +252,7 @@ Image understanding for text-only models.
 | dsh-image-studio-aa135572 | 34 | [aa1355721445-lgtm/dsh-image-studio](https://github.com/aa1355721445-lgtm/dsh-image-studio) | 生图工作室：本地参考库（人物 / 服饰 / 场景 / 道具）+ 智能组合参考图 + 调用生图 API，模型可自行判断何时发图；设置页里可视化管理素材库。 | 0.2.1-rc.5 (2026-11-02) |
 | dsh-cua-mrkennyh | 33 | [Mrkennyhungry/dsh-cua](https://github.com/Mrkennyhungry/dsh-cua) | Windows computer-use plugin for DeepSeek Harness (DSH): UIA, local OCR, window binding, browser automation and visual grounding. | 0.2.1-rc.5 (2026-11-02) |
 
-<sub>Showing the 25 most-starred of 1395. **[all 1395 →](lists/vision.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1420. **[all 1420 →](lists/vision.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Agents & orchestration
 
@@ -263,6 +263,7 @@ Subagents, workflows, cross-session coordination.
 | DeepSeek-Reasonix | 35844 | [esengine/DeepSeek-Reasonix](https://github.com/esengine/DeepSeek-Reasonix/tree/HEAD/integrations/dsh-plugin) | Use Reasonix as a subagent in DeepSeek Harness (dsh) through its ACP provider. Configuration only, no code. | 0.2.1-rc.2 (2026-10-26) |
 | ego-lite | 29957 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite/tree/HEAD/plugins/ego) | Portable ego-browser Skill for AI agent hosts | 0.2.1-rc.5 (2026-11-03) |
 | DeepSeek-Bot | 11069 | [Fei-Craft/DS-Bot](https://github.com/Fei-Craft/DS-Bot/tree/HEAD/ds-bot) | DS Bot: a team of long-lived Bots for DeepSeek Harness, with Main Bots, Bot-to-Bot messages and group chats | 0.2.0-rc.2 (2026-10-17) |
+| 100x-engineer-skill | 10376 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | One sentence in, finished product out. 100x makes your coding agent finish the job and show proof that it works | 0.4.0-rc.1 (2026-12-27) |
 | esp32-iphone-agent | 6467 | [onehumanbeing/esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent/tree/HEAD/integrations/dsh) · [npm](https://www.npmjs.com/package/dsh-esp32agent) | DeepSeek Harness plugin: see and drive a real iPhone through an ESP32 Agent (Handsy) board. Adds the esp32agent MCP server and the handsy skill. | 0.2.2-rc.1 (2026-11-07) |
 | ouroboros | 6461 | [Q00/ouroboros](https://github.com/Q00/ouroboros/tree/HEAD/integrations/dsh-plugin) | Mount Ouroboros (spec-first AI dev workflow engine) into DeepSeek Harness as native tools — type "ooo interview" or "ooo auto" in chat. | 0.1.1-rc.2 (2026-09-09) |
 | AnyModelBot | 5410 | [modelflare-ai/AnyModelBot](https://github.com/modelflare-ai/AnyModelBot/tree/HEAD/dsh-runtime) | Pinned DeepSeek Harness (MIT) runtime used by anymodel bot as its agent host. Packaged by scripts/bundle-dsh.mjs as resources/dsh/dsh.asar, with native packages in resources/dsh/node_modules. | 0.2.1-rc.5 (2026-11-02) |
@@ -275,6 +276,7 @@ Subagents, workflows, cross-session coordination.
 | cc-safety-net | 2300 | [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) · [npm](https://www.npmjs.com/package/cc-safety-net) | A coding agent CLI hook - block destructive commands and secret file access | 0.2.0-rc.2 (2026-10-05) |
 | baoyu-design | 2135 | [openartifactsai/open-artifacts](https://github.com/openartifactsai/open-artifacts/tree/HEAD/dsh-plugins/dsh-claude-dashboard) · [npm](https://www.npmjs.com/package/dsh-claude-dashboard) | DeepSeek Harness plugin: the claude-dashboard skill from baoyu-design. The agent builds data-backed dashboards as files and opens them in a local dashboard editor. | 0.2.1-rc.5 (2026-11-02) |
 | easyeda-agent | 1691 | [zhoushoujianwork/easyeda-agent](https://github.com/zhoushoujianwork/easyeda-agent) | EasyEDA Pro (JLC EDA) automation for DeepSeek Harness: MCP bridge + agent skill bundle | 0.1.1-rc.2 (2026-09-09) |
+| agent-plugin | 1230 | [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin) | AI video editor for DeepSeek Harness — connects to local ChatCut Desktop MCP for editable timelines, captions, talking-head editing, motion graphics, viral video remakes, AI media generation… | 0.4.0-rc.1 (2026-12-27) |
 | Openwrite | 1135 | [LiPu-jpg/Openwrite](https://github.com/LiPu-jpg/Openwrite) · [npm](https://www.npmjs.com/package/dsh-openwrite) | OpenWrite 长篇小说领域后端接入 DeepSeek Harness：统一创作 Agent 预设 + 原生创作工作台 | 0.1.1-rc.2 (2026-09-09) |
 | google-trends-for-agent | 985 | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) · [npm](https://www.npmjs.com/package/google-trends-for-agent) | Search-interest signals for AI agents — an unofficial Google Trends client | 0.2.2-rc.5 (2026-12-08) |
 | tongflow | 975 | [tong-io/tongflow](https://github.com/tong-io/tongflow/tree/HEAD/packages/dsh-tongflow) · [npm](https://www.npmjs.com/package/dsh-tongflow) | TongFlow studio plugin for DeepSeek Harness (dsh): agent-designed project folders, one TongFlow workflow per generated asset stored next to its outputs, deterministic media generation… | 0.1.0-rc.8 (2026-08-20) |
@@ -283,10 +285,8 @@ Subagents, workflows, cross-session coordination.
 | DSH-projects-hovocope | 837 | [hovocope135-tech/DSH-projects](https://github.com/hovocope135-tech/DSH-projects/tree/HEAD/plugin) | DSH-projects: a context layer for DeepSeek Harness. Projects, tasks, one decisions board and a personal assistant, so every agent gets exactly the context it needs. | 0.2.2-rc.5 (2026-12-08) |
 | humanizer-ru-ilyautov | 724 | [ilyautov/humanizer-ru](https://github.com/ilyautov/humanizer-ru) · [npm](https://www.npmjs.com/package/humanizer-ru) | Agent skill for DeepSeek Harness: rewrites Russian text to remove 67 markers of AI generation (bureaucratese, calques, ChatGPT fingerprints), with a corpus-calibrated scanner… | 0.2.1-rc.5 (2026-11-03) |
 | watch-skill | 713 | [oxbshw/watch-skill](https://github.com/oxbshw/watch-skill/tree/HEAD/workspace) | DeepWatch — an evidence-native agent distribution built on DeepSeek Harness | 0.1.1-rc.2 (2026-09-09) |
-| dsh-skills-manager-michenga | 708 | [MichengAI/dsh-skills-manager](https://github.com/MichengAI/dsh-skills-manager) · [npm](https://www.npmjs.com/package/@michengai/dsh-skills-manager) | NPM-installable DSH Web plugin for managing local skills and viewing shared Agent skills safely. | 0.1.0-rc.8 (2026-08-20) |
-| Minke | 706 | [lencx/Minke](https://github.com/lencx/Minke) | Minke desktop agent powered by DeepSeek Harness | 0.1.1-rc.2 (2026-09-09) |
 
-<sub>Showing the 25 most-starred of 4382. **[all 4382 →](lists/agents-orchestration.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 4448. **[all 4448 →](lists/agents-orchestration.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Memory & sessions
 
@@ -320,7 +320,7 @@ Memory systems, context management, session search/rewind/export.
 | sandbase-harness | 643 | [sandbaseai/sandbase-harness](https://github.com/sandbaseai/sandbase-harness) | Local-first, self-hosted AI agent runtime with Claude Managed Agents-style APIs, sandboxed sessions, memory, tools, audit, replay, and a local Console. | 0.1.0-rc.8 (2026-08-20) |
 | ccteam | 619 | [firstintent/ccteam](https://github.com/firstintent/ccteam/tree/HEAD/dsh-plugins/ccteam-ui) · [npm](https://www.npmjs.com/package/@ccteam/ccteam-ui) | ccteam inside the DeepSeek Harness: the workbench in DSH web (cross-harness session tree, native-grade chat, one-click spawn), the six ccteam MCP tools for DSH agents… | 0.1.1-rc.2 (2026-09-09) |
 
-<sub>Showing the 25 most-starred of 7847. **[all 7847 →](lists/memory-sessions.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 8016. **[all 8016 →](lists/memory-sessions.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Models & providers
 
@@ -354,7 +354,7 @@ Providers, routing, fallbacks, subscription adapters.
 | bothouse | 373 | [zuiho-kai/bothouse](https://github.com/zuiho-kai/bothouse/tree/HEAD/bridge/core/dsh_bundle/collab) | BotHouse channels for DeepSeek Harness: Discord-style rooms where DSH models and local CLIs (Claude Code, Codex, Gemini) are members | 0.2.1-rc.5 (2026-11-03) |
 | dsh-agy-link | 366 | [amlyczz/dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) · [npm](https://www.npmjs.com/package/dsh-agy-link) | Google Antigravity (agy CLI) models for DeepSeek Harness — stream Gemini/Claude/GPT-OSS subscriptions into DSH with thinking, tool activity, token usage and in-GUI Google OAuth login. | 0.1.0-rc.8 (2026-08-20) |
 
-<sub>Showing the 25 most-starred of 3180. **[all 3180 →](lists/models-providers.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 3234. **[all 3234 →](lists/models-providers.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Interop & migration
 
@@ -388,7 +388,7 @@ Bridges to and from Claude Code, Codex, and other harnesses.
 | dsh-qq-bridge-yuuyukou | 198 | [Yuuyuko-uu/dsh-qq-link](https://github.com/Yuuyuko-uu/dsh-qq-link) · [npm](https://www.npmjs.com/package/dsh-qq-link) | 通到 QQ：DSH 里的 AI 伙伴和 QQ 双向互通 —— 它说完话自动发到 QQ，你在 QQ 里说的话自动转进 DSH。走 OneBot 11 HTTP（SnowLuma / NapCat 都行）。 | 0.2.1-rc.2 (2026-10-26) |
 | grok-bot-relay | 149 | [Lniosy/grok-bot-relay](https://github.com/Lniosy/grok-bot-relay) | Grok Bot Relay — Connect Grok Bot across DeepSeek Harness, Claude Code, Codex, ZCode, Cursor and any MCP/CLI agent, with interactive session UI and agent manager. | 0.2.2-rc.5 (2026-12-08) |
 
-<sub>Showing the 25 most-starred of 1520. **[all 1520 →](lists/interop-migration.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1564. **[all 1564 →](lists/interop-migration.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Channels & remote
 
@@ -422,7 +422,7 @@ IM bridges and remote control: Feishu, Telegram, WeCom, DingTalk.
 | dsh-im-gateway-zhuiyuey | 60 | [zhuiyueya/dsh-im-gateway](https://github.com/zhuiyueya/dsh-im-gateway) | 聚合 IM 网关插件（DeepSeek Harness）：把 dsh agent 接入 Telegram / Discord / Slack / 飞书 / 微信 / QQ / WhatsApp / Signal / Teams / LINE / Matrix / Mattermost / Google Chat / IRC / Twitch / Nostr / Nextcloud Talk / | 0.1.0-rc.8 (2026-08-20) |
 | qq-dsh-bridge | 49 | [NoMindSama/qq-dsh-bridge](https://github.com/NoMindSama/qq-dsh-bridge/tree/HEAD/dsh-plugins/dsh-thinking-zh) | DSH Desktop 浮游球工具箱：可拖动的角落小球，面板里以开关形式管理功能（当前含「思考链中文」） | 0.2.1-rc.5 (2026-11-02) |
 
-<sub>Showing the 25 most-starred of 1122. **[all 1122 →](lists/channels-remote.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1150. **[all 1150 →](lists/channels-remote.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Notifications
 
@@ -456,7 +456,7 @@ Alerting the human: desktop, sound, even a phone call.
 | dsh-github-ops-slowhiri | 11 | [slowhiring/dsh-github-ops](https://github.com/slowhiring/dsh-github-ops) | Let DSH operate your GitHub: create and manage repositories, read/write files, clone/commit/push real code, open PRs and issues, search — with the token kept in the credential store. | 0.2.2-rc.1 (2026-11-16) |
 | dsh-later | 10 | [dsh-plugin-collection/dsh-later](https://github.com/dsh-plugin-collection/dsh-later) · [npm](https://www.npmjs.com/package/dsh-later) | 给 DSH 加上定时发送：输入一句话，到点自动以你的身份送出，关掉网页也准时触发。定时发送 / 定时提醒 / 延迟发送。 | 0.1.7-rc.2 (2026-09-29) |
 
-<sub>Showing the 25 most-starred of 911. **[all 911 →](lists/notifications.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 925. **[all 925 →](lists/notifications.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Usage & cost
 
@@ -490,7 +490,7 @@ Token accounting, billing, balance, quota.
 | dsh-cyberegg | 55 | [1015677515/dsh-cyberegg](https://github.com/1015677515/dsh-cyberegg) · [npm](https://www.npmjs.com/package/dsh-cyberegg) | Cyber Egg (赛博鸡蛋查询): one DeepSeek Harness panel that reads the credit balance and daily check-in status every freebie platform already stores on your machine. | 0.2.2-rc.1 (2026-11-16) |
 | tersio | 49 | [KurutoDenzeru/tersio](https://github.com/KurutoDenzeru/tersio) · [npm](https://www.npmjs.com/package/@krtclcdy/tersio) | Token saver and usage tracker for coding agents: terse Caveman replies, compact RTK shell output, lean Ponytail code, pstack rigor, Headroom compression, and a gain dashboard… | 0.2.1-rc.5 (2026-11-02) |
 
-<sub>Showing the 25 most-starred of 2899. **[all 2899 →](lists/usage-cost.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 2958. **[all 2958 →](lists/usage-cost.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Observability & evidence
 
@@ -524,7 +524,7 @@ Diagnostics, logs, audits, content-addressed proofs.
 | dsh-mall | 12 | [hoyyang/dsh-mall](https://github.com/hoyyang/dsh-mall) · [npm](https://www.npmjs.com/package/dsh-mall) | 全网最强 DeepSeek Harness 插件商场：全量收录 GitHub #dsh-plugin 生态插件，五维实用评分雷达图，智能搜索（AI 理解需求）、智能安装/更新/卸载（AI 装前审查+装后诊断）、一键批量更新、编辑精选与个性化推荐，自带 Skills 工具与 dsh-mall 技能，中英多语言界面。 | 0.1.1-rc.2 (2026-08-26) |
 | dsh-browser-zsevenw | 11 | [ZSeven-W/dsh-browser](https://github.com/ZSeven-W/dsh-browser) · [npm](https://www.npmjs.com/package/@zseven-w/dsh-browser) | Headless-first managed Browser Use for DeepSeek Harness with isolated sessions, semantic refs, deterministic safety checks, and bounded evidence | 0.1.7-rc.2 (2026-09-29) |
 
-<sub>Showing the 25 most-starred of 732. **[all 732 →](lists/observability-evidence.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 747. **[all 747 →](lists/observability-evidence.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Safety & approvals
 
@@ -558,7 +558,7 @@ Permission tiers, gates, redaction, protection.
 | dsh-loop-guard-mrweicod | 58 | [MrWeiCodes/dsh-loop-guard](https://github.com/MrWeiCodes/dsh-loop-guard) · [npm](https://www.npmjs.com/package/@mrweicodes/dsh-loop-guard) | Thinking-loop guard for dsh: observes the llm/stream waterfall and breaks a model that degrades into a loop. | 0.1.7-rc.2 (2026-09-29) |
 | sofagent | 58 | [KongFangXun/sofagent](https://github.com/KongFangXun/sofagent/tree/HEAD/engine/dsh-plugins/cordis-plugin-sofagent-audit) | 变更机器审阅——24 规则 + git diff 硬证据 + 节点级审计（seam: tools/result + tools/pre-execute + fs/write-intent）——桥接 @sofagent/audit runRules（sofagent 品牌插件 · 主色 #16B8F3） | 0.1.0-rc.8 (2026-08-25) |
 
-<sub>Showing the 25 most-starred of 1526. **[all 1526 →](lists/safety-approvals.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1533. **[all 1533 →](lists/safety-approvals.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Plugin managers & stores
 
@@ -592,7 +592,7 @@ In-UI stores, installers, skill managers.
 | dsh-capability-menu | 153 | [PKUfudawei/dsh-capability-menu](https://github.com/PKUfudawei/dsh-capability-menu) · [npm](https://www.npmjs.com/package/@daweifu/capability-menu) | Unified capability management for the DeepSeek Harness: catalog (registry) + meta_search/meta_invoke + Exposed/Progressive/Blocked projection policy + 能力管理 surface, in one installable bundle. | 0.1.0-rc.8 (2026-08-24) |
 | dsh-desktop-safe-market | 145 | [bruc3van/dsh-market-pro](https://github.com/bruc3van/dsh-market-pro) · [npm](https://www.npmjs.com/package/dsh-market-pro) | A safety-first plugin marketplace for the DeepSeek Harness web GUI: a curated community shortlist, and an install that starts with a security review | 0.1.0-rc.8 (2026-08-20) |
 
-<sub>Showing the 25 most-starred of 1237. **[all 1237 →](lists/plugin-managers-stores.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1252. **[all 1252 →](lists/plugin-managers-stores.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Developer tools
 
@@ -626,7 +626,7 @@ Building, testing, and publishing plugins.
 | dsh-kanban-alpacach | 27 | [alpacachen/dsh-kanban](https://github.com/alpacachen/dsh-kanban) · [npm](https://www.npmjs.com/package/@alpacachen/dsh-kanban) | A kanban board plugin for DeepSeek Harness: a 'Board' tab in conversations plus 14 kanban_* AI tools, per-workspace isolation and disk persistence. Built with React, TypeScript, dnd-kit, shadcn/ui | 0.1.0-rc.8 (2026-08-20) |
 | dsh-pentest-tianji | 27 | [HeaSec/dsh-pentest-tianji](https://github.com/HeaSec/dsh-pentest-tianji) | DSH 渗透测试插件引擎：按 products/ 下的产品清单把源码树渲染成可安装的 DSH 插件包，产品之间只在包名、显示名和 Word 报告模板上不同。源码不能直接打包，运行 npm run build。 | 0.3.0-rc.4 (2026-12-19) |
 
-<sub>Showing the 25 most-starred of 632. **[all 632 →](lists/developer-tools.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 642. **[all 642 →](lists/developer-tools.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Knowledge & research
 
@@ -660,7 +660,7 @@ Research workbenches, RAG, learning modes.
 | prts-terrarchive | 86 | [HTian-qwq/prts-terrarchive](https://github.com/HTian-qwq/prts-terrarchive) · [npm](https://www.npmjs.com/package/prts-terrarchive) | PRTS.chat local corpus search/read tools as a deepseek-harness plugin | 0.1.1-rc.2 (2026-09-01) |
 | SpecFusion | 86 | [wxkingstar/SpecFusion](https://github.com/wxkingstar/SpecFusion/tree/HEAD/dsh-plugin) · [npm](https://www.npmjs.com/package/@wxkingstar/specfusion-dsh) | SpecFusion skill + native API-docs search tools for DeepSeek Harness: 65,000+ API docs across 20 Chinese open platforms | 0.1.0-rc.8 (2026-08-20) |
 
-<sub>Showing the 25 most-starred of 1684. **[all 1684 →](lists/knowledge-research.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1712. **[all 1712 →](lists/knowledge-research.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Fun
 
@@ -694,7 +694,7 @@ Games, pets, memes, ambience. The reef has coral.
 | dsh-pet-live2d | 87 | [A8Chann/dsh-pet-live2d](https://github.com/A8Chann/dsh-pet-live2d/tree/HEAD/dsh-live2d-pet-desktop/npm) | Live2D 桌宠插件：为 DSH Web GUI 挂一只可拖动、会跟随鼠标、能换动作与表情的 Live2D 宠物。 | 0.1.7-rc.2 (2026-09-29) |
 | dsh-game-daily | 82 | [gychen-NJU/dsh-game-daily](https://github.com/gychen-NJU/dsh-game-daily) · [npm](https://www.npmjs.com/package/dsh-game-daily) | DSH 插件：游戏日常代理（原神 / 崩坏3 / 星穹铁道 / 绝区零）——设置页逐游戏开关、每游戏排班、到点自动执行并汇报结果 | 0.2.1-rc.2 (2026-10-26) |
 
-<sub>Showing the 25 most-starred of 1555. **[all 1555 →](lists/fun.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1593. **[all 1593 →](lists/fun.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Bundles
 
@@ -738,7 +738,7 @@ Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no n
 | grida | 2750 | [gridaco/grida](https://github.com/gridaco/grida/tree/HEAD/skills/dotcanvas) | Grida — Open Canvas | 0.1.7-rc.2 (2026-09-29) |
 | last30days-skill-cn | 2451 | [Jesseovo/last30days-skill-cn](https://github.com/Jesseovo/last30days-skill-cn) | last30days-cn 是一个 AI Agent 技能（Skill），能够自动搜索中国互联网 8 大主流平台最近 30 天的内容，综合分析后生成有据可查的研究报告。 | 0.1.0-rc.8 (2026-08-21) |
 
-<sub>Showing the 25 most-starred of 1832. **[all 1832 →](lists/skills.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1911. **[all 1911 →](lists/skills.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Themes
 
