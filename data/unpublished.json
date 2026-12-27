@@ -6,7 +6,7 @@
   ],
   "checked": "2026-12-27",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1713,
+  "count": 1715,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -4311,6 +4311,13 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "asd545889965/deepseek-pojia",
+      "path": "dsh-jailbreak",
+      "npm": "dsh-jailbreak",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-27"
+    },
+    {
       "repo": "minatoAI/jina-web-search-dsh-plugin",
       "npm": "dsh-jina",
       "why": "published by mouyase/dsh-jina",
@@ -8289,6 +8296,12 @@
       "npm": "dsh-session-vault",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-09-29"
+    },
+    {
+      "repo": "xiajiajun516/dsh-settings-organizer",
+      "npm": "dsh-settings-organizer",
+      "why": "every version unpublished",
+      "since": "2026-12-27"
     },
     {
       "repo": "sparkmio/dsh-sfversion",
