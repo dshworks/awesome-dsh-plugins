@@ -146,7 +146,8 @@ Re-verification PRs that only bump `lastVerified` / `verifiedAgainst`, or flip
 `status` to `broken` with a one-line reason, are always welcome.
 
 `npm run prove` re-reads every listed entry and rewrites its `evidence`,
-`lastVerified`, and `verifiedAgainst`. An entry it cannot prove drops to
+`lastVerified`, and `verifiedAgainst`. An entry with an `npm` name keeps its old
+stamp until npm's `latest` passes the gate too. An entry it cannot prove drops to
 `status: unverified` and loses its evidence — it is never deleted, because an
 unreachable repo and a dead one look identical from here. Repos that 404 are
 named in the run's output rather than acted on; confirm across two runs before
@@ -177,6 +178,9 @@ publish under, not evidence that they had.
   parked from 2026-08-21 while `@xiaoyuyu6420/dsh-backup` named the repo back,
 - entries admitted in the last 30 days are offered the name their
   `package.json` declares, on the same ownership rule (`--adopt`),
+- a name is not offered while the dsh in the entry's `verifiedAgainst`
+  refuses npm's `latest`. The sites would switch from the git install, which works, to an
+  npm one dsh rejects. If you widened a range, publish it; the next run adopts,
 - a name that times out changes nothing. An unanswered question is not a "no",
   and the run says how many it could not reach.
 

@@ -40,6 +40,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import semver from "semver";
+import { HARNESS_DEP, WSL_SINCE, installRefusal, npmLatest, peerRefusal } from "./gate.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -170,7 +171,7 @@ const CONCURRENCY = 12;
 //
 // So from 0.1.7-rc.1 on, "proven install path" and "installs on this version"
 // are two facts, and this constant used to stamp the second on the strength of
-// the first. `peerRefusal()` below ports the gate with the semver release the
+// the first. `peerRefusal()` in gate.mjs ports the gate with the semver release the
 // harness pins (7.8.5); a proof dsh would refuse is rejected with a recheck
 // date in the drain, and left un-restamped by --prove.
 //
@@ -219,7 +220,7 @@ const CONCURRENCY = 12;
 //   plugin-manager src/index.ts and operations.ts: a package without
 //     `dsh.bundle` is still refused (index.ts:635, :736, :1174) and installed
 //     only as a plain dependency (operations.ts:104). New: a bundle-platform
-//     gate, ported as platformRefusal() below.
+//     gate, ported as platformRefusal() in gate.mjs.
 //   client/modules still reads `dsh.client` and needs `exports["./client"]`
 //     (:206, :908); profile-plugins.ts still reads `dsh.profile`;
 //     skill/skill is byte-identical and skill-filesystem changed only how a
@@ -234,7 +235,7 @@ const CONCURRENCY = 12;
 //     profile-plugins.ts, client/modules, skill/skill and skill-filesystem:
 //     byte-identical, so peerRefusal() and the skill rule stand.
 //   bundle-platform.ts: `dsh.bundle.platforms` also accepts "wsl"; ported in
-//     platformRefusal() below.
+//     platformRefusal() in gate.mjs.
 //   plugin-manager: updates learned Git-pinned copies, an update's install
 //     must be the package and version it asked for, and a non-boolean
 //     `dsh.bundle.listedByDefault` became a listing diagnostic instead of a
@@ -623,97 +624,16 @@ function vendoredFrom(pkg, repo) {
 
 // A package.json is a proof if it names dsh in a way dsh itself reads — and if
 // it is this repo's own file rather than a copy of somebody else's.
-// `@deepseek-ai/` is not one thing. `dsh-tools` is the harness; `cordis` is the
-// DI container the harness happens to be built on and `schemastery` is a schema
-// library, both published standalone and usable by anything. Depending on those
-// proves you use a DeepSeek library, not that dsh loads you.
-const HARNESS_DEP = /^@deepseek-ai\/dsh(-|$)/;
-
-// dsh's install gate, ported rather than approximated: `evaluatePluginCompatibility`
-// in packages/boot/app-boot/src/plugin-compatibility.ts (0.1.7-rc.2), with the
-// same semver. The listed rows spell their dsh peer ranges 597 different ways,
-// `||` and hyphen ranges included, which is why this is the library and not a
-// hand-rolled caret check. Same order as dsh: every entry's type is checked
-// before the list is narrowed to dsh's own packages, and a peer that cannot be
-// validated is refused rather than waved through. `workspace:^|~|*` mean "this
-// runtime" to dsh, so they pass. Returns the refused peers, or null.
-const WORKSPACE_RANGES = new Set(["workspace:^", "workspace:~", "workspace:*"]);
-
-// From 0.2.1-alpha.4 (deepseek-harness 3de3a977e0) the gate reads an own
-// `engines.dsh` first: when present, that range decides alone and the dsh peers
-// are not read; a non-object `engines` or a non-string `engines.dsh` refuses
-// the package; and unlike a peer, a `workspace:` engines range is unmet. The
-// file is byte-identical from alpha.4 through 0.2.1-rc.2 (sha256 3aaddccc...).
-// Older runtimes ignore `engines` entirely, so the rule follows the runtime the
-// proof is stamped against, not the calendar. The refused record is keyed as
-// dsh's own `requirements`: `engines.dsh`, or the peer names.
-const ENGINES_SINCE = "0.2.1-alpha.4";
-
-function peerRefusal(pkg, runtime = DSH_VERSION) {
-  if (pkg && semver.gte(runtime, ENGINES_SINCE) && Object.hasOwn(pkg, "engines")) {
-    const engines = pkg.engines;
-    if (typeof engines !== "object" || engines === null || Array.isArray(engines)) return { engines };
-    if (Object.hasOwn(engines, "dsh")) {
-      const range = engines.dsh;
-      if (typeof range === "string" && range.trim() !== ""
-        && semver.satisfies(runtime, range, { includePrerelease: true })) return null;
-      return { "engines.dsh": range };
-    }
-  }
-  if (!pkg || !Object.hasOwn(pkg, "peerDependencies")) return null;
-  const peers = pkg.peerDependencies;
-  if (typeof peers !== "object" || peers === null || Array.isArray(peers)) return { peerDependencies: peers };
-  const refused = {};
-  for (const [name, range] of Object.entries(peers)) {
-    if (typeof range !== "string") {
-      refused[name] = range;
-      continue;
-    }
-    if (!HARNESS_DEP.test(name)) continue;
-    const requirement = WORKSPACE_RANGES.has(range) ? runtime : range;
-    if (requirement.trim() === "" || !semver.satisfies(runtime, requirement, { includePrerelease: true })) {
-      refused[name] = range;
-    }
-  }
-  return Object.keys(refused).length ? refused : null;
-}
-
-// From 0.2.2-alpha.2 (deepseek-harness c7b6fba276) a bundle may declare
-// `dsh.bundle.platforms`, a nonempty list of Node platform names; absent means
-// every host. From 0.2.2-rc.2 (bundle-platform.ts 216b1db29e) a name may also
-// be "wsl", which admits a Linux host that is WSL. `assertBundlePlatform` in
-// packages/boot/app-boot/src/bundle-platform.ts (dsh-v0.2.2-rc.5) is ported
-// here. A valid list that leaves the host out installs and stays inactive on
-// that host only (plugin-manager operations.ts:570, "bundle activation
-// rejected"), so a Windows-only bundle is a real plugin on Windows and is
-// admitted: this registry stamps a dsh version, not a host, and a row has no
-// field for one.
-// A malformed list -- not an array, empty, or a name Node does not use, such
-// as "windows" -- throws on every host: reconcile rethrows it, profile startup
-// skips the bundle, selectBundle refuses it. That is a refusal, like a
-// non-object `engines`.
-const PLATFORMS_SINCE = "0.2.2-alpha.2";
-const WSL_SINCE = "0.2.2-rc.2";
-const NODE_PLATFORMS = ["aix", "android", "darwin", "freebsd", "haiku", "linux", "openbsd", "sunos", "win32", "cygwin", "netbsd"];
-
-function platformRefusal(pkg, runtime = DSH_VERSION) {
-  const platforms = pkg?.dsh?.bundle?.platforms;
-  if (platforms === undefined || semver.lt(runtime, PLATFORMS_SINCE)) return null;
-  const wsl = semver.gte(runtime, WSL_SINCE);
-  const valid = Array.isArray(platforms) && platforms.length > 0
-    && platforms.every((p) => typeof p === "string" && (NODE_PLATFORMS.includes(p) || (wsl && p === "wsl")));
-  return valid ? null : { "dsh.bundle.platforms": platforms };
-}
-
+//
 // A proof carries `refused` when dsh at DSH_VERSION would refuse the very
 // package it cites. The install path is still real, so the proof stands; what
 // the caller may not do is stamp DSH_VERSION on it.
 function proveFromPackage(pkg, path, repo) {
   if (!pkg) return null;
   if (vendoredFrom(pkg, repo)) return null;
-  const refused = peerRefusal(pkg) ?? undefined;
+  const refused = peerRefusal(pkg, DSH_VERSION) ?? undefined;
   if (pkg.dsh?.bundle) {
-    return { evidence: `${path}#dsh.bundle`, why: "dsh.bundle manifest", refused: refused ?? platformRefusal(pkg) ?? undefined };
+    return { evidence: `${path}#dsh.bundle`, why: "dsh.bundle manifest", refused: installRefusal(pkg, DSH_VERSION) ?? undefined };
   }
   // Only the keys dsh reads. At dsh-v0.2.0-rc.2 that is `bundle`
   // (plugin-manager/src/index.ts:545 refuses a package without it), `client`
@@ -941,15 +861,24 @@ async function proveDeep(repo) {
   const pathSet = new Set(paths);
   const underCopy = (p) => [...roots.keys()].some((r) => p.startsWith(r));
   let patch;
+  let patchPkg = null;
   for (const p of paths.filter((x) => /cordis\.patch\.ya?ml$/i.test(x)).sort((a, b) => depth(a) - depth(b))) {
     const beside = dirname(p) === "." ? "package.json" : `${dirname(p)}/package.json`;
-    if (underCopy(p) && pathSet.has(beside) && vendoredFrom(parse(await raw(repo, beside)), repo)) continue;
+    const pkg = pathSet.has(beside) ? parse(await raw(repo, beside)) : null;
+    if (underCopy(p) && vendoredFrom(pkg, repo)) continue;
     patch = p;
+    patchPkg = pkg;
     break;
   }
   if (patch) {
     return {
-      proof: { evidence: patch, why: "cordis patch layer", path: dirname(patch) === "." ? undefined : dirname(patch) },
+      // The patch is the receipt, but dsh still gates the package.json beside
+      // it. Unread until 2026-12-28, so two plugins whose engines.dsh ends
+      // before 0.3 were stamped 0.4.0-rc.1.
+      proof: {
+        evidence: patch, why: "cordis patch layer", path: dirname(patch) === "." ? undefined : dirname(patch),
+        refused: installRefusal(patchPkg, DSH_VERSION) ?? undefined,
+      },
       facts: { tree: paths.length },
     };
   }
@@ -1235,7 +1164,7 @@ if (PROVE) {
       // below and came back unproven.
       const ev = p.evidence ?? "";
       if (/cordis\.patch\.ya?ml$/i.test(ev) && dirname(ev) === p.path && !firstPartyPatch(ev) && await raw(p.repo, ev)) {
-        return { entry: p, verdict: "accept", evidence: ev, why: "cordis patch layer" };
+        return { entry: p, verdict: "accept", evidence: ev, why: "cordis patch layer", refused: installRefusal(pkg, DSH_VERSION) ?? undefined };
       }
     }
     // Past this point the row's own `path` proved nothing (or it has none),
@@ -1267,6 +1196,18 @@ if (PROVE) {
   console.error(`triage: proven ${proven.length}, unproven ${unproven.length} of ${results.length}`);
   if (refusedNow.length) {
     console.error(`triage: ${refusedNow.length} proven row(s) carry dsh peers ${DSH_VERSION} refuses; their verifiedAgainst is left as it was`);
+  }
+  // The sites print `dsh plugin add <npm name>` for a row that has one, so what
+  // a reader installs is npm's `latest`, not the HEAD proven above. An author
+  // who widens a range and has not published yet has a HEAD dsh admits and a
+  // package it refuses. An unanswered npm is not a yes either.
+  const npmBehind = new Set();
+  await pooled(proven.filter((r) => !r.refused && r.entry.npm && !r.entry.install), async (r) => {
+    const { pkg } = await npmLatest(r.entry.npm);
+    if (!pkg || installRefusal(pkg, DSH_VERSION)) npmBehind.add(r.entry.name);
+  }, "npm latest");
+  if (npmBehind.size) {
+    console.error(`triage: ${npmBehind.size} proven row(s) install from npm, where dsh ${DSH_VERSION} refuses \`latest\` or npm did not answer; their verifiedAgainst is left as it was`);
   }
   // Nothing in this pipeline has ever checked whether a listed repo still
   // exists. A row pointing at a 404 is the one kind of wrong a registry
@@ -1323,7 +1264,7 @@ if (PROVE) {
       p.status = "verified";
       // The file still proves an install path, but dsh at this version would
       // refuse the package; stamping the version would say it installs.
-      if (!r.refused) {
+      if (!r.refused && !npmBehind.has(p.name)) {
         p.lastVerified = TODAY;
         p.verifiedAgainst = DSH_VERSION;
       }
@@ -1341,7 +1282,7 @@ if (PROVE) {
   if (REPORT) {
     writeFileSync(REPORT, `${JSON.stringify(results.map((r) => ({
       repo: r.entry.repo, name: r.entry.name, verdict: r.verdict, evidence: r.evidence ?? null, reason: r.reason ?? null,
-      refused: r.refused ?? null,
+      refused: r.refused ?? null, npmBehind: npmBehind.has(r.entry.name),
     })), null, 2)}\n`);
   }
   if (!DRY) {
@@ -1600,6 +1541,9 @@ for (const d of decided) {
   // Keep it only when the manifest this row was proven from declares that
   // exact name; npm-check --adopt fills in the right one from the row's path.
   const provenName = d.pkgName ?? d.facts?.pkgName ?? null;
+  // And only when dsh admits what npm serves under it; otherwise the row keeps
+  // the git install proven here, and npm-check --adopt offers the name again.
+  const served = c.npm && c.npm === provenName ? (await npmLatest(c.npm)).pkg : null;
   const row = ordered({
     name: nameFor(c.repo, takenNames),
     repo: c.repo,
@@ -1612,7 +1556,7 @@ for (const d of decided) {
     verifiedAgainst: DSH_VERSION,
     status: "verified",
     evidence: d.evidence,
-    npm: c.npm && c.npm === provenName ? c.npm : undefined,
+    npm: served && !installRefusal(served, DSH_VERSION) ? c.npm : undefined,
     stars: c.stars,
     starsUpdated: c.stars === undefined ? undefined : TODAY,
     tags: tagsFor(`${c.repo} ${description}`),
