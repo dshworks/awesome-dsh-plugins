@@ -54,10 +54,12 @@
 //   node scripts/npm-check.mjs --limit 50  stop after 50 packages
 //
 // Env: none. registry.npmjs.org needs no token.
+// Needs `npm install` once: the install gate uses the semver release dsh pins.
 
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { installRefusal } from "./gate.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const TODAY = new Date().toISOString().slice(0, 10);
@@ -178,10 +180,11 @@ async function ownership(name, repo, path) {
   if (state !== "published") return { state };
   const latest = doc?.["dist-tags"]?.latest;
   const claims = normalizeRepo(doc?.repository ?? doc?.versions?.[latest]?.repository);
-  if (claims !== null && currentSlug(claims) === repo.toLowerCase()) return { state: "published" };
+  const pkg = doc?.versions?.[latest];
+  if (claims !== null && currentSlug(claims) === repo.toLowerCase()) return { state: "published", pkg };
   if (claims !== null) return { state: "foreign", owner: claims };
 
-  if (await declaredName(repo, path) === name) return { state: "published" };
+  if (await declaredName(repo, path) === name) return { state: "published", pkg };
   return { state: "foreign", owner: "nobody — the package states no repository and the repo does not claim the name" };
 }
 
@@ -334,6 +337,7 @@ const renameBy = new Map(renamed.map((r) => [`${r.repo}#${r.path}`, r.to]));
 const parkedHere = new Set(
   (unpublishedFile.packages ?? []).map((p) => `${p.repo}#${p.path ?? ""}#${p.npm}`));
 const adopted = [];
+const adoptRefused = [];
 let adoptSkipped = 0;
 const renamedParked = new Set(results
   .filter((r) => r.from === "unpublished" && r.state === "renamed")
@@ -356,9 +360,19 @@ if (ADOPT) {
     // back at this repo. On the first full run 1,462 names resolved to someone
     // else's package — more than a third of everything the adopt pass looked
     // at — so this branch is the difference between a field and a guess.
-    const { state } = await ownership(name, p.repo, p.path);
+    const { state, pkg } = await ownership(name, p.repo, p.path);
     if (state !== "published") {
       if (state === "foreign") adoptSkipped++;
+      return;
+    }
+    // Adopting switches the printed install from the repo to npm, so npm's
+    // `latest` has to install on the dsh the row is stamped with. All ten rows
+    // found on 2026-12-28 stamped 0.4.0-rc.1 beside an npm command 0.4.0-rc.1
+    // refuses got the name here: eight authors had widened the range in the
+    // repo and not published. The name is offered again on every run, so it
+    // arrives once they do.
+    if (p.verifiedAgainst && installRefusal(pkg, p.verifiedAgainst)) {
+      adoptRefused.push(`${name} -> ${p.repo} (dsh ${p.verifiedAgainst})`);
       return;
     }
     adopted.push({ repo: p.repo, path: p.path ?? "", npm: name });
@@ -467,6 +481,10 @@ for (const r of strip.filter((r) => r.state === "foreign").slice(0, 15)) {
 }
 if (adoptSkipped) {
   console.error(`npm-check: ${adoptSkipped} name(s) resolve to another repo's package; not adopted`);
+}
+if (adoptRefused.length) {
+  console.error(`npm-check: ${adoptRefused.length} name(s) not adopted: the row's dsh refuses what npm serves`);
+  for (const r of adoptRefused.slice(0, 15)) console.error(`npm-check: held ${r}`);
 }
 for (const r of restore) console.error(`npm-check: restored ${r.to ?? r.npm} -> ${r.repo}${r.to ? ` (was parked as ${r.npm})` : ""}`);
 for (const r of renamed) console.error(`npm-check: renamed ${r.npm} -> ${r.to} on ${r.repo} (the name its package.json declares)`);

@@ -10,6 +10,7 @@
     "site": "https://dsh.works"
   },
   "scripts": {
+    "test": "node --test scripts/gate.test.mjs",
     "validate": "node scripts/validate.mjs",
     "render": "node scripts/render.mjs",
     "render:check": "node scripts/render.mjs --check",
