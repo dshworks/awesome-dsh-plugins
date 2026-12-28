@@ -4,7 +4,7 @@
 
 Providers, routing, fallbacks, subscription adapters.
 
-3234 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+3235 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -2751,6 +2751,7 @@ Providers, routing, fallbacks, subscription adapters.
 | dsh-qwen-websearch-fallback | 0 | [chb2060/dsh-qwen-websearch-fallback](https://github.com/chb2060/dsh-qwen-websearch-fallback) · [npm](https://www.npmjs.com/package/dsh-qwen-websearch-fallback) | Qwen Token Plan web search provider for DeepSeek Harness with automatic fallback to the official DeepSeek Search API when Token Plan quota is exhausted | 0.3.0-rc.4 (2026-12-22) |
 | dsh-qwen4-effort | 0 | [Archerkattri/dsh-qwen4-effort](https://github.com/Archerkattri/dsh-qwen4-effort) | Fills the official Qwen4 effort levels (low, medium, xhigh) into Qwen4 models on your existing Qwen Token Plan routes in DeepSeek Harness | 0.2.2-rc.5 (2026-12-08) |
 | dsh-qwenwork-bridge | 0 | [clown-lee/dsh-qwenwork-bridge](https://github.com/clown-lee/dsh-qwenwork-bridge) | 把千问办公（QwenWork）自带的模型接进 DeepSeek Harness — bring the QwenWork desktop app's built-in models into DeepSeek Harness with zero configuration. | 0.2.2-rc.5 (2026-12-08) |
+| dsh-qwenwork-bridge-community | - | [xinmeiguo/dsh-qwenwork-bridge-community](https://github.com/xinmeiguo/dsh-qwenwork-bridge-community) · [npm](https://www.npmjs.com/package/dsh-qwenwork-bridge-community) | 社区维护版：把千问办公（QwenWork）桌面端自带的模型接进 DeepSeek Harness，复用本机登录态，带积分读数与每日签到。 | 0.4.0-rc.1 (2026-12-28) |
 | dsh-qwenwork-models | 0 | [sanmumu-325/dsh-qwenwork-models](https://github.com/sanmumu-325/dsh-qwenwork-models) · [npm](https://www.npmjs.com/package/@sanmumu/dsh-qwenwork-models) | Unofficial local integration that exposes a locally signed-in QwenWork desktop app's chat models as a DeepSeek Harness LLM provider. For your own account only. | 0.2.2-rc.1 (2026-11-16) |
 | dsh-rat-code-style | 0 | [mad-rat-lab/dsh-rat-code-style](https://github.com/mad-rat-lab/dsh-rat-code-style) | Rat Code Style: a green theme with tavern lettering and a pixel rat for DeepSeek Harness (dsh), forked from dsh-claude-style | 0.3.0-rc.4 (2026-12-19) |
 | dsh-rate-limit-guard | 0 | [xuantong/dsh-rate-limit-guard](https://github.com/xuantong/dsh-rate-limit-guard) · [npm](https://www.npmjs.com/package/dsh-rate-limit-guard) | DSH 宿主侧插件：给模型接口的限流（429 / QUOTA / RATE_LIMIT）套一层可选择的处理策略——内置 off / auto / deepseek / qwen-token-plan / generic 五套预设，用户只选策略名即可决定等待窗口、重试预算与是否先压缩上下文 | 0.3.0-rc.4 (2026-12-19) |
