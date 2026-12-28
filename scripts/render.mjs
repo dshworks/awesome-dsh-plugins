@@ -37,6 +37,8 @@ const BADGE = "https://img.shields.io/badge/powered__by-dsh-4D6BFE?logo=deepseek
 const SITE = cfg.site ?? `https://${cfg.org}.github.io`;
 const GALLERY = `${SITE}/${cfg.repo}/`;
 
+const goneRepos = new Set(JSON.parse(readFileSync(join(ROOT, "data", "gone.json"), "utf8")).repos.map((r) => r.toLowerCase()));
+
 const CATEGORIES = [
   ["bundle", "Bundles", "dsh's own profile layers, the ones its profiles boot from. Anyone else's package with a `dsh.bundle` manifest is a plugin and is listed under its area above."],
   ["skill", "Skills", "Anthropic-format `SKILL.md` units; dsh discovers them from its skill roots (no nested discovery, kebab-case names only)."],
@@ -61,12 +63,16 @@ function starsCell(p) {
 
 function verifiedCell(p) {
   if (p.status === "verified") return `${p.verifiedAgainst} (${p.lastVerified})`;
+  if (goneRepos.has(p.repo.toLowerCase())) return `repo gone (last verified ${p.lastVerified})`;
   if (p.status === "broken") return `broken against ${p.verifiedAgainst}`;
   return "unverified";
 }
 
+// A row nobody can install does not belong at the top of a table on the strength
+// of the stars it had: `broken` rows close their section.
 function byRank(a, b) {
-  return Number(b.official ?? false) - Number(a.official ?? false)
+  return Number(a.status === "broken") - Number(b.status === "broken")
+    || Number(b.official ?? false) - Number(a.official ?? false)
     || (b.stars ?? 0) - (a.stars ?? 0)
     || a.name.localeCompare(b.name);
 }
@@ -164,6 +170,8 @@ function categorySections() {
 }
 
 const nPlugins = data.plugins.filter((p) => p.category === "plugin").length;
+const nProven = data.plugins.filter((p) => p.evidence).length;
+const nGone = data.plugins.filter((p) => goneRepos.has(p.repo.toLowerCase())).length;
 const toc = [
   "- [Editor's picks](#editors-picks)",
   `- [Plugins by area](#plugins-by-area)`,
@@ -182,7 +190,7 @@ const readme = `<!-- Rendered by scripts/render.mjs from data/plugins.json. Do n
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![browse the reef](https://img.shields.io/badge/browse-the_reef-ff7a59)](${GALLERY})
 
-A spam-filtered, open-data registry of [DeepSeek Harness](https://github.com/${HARNESS}) (\`dsh\`) plugins, bundles, and skills — ${num(data.plugins.length)} entries from ${num(authors)} authors across ${TAGS.length} functional areas, every one carrying the file its install path was proven in and the dsh version it was checked against.
+A spam-filtered, open-data registry of [DeepSeek Harness](https://github.com/${HARNESS}) (\`dsh\`) plugins, bundles, and skills — ${num(data.plugins.length)} entries from ${num(authors)} authors across ${TAGS.length} functional areas. ${num(nProven)} carry the file their install path was proven in and the dsh version it was checked against. ${num(nGone)} are kept and marked because their repository is [gone](data/gone.json).
 
 **[Browse the reef](${GALLERY})** — the same registry as a filterable, sortable gallery.
 

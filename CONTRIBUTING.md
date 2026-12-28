@@ -150,8 +150,13 @@ Re-verification PRs that only bump `lastVerified` / `verifiedAgainst`, or flip
 stamp until npm's `latest` passes the gate too. An entry it cannot prove drops to
 `status: unverified` and loses its evidence — it is never deleted, because an
 unreachable repo and a dead one look identical from here. Repos that 404 are
-named in the run's output rather than acted on; confirm across two runs before
-removing a row, since a repo can 404 for hours and come back.
+named in the run's output rather than acted on, since a repo can 404 for hours
+and come back.
+
+`scripts/gone.mjs` acts on them, after every star refresh: a repo the refresh has
+not resolved for seven days, and that GitHub's REST API answers 404 for, gets
+`status: broken` and loses its evidence. The row stays. If the repo resolves
+again it goes back to `unverified`. [`data/gone.json`](data/gone.json) lists them.
 
 `scripts/validate.mjs` fails any non-official entry claiming `status: verified`
 without `evidence`, which is what keeps the status from drifting back into
