@@ -13797,6 +13797,23 @@
       "pushedAt": "2026-12-27"
     },
     {
+      "name": "dsh-qwenwork-bridge-community",
+      "repo": "xinmeiguo/dsh-qwenwork-bridge-community",
+      "description": "社区维护版：把千问办公（QwenWork）桌面端自带的模型接进 DeepSeek Harness，复用本机登录态，带积分读数与每日签到。",
+      "category": "plugin",
+      "official": false,
+      "added": "2026-12-28",
+      "lastVerified": "2026-12-28",
+      "verifiedAgainst": "0.4.0-rc.1",
+      "status": "verified",
+      "evidence": "package.json#dsh.bundle",
+      "npm": "dsh-qwenwork-bridge-community",
+      "tags": [
+        "models",
+        "usage"
+      ]
+    },
+    {
       "name": "dsh_ark_plan_usage",
       "repo": "Barry-Liu-001/dsh_ark_plan_usage",
       "description": "DeepSeek Harness (DSH) sidebar plugin: live Volcengine Ark Agent Plan usage (5h / weekly / monthly), fetched via the local arkcli.",
