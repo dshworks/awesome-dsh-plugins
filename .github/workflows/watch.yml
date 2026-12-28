@@ -285,6 +285,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/stars.mjs
 
+      # stars.mjs names the repos it could not find; this acts on the ones it
+      # has missed for a week, after a second look over REST.
+      - name: Mark repositories that are gone
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/gone.mjs
+
       # Same class of work: a fact about the outside world, checked rather
       # than judged. It only ever drops a name npm answers 404 for and puts
       # back one that resolves, so a contributor who supplies a correct npm
