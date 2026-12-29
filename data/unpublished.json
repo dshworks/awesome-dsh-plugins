@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1729,
+  "count": 1735,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -791,6 +791,12 @@
       "since": "2026-11-24"
     },
     {
+      "repo": "FelixJiashengFu/theme-studio",
+      "npm": "@jiashengfu/theme-studio",
+      "why": "published by felixjiashengfu/dsh-theme-studio",
+      "since": "2026-12-29"
+    },
+    {
       "repo": "jingyi0605/Codingns4DSH",
       "npm": "@jingyi0605/codingns4dsh",
       "why": "published by jingyi0605/dsh-more-agents",
@@ -808,6 +814,12 @@
       "npm": "@just-ai/dsh-auto-update",
       "why": "no such package",
       "since": "2026-12-08"
+    },
+    {
+      "repo": "kaus-io/dsh-remote-instance",
+      "npm": "@kaus-io/dsh-remote-instance",
+      "why": "no such package",
+      "since": "2026-12-29"
     },
     {
       "repo": "Khorsheed/dsh-ankh-guard",
@@ -1860,6 +1872,12 @@
       "since": "2026-11-16"
     },
     {
+      "repo": "Lartorias/dsh-approval-gate-fork",
+      "npm": "dsh-approval-auto",
+      "why": "published by lartorias/dsh-approval-auto",
+      "since": "2026-12-29"
+    },
+    {
       "repo": "MaYiFei1995/dsh-approval-comment",
       "npm": "dsh-approval-comment",
       "why": "no such package",
@@ -2287,12 +2305,6 @@
       "since": "2026-12-08"
     },
     {
-      "repo": "ZzimaR/dsh-cete",
-      "npm": "dsh-cete",
-      "why": "published by zzimar/cete",
-      "since": "2026-12-21"
-    },
-    {
       "repo": "Chance-Wu/dsh-change-center",
       "npm": "dsh-change-center",
       "why": "no such package",
@@ -2699,6 +2711,18 @@
       "npm": "dsh-companion-memory",
       "why": "published by sutanglime/dsh-companion-memory",
       "since": "2026-10-28"
+    },
+    {
+      "repo": "Starsky16/dsh-compat",
+      "npm": "dsh-compat",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
+    },
+    {
+      "repo": "Phantomcyber-ai/dsh-compat",
+      "npm": "dsh-compat",
+      "why": "2 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "Shizuku-keop/dsh-compat-guard",
@@ -6052,6 +6076,12 @@
       "since": "2026-12-08"
     },
     {
+      "repo": "paipiange/gongzuotai",
+      "npm": "dsh-paipiange",
+      "why": "published by paipiange2/gongzuotai",
+      "since": "2026-12-29"
+    },
+    {
       "repo": "SpBs2004/dsh-paper-reader",
       "npm": "dsh-paper-reader",
       "why": "2 listed repos declare this name and the package states no repository",
@@ -8285,74 +8315,80 @@
     {
       "repo": "Huo-yang/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "vi0let-dev/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "a307608689-afk/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "ozjxnxh/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "qyy2005/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "forerunner-ux/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "Alex-Ander-Ho/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "chuilian/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "GreenLiuRK/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "jjjhrl/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "pplankero-sudo/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "proyrbreginald/dsh-session-trash",
       "npm": "dsh-session-trash",
-      "why": "12 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
+    },
+    {
+      "repo": "nofantasysorry/dsh-session-trash",
+      "npm": "dsh-session-trash",
+      "why": "13 listed repos declare this name and the package states no repository",
+      "since": "2026-12-29"
     },
     {
       "repo": "fujunchao/dsh-session-vault",
