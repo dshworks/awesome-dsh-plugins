@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1742,
+  "count": 1747,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -26,6 +26,18 @@
       "npm": "@agent-hub/dsh-workspace-file-upload",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "ai-workspace-lab/dsh-nvidia-cloud-provider",
+      "npm": "@ai-workspace-lab/dsh-nvidia-cloud-provider",
+      "why": "published by shipyard-products/dsh-nvidia-cloud-provider",
+      "since": "2026-12-30"
+    },
+    {
+      "repo": "ai-workspace-lab/dsh-subagent-antigravity",
+      "npm": "@ai-workspace-lab/dsh-subagent-antigravity",
+      "why": "published by shipyard-products/dsh-subagent-antigravity",
+      "since": "2026-12-30"
     },
     {
       "repo": "ajia1206/dsh-restart",
@@ -1208,6 +1220,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "pananfly/dsh-lan-access",
+      "npm": "@pananfly/dsh-lan-access",
+      "why": "no such package",
+      "since": "2026-12-30"
+    },
+    {
       "repo": "parallel-web/dsh-web-search-parallel",
       "npm": "@parallel-web/dsh-web-search-parallel",
       "why": "no such package",
@@ -2186,12 +2204,6 @@
       "since": "2026-08-21"
     },
     {
-      "repo": "Haozisa/dsh-body",
-      "npm": "dsh-body",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-12-19"
-    },
-    {
       "repo": "KurohaneKaoruko/DSH-START",
       "npm": "dsh-boot-sequence",
       "why": "every version unpublished",
@@ -3126,6 +3138,12 @@
       "npm": "dsh-deepseek-vision",
       "why": "published by siegfly/dsh-deepseek-vision",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "site-chenwei/dsh-default-overrides",
+      "npm": "dsh-default-overrides",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-30"
     },
     {
       "repo": "Hao0311/dsh-deferred-approvals",
@@ -4556,6 +4574,12 @@
       "since": "2026-08-21"
     },
     {
+      "repo": "kix6lj/dsh-lark-ctrl",
+      "npm": "dsh-lark-ctrl",
+      "why": "every version unpublished",
+      "since": "2026-12-30"
+    },
+    {
       "repo": "yeruizhi/dsh-lark-meeting-notifier",
       "npm": "dsh-lark-meeting-notifier",
       "why": "no such package",
@@ -5467,6 +5491,12 @@
       "npm": "dsh-migrate",
       "why": "2 listed repos declare this name and the package states no repository",
       "since": "2026-11-16"
+    },
+    {
+      "repo": "nakinashi/dsh-mikan",
+      "npm": "dsh-mikan",
+      "why": "published by group-aoigenkyou/dsh-mikan",
+      "since": "2026-12-30"
     },
     {
       "repo": "anze225-max/dsh-mimo-connect",
