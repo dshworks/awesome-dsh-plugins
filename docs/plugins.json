@@ -859133,20 +859133,20 @@
     {
       "name": "dsh-presentation-coach",
       "repo": "gqy20/dsh-presentation-coach",
-      "description": "DeepSeek Harness 桌面端的 PPT 制作与演讲助手，支持整稿生成、批量改稿、PPTX 与 PDF 导出、试讲回听和引文核查。",
+      "description": "Build editable PPTX slides, rehearse with captions and slide-aware questions, and revise the deck in chat. 在 DSH 里制作 PPT、试讲、回听并引用追问改稿。",
       "category": "plugin",
       "official": false,
       "added": "2026-12-19",
-      "lastVerified": "2026-12-19",
-      "verifiedAgainst": "0.3.0-rc.4",
+      "lastVerified": "2026-12-30",
+      "verifiedAgainst": "0.4.0-rc.2",
       "status": "verified",
       "evidence": "package.json#dsh.bundle",
       "npm": "@gqy20/dsh-presentation-coach",
       "stars": 2,
       "starsUpdated": "2026-12-30",
       "tags": [
-        "terminal",
-        "capabilities"
+        "capabilities",
+        "ui"
       ],
       "pushedAt": "2026-12-30"
     },
