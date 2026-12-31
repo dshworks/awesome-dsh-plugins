@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1749,
+  "count": 1753,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -151,6 +151,12 @@
       "npm": "@chen-001/dsh-opencode-usage",
       "why": "no such package",
       "since": "2026-08-21"
+    },
+    {
+      "repo": "site-chenwei/dsh-win-bash",
+      "npm": "@chenwei116057/dsh-win-bash",
+      "why": "no such package",
+      "since": "2026-12-31"
     },
     {
       "repo": "Chi-hong22/dsh-latexcp",
@@ -1142,6 +1148,12 @@
       "npm": "@mybna134/dsh-llm-codebuddy",
       "why": "published by axiaohungry/dsh-llm-codebuddy",
       "since": "2026-11-03"
+    },
+    {
+      "repo": "myflv/dsh-web-search-tavily",
+      "npm": "@myflv/dsh-web-search-tavily",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-31"
     },
     {
       "repo": "BigOrangeQWQ/nanocell",
@@ -3574,6 +3586,12 @@
       "npm": "dsh-eval-harness",
       "why": "3 listed repos declare this name and the package states no repository",
       "since": "2026-11-07"
+    },
+    {
+      "repo": "LanYun417/dsh-expert-suite",
+      "npm": "dsh-expert-suite",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-31"
     },
     {
       "repo": "fengs2021/dsh-feishu-bridge",
@@ -6139,6 +6157,12 @@
       "npm": "dsh-paipiange",
       "why": "published by paipiange2/gongzuotai",
       "since": "2026-12-29"
+    },
+    {
+      "repo": "feolhn/dsh-palace",
+      "npm": "dsh-palace",
+      "why": "published by nobody — the package states no repository and the repo does not claim the name",
+      "since": "2026-12-31"
     },
     {
       "repo": "SpBs2004/dsh-paper-reader",
