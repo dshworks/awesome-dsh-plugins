@@ -4,7 +4,7 @@
 
 New things the model can do: search, browser, files, databases, devices, media.
 
-12164 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+12165 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -2284,6 +2284,7 @@ New things the model can do: search, browser, files, databases, devices, media.
 | dsh-power-switch-hongdoug | 2 | [hongdougao111/dsh-power-switch](https://github.com/hongdougao111/dsh-power-switch) | 是不是受够了装插件、卸插件、改配置都要重启？右上角一枚电源键，两次点击真的重启 / 关闭 DSH 进程。 | 0.2.1-rc.2 (2026-10-26) |
 | dsh-ppt-maker | 2 | [kitterfast/dsh-ppt-maker](https://github.com/kitterfast/dsh-ppt-maker) | DSH (DeepSeek Harness) web plugin: adds a “PPT 制作” entry to the composer “+” menu that kicks off a bundled, self-contained PPT orchestration prompt — one menu pick, one short message… | 0.1.7-rc.2 (2026-09-29) |
 | dsh-presence | 2 | [fanrj3/dsh-presence](https://github.com/fanrj3/dsh-presence) · [npm](https://www.npmjs.com/package/@rjfan/dsh-presence) | Work on any machine in your ssh config as if it were local: persistent connections, native file editing, search, exec and terminals, with nothing installed on the remote host. | 0.2.1-rc.2 (2026-10-26) |
+| dsh-presentation-coach | 2 | [gqy20/dsh-presentation-coach](https://github.com/gqy20/dsh-presentation-coach) · [npm](https://www.npmjs.com/package/@gqy20/dsh-presentation-coach) | Build editable PPTX slides, rehearse with captions and slide-aware questions, and revise the deck in chat. 在 DSH 里制作 PPT、试讲、回听并引用追问改稿。 | 0.4.0-rc.2 (2026-12-30) |
 | dsh-proactive-chat | 2 | [shuaig22/dsh-proactive-chat](https://github.com/shuaig22/dsh-proactive-chat) | 更像人的聊天：以主动续话为核心，支持热更新本机人格文件。 | 0.2.1-rc.5 (2026-11-02) |
 | dsh-produced-file-paths | 2 | [flyhigao/dsh-produced-file-paths](https://github.com/flyhigao/dsh-produced-file-paths) | Show and copy absolute paths for files produced by DSH turns. | 0.1.0-rc.8 (2026-08-25) |
 | dsh-progress-chip | 2 | [zixiany/dsh-progress-chip](https://github.com/zixiany/dsh-progress-chip) · [npm](https://www.npmjs.com/package/dsh-progress-chip) | Turns a three-part progress report into a clickable card in the DeepSeek Harness Chat view, and reminds the model when it has worked several tool steps without telling the user anything | 0.2.2-rc.5 (2026-12-08) |

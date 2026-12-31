@@ -4,7 +4,7 @@
 
 TUIs, desktop shells, headless runners.
 
-1394 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1393 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -329,7 +329,6 @@ TUIs, desktop shells, headless runners.
 | dsh-plugin-power-button | 2 | [WovenJunct/dsh-plugin-power-button](https://github.com/WovenJunct/dsh-plugin-power-button) | DeepSeek Harness (DSH) plugin: adds a power button beside the sidebar account button that shuts the DSH desktop app down completely (no tray) or restarts it. | 0.2.0-rc.2 (2026-10-05) |
 | dsh-plugin-terminal-mervyn-teo | 2 | [mervyn-teo/dsh-plugin-terminal](https://github.com/mervyn-teo/dsh-plugin-terminal) | DSH Web plugin: a real PTY terminal in a VS Code-style collapsible footer panel (host PTY + WebSocket + xterm.js) | 0.1.0-rc.8 (2026-08-20) |
 | dsh-power-button-whichwit | 2 | [WhichWitchWin/dsh-power-button](https://github.com/WhichWitchWin/dsh-power-button) · [npm](https://www.npmjs.com/package/dsh-power-button) | Restart and quit controls for the DSH desktop GUI, in two independently switchable places: a draggable floating button that snaps to a screen edge and collapses into a thin strip… | 0.2.0-rc.2 (2026-10-17) |
-| dsh-presentation-coach | 2 | [gqy20/dsh-presentation-coach](https://github.com/gqy20/dsh-presentation-coach) · [npm](https://www.npmjs.com/package/@gqy20/dsh-presentation-coach) | DeepSeek Harness 桌面端的 PPT 制作与演讲助手，支持整稿生成、批量改稿、PPTX 与 PDF 导出、试讲回听和引文核查。 | 0.3.0-rc.4 (2026-12-19) |
 | dsh-profilespanel | 2 | [lingxin-maz/dsh-profilespanel](https://github.com/lingxin-maz/dsh-profilespanel) | DeepSeek Harness plugin status panel / profile ops console: current profile, bundle state, pending-restart detection (SSE), one-click restart… | 0.1.0-rc.8 (2026-08-20) |
 | dsh-qoder-connect-yswofei | 2 | [YSwo-fei/dsh-qoder-connect](https://github.com/YSwo-fei/dsh-qoder-connect) | 将 Qoder CN 桌面 App 包含的模型自动接入 DeepSeek Harness — bring Qoder CN desktop models into DeepSeek Harness with zero configuration. | 0.2.0-rc.2 (2026-10-05) |
 | dsh-qoder-pku | 2 | [yinghuo-czy/dsh-qoder-pku](https://github.com/yinghuo-czy/dsh-qoder-pku) | Connect Qoder desktop accounts to DeepSeek Harness: desktop credential auto-discovery, manual PAT, model and thinking configuration, and credit readouts. | 0.3.0-rc.4 (2026-12-19) |

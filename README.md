@@ -184,7 +184,7 @@ TUIs, desktop shells, headless runners.
 | deepseek-harness-docker-runzhliu | 238 | [runzhliu/deepseek-harness-docker](https://github.com/runzhliu/deepseek-harness-docker/tree/HEAD/plugins/dsh-browser-desktop) | Movable, resizable Chromium desktop embedded in the DeepSeek Harness Web UI through noVNC. | 0.1.0-rc.8 (2026-08-20) |
 | Deepseek-Harness-Desktop-chisaalt | 219 | [ChisaAlter/Wisle](https://github.com/ChisaAlter/Wisle) | Electron desktop shell for DeepSeek Harness Web UI | 0.1.7-rc.2 (2026-09-29) |
 
-<sub>Showing the 25 most-starred of 1394. **[all 1394 →](lists/terminals-desktop.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 1393. **[all 1393 →](lists/terminals-desktop.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Tools & capabilities
 
@@ -218,7 +218,7 @@ New things the model can do: search, browser, files, databases, devices, media.
 | opentv | 2954 | [nexu-io/opentv](https://github.com/nexu-io/opentv/tree/HEAD/integrations/dsh/plugin) | DeepSeek Harness (DSH) Cordis plugin for OpenTV — embedded AI Film, Short Drama & Motion Comic workspace plus opentv_* MCP tools | 0.3.0-rc.4 (2026-12-19) |
 | deepseek-design | 2416 | [Devin-AXIS/deepseek-design](https://github.com/Devin-AXIS/deepseek-design/tree/HEAD/packages/deepseek-idesign) | iPolloWork Design Studio and its curated design templates as a native DeepSeek Harness conversation view. | unverified |
 
-<sub>Showing the 25 most-starred of 12164. **[all 12164 →](lists/tools-capabilities.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
+<sub>Showing the 25 most-starred of 12165. **[all 12165 →](lists/tools-capabilities.md)** · [gallery](https://dsh.works/awesome-dsh-plugins/) · [JSON](data/plugins.json)</sub>
 
 ### Vision
 
