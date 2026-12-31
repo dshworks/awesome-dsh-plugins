@@ -2,7 +2,7 @@
   "_comment": "Registry entries whose repository no longer resolves, kept by scripts/gone.mjs. Each one went unresolved by every star refresh (GraphQL) for at least seven days and then answered 404 on REST, so it was deleted or made private. Both APIs follow renames, so a renamed repo is not here. A row is kept, not deleted, with status `broken`: the install path was genuinely verified on lastVerified, and erasing that is a worse record than keeping it with a date on it.",
   "checked": "2026-12-31",
   "method": "Unresolved by scripts/stars.mjs for 7 days, then GET /repos/{owner}/{repo} answers 404. The first 102 were confirmed by hand between 2026-08-19 and 2026-08-28 and never re-counted until 2026-12-28.",
-  "count": 2400,
+  "count": 2399,
   "repos": [
     "01men/ybkk-AIOS",
     "0x-0cd/dsh-opencode-go-status",
@@ -48,7 +48,6 @@
     "42c8jt2pvf-byte/dsh-lazy-plugins",
     "438417623wq/dseepseek-ha-API",
     "487666123/dsh-ptc-sandbox-fix",
-    "4AM-Forever/dsh-token-usage",
     "4sa1ary9/dsh-everything-oauth",
     "500234xx/dsh-supervision",
     "6600788/dsh-token-ledger",
@@ -2435,6 +2434,10 @@
     {
       "repo": "bvbhu/dsh-as-one",
       "backOn": "2026-12-29"
+    },
+    {
+      "repo": "4AM-Forever/dsh-token-usage",
+      "backOn": "2026-12-31"
     }
   ],
   "_returnedComment": "Repos that were confirmed 404 and later resolved again. Kept as a list rather than deleted, because it is the evidence for why one 404 is an observation and not a verdict: a private repo flipped public, or a rename that had not propagated, reads exactly like a deletion."
