@@ -4,7 +4,7 @@
 
 IM bridges and remote control: Feishu, Telegram, WeCom, DingTalk.
 
-1159 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
+1160 entries, most-starred first. Back to the [registry README](../README.md) · [gallery](https://dsh.works/awesome-dsh-plugins/).
 
 | Name | Repo ★ | Repo | Description | Verified against |
 |---|---|---|---|---|
@@ -1113,6 +1113,7 @@ IM bridges and remote control: Feishu, Telegram, WeCom, DingTalk.
 | relay-dshremot | 0 | [dsh-remote/relay](https://github.com/dsh-remote/relay/tree/HEAD/packages/plugin) | DeepSeek Harness remote control via a WeChat mini program | 0.2.2-rc.5 (2026-12-08) |
 | session-mail-notifier | 0 | [Paradox1278/session-mail-notifier](https://github.com/Paradox1278/session-mail-notifier) | Email a completion report when a chosen Session finishes a turn, sent from the mailbox bound on the plugin's Settings page | 0.2.2-rc.5 (2026-12-08) |
 | shipping-workbench | 0 | [jacksonw111/shipping-workbench](https://github.com/jacksonw111/shipping-workbench) | DeepSeek Harness 插件:船期数据工作台(公众号更新 / 轨迹检测 / 船期表对比 / 邮件附件) | 0.2.2-rc.5 (2026-12-08) |
+| shuangjin-dsh-weixin | - | [lxwxy62-design/dsh-line-bot](https://github.com/lxwxy62-design/dsh-line-bot/tree/HEAD/plugin/package) | WeChat (iLink) and QQ private-chat channels for DeepSeek Harness with Web settings UI, scheduled reminders, quiet-hours notifications, redacted backups, and a Windows installer. | 0.3.0-rc.4 (2027-01-01) |
 | shuimu-qqbot-dsh-hymemory | 0 | [Hitachi-Mako71/shuimu-qqbot-dsh-hymemory](https://github.com/Hitachi-Mako71/shuimu-qqbot-dsh-hymemory/tree/HEAD/app/dependency-locks/qqbot-profile) | 柚柚 QQ Agent：基于 DeepSeek Harness 与 Hindsight 的 QQ AI 助手，支持腾讯官方 QQBot 和 NapCat / OneBot 11，提供真实聊天记忆、群聊管理与 Codex 生图。 | 0.2.1-rc.5 (2026-11-02) |
 | some-strange-things | 0 | [bfsu1666935342-pixel/some-strange-things](https://github.com/bfsu1666935342-pixel/some-strange-things/tree/HEAD/skills/dsh-feishu-channel/bundle) | Chat with DeepSeek Harness inside Feishu over the official long connection: dispatch tasks, get results, approve risky tool calls with card buttons. | 0.2.2-rc.5 (2026-12-08) |
 | tencent-agent-mail-dsh-plugin | 0 | [hun1315/tencent-agent-mail-dsh-plugin](https://github.com/hun1315/tencent-agent-mail-dsh-plugin) | Tencent Agent Mail (agent.qq.com) workbench plugin for DeepSeek Harness: background mail polling, rule+LLM classification & extraction, fullscreen workbench UI, archive/trash, attachment download… | 0.1.1-rc.2 (2026-09-04) |
