@@ -1,6 +1,6 @@
 {
   "$schema": "./schema.json",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "plugins": [
     {
       "name": "429-throttle-mcp",
@@ -968011,6 +968011,24 @@
         "capabilities"
       ],
       "pushedAt": "2026-12-29"
+    },
+    {
+      "name": "shuangjin-dsh-weixin",
+      "repo": "lxwxy62-design/dsh-line-bot",
+      "path": "plugin/package",
+      "install": "dsh plugin --profile web add https://github.com/lxwxy62-design/dsh-line-bot/releases/download/v1.1.6/shuangjin-dsh-weixin-1.1.6-dsh.tgz",
+      "description": "WeChat (iLink) and QQ private-chat channels for DeepSeek Harness with Web settings UI, scheduled reminders, quiet-hours notifications, redacted backups, and a Windows installer.",
+      "category": "plugin",
+      "official": false,
+      "added": "2027-01-01",
+      "lastVerified": "2027-01-01",
+      "verifiedAgainst": "0.3.0-rc.4",
+      "status": "verified",
+      "evidence": "plugin/package/package.json#dsh.bundle",
+      "tags": [
+        "channels",
+        "notifications"
+      ]
     }
   ]
 }
