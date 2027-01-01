@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2026-12-31",
+  "checked": "2027-01-01",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1756,
+  "count": 1757,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1516,13 +1516,6 @@
       "npm": "@zendev-lab/spark",
       "why": "published by zendev-lab/spark",
       "since": "2026-10-19"
-    },
-    {
-      "repo": "ccfwwm/zerowallscience",
-      "path": "distribution/plugins/dsh-claude-coderun",
-      "npm": "@zerowall/dsh-claude-coderun",
-      "why": "2 listed repos declare this name and the package states no repository",
-      "since": "2026-11-16"
     },
     {
       "repo": "ccfwwm/zerowallscience-newui",
@@ -5848,6 +5841,12 @@
       "since": "2026-10-21"
     },
     {
+      "repo": "FelixJiashengFu/dsh-muse-code",
+      "npm": "dsh-muse-code",
+      "why": "published by felixjiashengfu/light-muse-code",
+      "since": "2027-01-01"
+    },
+    {
       "repo": "syy-shark/dsh-music-plugin",
       "npm": "dsh-music-plugin",
       "why": "no such package",
@@ -6122,6 +6121,12 @@
       "npm": "dsh-opencode-usage",
       "why": "4 listed repos declare this name and the package states no repository",
       "since": "2026-11-02"
+    },
+    {
+      "repo": "HAN102300/dsh-opencode-zen-free",
+      "npm": "dsh-opencode-zen-free",
+      "why": "every version unpublished",
+      "since": "2027-01-01"
     },
     {
       "repo": "BeiZi6/dsh-opencodego-usage",
