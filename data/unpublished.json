@@ -4,9 +4,9 @@
     "Kept rather than deleted: the name is how we notice the author publishing later.",
     "scripts/npm-check.mjs restores the field to plugins.json when one resolves."
   ],
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "method": "GET registry.npmjs.org/<name>; 404 is missing, timeout is unknown and changes nothing",
-  "count": 1765,
+  "count": 1771,
   "packages": [
     {
       "repo": "834063245-creator/HoloGram",
@@ -1466,6 +1466,12 @@
       "npm": "@xuxchloris/dsh-sdr",
       "why": "published by xuxchloris/deepseek-harness-sdr-plugin",
       "since": "2026-11-03"
+    },
+    {
+      "repo": "jack-001-a/deepseek-harness-translation-pane",
+      "npm": "@ybbmm/dsh-translation-pane",
+      "why": "no such package",
+      "since": "2027-01-02"
     },
     {
       "repo": "yeastcloud/dsh-anchor",
@@ -6081,6 +6087,12 @@
       "since": "2026-09-29"
     },
     {
+      "repo": "AincradLabs/dsh-opencode-go-catalog",
+      "npm": "dsh-opencode-go-catalog",
+      "why": "published by s17765152890-gif/dsh-opencode-go-catalog",
+      "since": "2027-01-02"
+    },
+    {
       "repo": "yumusb/dsh-opencode-go-plus",
       "npm": "dsh-opencode-go-plus",
       "why": "published by yumusb/dsh-plugins",
@@ -6319,6 +6331,12 @@
       "npm": "dsh-pets",
       "why": "published by dushaobindoudou/dsh-plugin",
       "since": "2026-10-20"
+    },
+    {
+      "repo": "Phocinae/dsh-phocinae",
+      "npm": "dsh-phocinae",
+      "why": "published by perrylink/dsh-phocinae",
+      "since": "2027-01-02"
     },
     {
       "repo": "uckkk/dsh-phone",
@@ -7252,6 +7270,24 @@
       "npm": "dsh-price-badge",
       "why": "published by nobody — the package states no repository and the repo does not claim the name",
       "since": "2026-11-29"
+    },
+    {
+      "repo": "KaBanei/dsh-privacy-guard",
+      "npm": "dsh-privacy-guard",
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2027-01-02"
+    },
+    {
+      "repo": "KaitouKK/dsh-privacy-guard",
+      "npm": "dsh-privacy-guard",
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2027-01-02"
+    },
+    {
+      "repo": "QuincySnow/dsh-privacy-guard",
+      "npm": "dsh-privacy-guard",
+      "why": "3 listed repos declare this name and the package states no repository",
+      "since": "2027-01-02"
     },
     {
       "repo": "cynch18/plugin-switch",
